@@ -1,0 +1,349 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/killaloe-ballina-our-lady-and-st-luas-catholic-church",
+  "slug": "killaloe-ballina-our-lady-and-st-luas-catholic-church",
+  "title": "Killaloe Ballina, Our Lady and St Lua’s Catholic Church",
+  "metadata": {
+    "Church Name": "Our Lady and St Lua’s Catholic Church",
+    "Address": "Ballina, Co Tipperary",
+    "Eircode": "V94 Y8P9",
+    "GPS Coordinates": "52.80765344957846, -8.435531309551555",
+    "Date Church Built": "1846",
+    "Parish": "Ballina & Boher",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.80765344957846,
+    "longitude": -8.435531309551555
+  },
+  "stainedGlassWindowTitles": [
+    "Our Lady of the Rosary",
+    "Sacred Heart",
+    "St Brigid",
+    "St Peter",
+    "Baptism of the Lord",
+    "St Ailbe",
+    "St Albert",
+    "Our Lady of Good Counsel",
+    "St Teresa",
+    "Our Lady of Lourdes",
+    "St Bernadette",
+    "The Crucifixion",
+    "St Anthony",
+    "The Holy Family",
+    "Mary Immaculate"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Our Lady of the Rosary",
+      "images": [
+        {
+          "title": "Our Lady of Lourdes",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Sacred Heart",
+      "images": [
+        {
+          "title": "Sacred Heart",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Brigid",
+      "images": [
+        {
+          "title": "St Brigid",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Peter",
+      "images": [
+        {
+          "title": "St Peter",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Peter-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Peter-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Baptism of the Lord",
+      "images": [
+        {
+          "title": "Baptism of Our Lord",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Our-Lord-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Our-Lord-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Ailbe",
+      "images": [
+        {
+          "title": "St Ailbe",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ailbe-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ailbe-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Albert",
+      "images": [
+        {
+          "title": "St Albert",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Albert-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Albert-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Our Lady of Good Counsel",
+      "images": [
+        {
+          "title": "Our Lady of Good Counsel",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Good-Counsel-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Good-Counsel-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Teresa",
+      "images": [
+        {
+          "title": "St Teresa",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Our Lady of Lourdes",
+      "images": [
+        {
+          "title": "Our Lady of Lourdes",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Bernadette",
+      "images": [
+        {
+          "title": "St Teresa, Our Lady of Lourdes and St Bernadette",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-Our-Lady-of-Lourdes-and-St-Bernadette-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-Our-Lady-of-Lourdes-and-St-Bernadette-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "The Crucifixion",
+      "images": [
+        {
+          "title": "The Crucifixion",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Crucifixion-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Crucifixion-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Anthony",
+      "images": [
+        {
+          "title": "St Anthony",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Anthony-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Anthony-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "The Holy Family",
+      "images": [
+        {
+          "title": "Holy Family",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Family-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Family-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Mary Immaculate",
+      "images": [
+        {
+          "title": "Mary Immaculate",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary-Immaculate-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary-Immaculate-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Baptism of Our Lord",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Our-Lord-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Our-Lord-561x561.jpg"
+    },
+    {
+      "title": "Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-1-561x561.jpg"
+    },
+    {
+      "title": "Holy Family",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Family-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Family-561x561.jpg"
+    },
+    {
+      "title": "Mary Immaculate",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary-Immaculate-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary-Immaculate-561x561.jpg"
+    },
+    {
+      "title": "Our Lady of Good Counsel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Good-Counsel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Good-Counsel-561x561.jpg"
+    },
+    {
+      "title": "Our Lady of Lourdes",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-561x561.jpg"
+    },
+    {
+      "title": "Queen of Rosary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Queen-of-Rosary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Queen-of-Rosary-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-2-561x561.jpg"
+    },
+    {
+      "title": "St Ailbe",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ailbe-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ailbe-561x561.jpg"
+    },
+    {
+      "title": "St Albert",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Albert-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Albert-561x561.jpg"
+    },
+    {
+      "title": "St Anthony",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Anthony-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Anthony-561x561.jpg"
+    },
+    {
+      "title": "St Ber detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ber-detail.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ber-detail-561x561.jpg"
+    },
+    {
+      "title": "St Brigid",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-2-561x561.jpg"
+    },
+    {
+      "title": "St Peter",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Peter-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Peter-561x561.jpg"
+    },
+    {
+      "title": "St Teresa, Our Lady of Lourdes and St Bernadette",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-Our-Lady-of-Lourdes-and-St-Bernadette-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-Our-Lady-of-Lourdes-and-St-Bernadette-561x561.jpg"
+    },
+    {
+      "title": "St Teresa",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Teresa-561x561.jpg"
+    },
+    {
+      "title": "The Crucifixion",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Crucifixion-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Crucifixion-561x561.jpg"
+    },
+    {
+      "title": "Watson Youghal Signature Holy Family",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Watson-Youghal-Signature-Holy-Family-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Watson-Youghal-Signature-Holy-Family-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Our Lady of Lourdes",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Our-Lady-of-Lourdes-561x561.jpg"
+  },
+  "sections": {
+    "Killaloe Ballina Twin Town": [
+      "Ballina is located in County Tipperary, so this church is not situated in County Clare. Killaloe and Ballina are twin towns, and both feature stained glass windows by Watsons of Youghal on each side of the river. The church is only 150 meters across the Shannon River from St Flannan’s Church of Ireland Cathedral in Killaloe, County Clare.",
+      "The building of the Killaloe Bridge in the 18th century physically and economically united the twin towns, enabling greater movement and commerce. [1]"
+    ],
+    "Building Description": [
+      "The Church of Our Lady and St Lua in Ballina, County Tipperary, is one of two churches in Ballina and Boher Parish, Archdiocese of Cashel and Emly. [2] This church was built between 1843 and 1846."
+    ],
+    "Protected Structure": [
+      "Reg Number 22306007",
+      "Detached cruciform-plan gable-fronted church, built c.1845, with three-bay entrance gable, two-bay nave and chamfered re-entrant corners, having limestone bellcote to chancel with cross finial and single-storey sacristy to east end. Pitched copper sheet roofs. Sandstone rubble walls and with snecked limestone walls to west end. Pointed-arch openings with stained-glass to windows, and replacement doors. Retains interior features. Graveyard to site.",
+      "The materials used in the construction of this church create textural excitement and variety, while the greenish copper contrasts interestingly with the yellowish tones of the sandstone. The snecked stonework of the east façade is evidently the work of a skilled craftsman. There is a wealth of stained glass to the interior, and an interesting bellcote with a functioning bell to the chancel. [3]"
+    ],
+    "Stained Glass Windows": [
+      "This church has a large collection of stained glass windows from Watsons of Youghal. The James Watson & Co Archives are currently located at the Centre for the Study of Irish Art, National Gallery of Ireland and are available for consultation.",
+      "This post is dedicated to Vera Ryan who worked on the Watson Archive at the Crawford Art Gallery.",
+      "Window Title Our Lady of the Rosary Artist Watsons of Youghal Date Window Installed 1908 Inscriptions ‘Queen of the most Holy Rosary pray for us’ ‘Presented by Michael Minogue in memory of his deceased relatives’ Location Sanctuary Order date 4 March 1908, £60 (2 X £30) Ordered by To make two windows, one window with circle containing Our Lady of Good Counsel set in plain work [4]",
+      "Our Lady of the Rosary, Watsons of Youghal, 1908, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Sacred Heart Artist Watsons of Youghal Date Window Installed 1908 Inscriptions ‘ Sacred Heart of Jesus have mercy on us’ ‘A votive offering for a favour received’ Location Sanctuary Order date 4 March 1908 , £60 (2 X £30) Ordered by To make two windows, one window with circle containing Our Lady of Good Counsel set in plain work [5]",
+      "Sacred Heart, Watsons of Youghal, 1908, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Brigid Artist Watsons of Youghal Date Window Installed 1908 Inscriptions ‘St Brigid pray for us’ ‘Erected to the memory of Miss Maria Louisa Hanagan’ Location Sanctuary Order date 5 May 1908, £25 Ordered by Rev A.M. Humphrey, CC, Ivy Cottage, Ballina Killaloe.",
+      "St Brigid, Watsons of Youghal, 1908, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Peter Artist Watsons of Youghal Date Window Installed 1908 Inscriptions ‘St Peter pray for us’ ‘Erected to the memory of William and Mary McKeough by their devoted son James McKeough, Wilmington, Delaware’ Location Sanctuary Order date 21 May 1908, £25 Ordered by Rev A.M. Humphrey, CC, Ballina Killaloe To make a window of St Peter to match St Brigid order 1364, wanted for Thursday 18 June [6]",
+      "St Peter, Watsons of Youghal, 1908, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Baptism of the Lord Artist Watsons of Youghal Date Window Installed 1908 Inscriptions ‘Erected in honour of the Golden Jubilee of the Reverend E Maher PP by his fellow priests AD 1907’ Location Nave Order date 6 January 1908, £50 Ordered by Rev A.M. Humphrey, CC, Ivy Cottage, Ballina Killaloe, Limerick",
+      "Baptism of the Lord, Watsons of Youghal, 1908, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Ailbe Artist Watsons of Youghal Date Window Installed 1909 Inscriptions ‘St Ailbe pray for us’ ‘Presented by a few of the young men of Ballina, AD 1909’ Location Nave Order date 14 April 1909, £50 (2 X £25) Ordered by Rev A.M. Humphrey, CC, Ballina Killaloe. To execute two windows in the style of orders 1365-1368 containing a figure of St Albert and in the other St Ailbe",
+      "St Ailbe, Watsons of Youghal, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Albert Artist Watsons of Youghal Date Window Installed 1909 Inscriptions ‘ St Albert pray for us’ ‘Erected in memory of Thomas and Brigid Manly, Derrycastle by their devoted children, AD 1909’ Location Nave Order date 14 April 1909, £50 (2 X £25) Ordered by Rev A.M. Humphrey, CC, Ballina Killaloe. To execute two windows in the style of orders 1365-1368 containing a figure of St Albert and in the other St Ailbe [7]",
+      "St Albert, Watsons of Youghal, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Our Lady of Good Counsel Artist Watsons of Youghal Date Window Installed Unknown Inscriptions ‘ Our Lady of Good Counsel, Pray for Us’ ‘From a grateful client of Our Lady of Good Counsel’ Location Nave",
+      "Our Lady of Good Counsel, Watsons of Youghal, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Teresa Artist Watsons of Youghal Date Window Installed Unknown Inscriptions ‘ St Teresa of Jesus, Pray for us’ ‘Erected by James O’Farrell, Cullinagh to the memory of his deceased parents’ Location Gallery over main entrance",
+      "St Teresa, Watsons of Youghal, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Our Lady of Lourdes Artist Watsons of Youghal Date Window Installed Unknown Inscriptions ‘ Our Lady of Lourdes pray for us’ ‘Donated by Winifred Gleason in memory of her mother Mrs John Quinlivan, Killaloe’ Location Gallery over main entrance",
+      "Our Lady of Lourdes, Watsons of Youghal,",
+      "Window Title St Bernadette Artist Watsons of Youghal Date Window Installed Unknown Inscriptions ‘St Bernadette pray for us’ ‘Bronntanas I seo ó Pádraig S O’Géaráin an atha in díl chuimhne ar a athair agus a mháthair’ Location Gallery over main entrance",
+      "St Bernadette, Watsons of Youghal, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title The Crucifixion Artist Watsons of Youghal Date Window Installed 1909 Inscriptions ‘Woman behold thy Son’ ‘Presented by the Reverend Michael and Mathew Rohan in memory of their mother’ Location South transept Order date 2 September 1908, £41 Ordered by Rev A.M. Humphrey, CC, Ballina Killaloe. To erect window on transept gable of his church and ventilator [8]",
+      "The Crucifixion, Watsons of Youghal, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Anthony Artist Watsons of Youghal Date Window Installed Unknown Inscriptions ‘ Saint Anthony’ ‘In memory of John McKeogh, Lakeside, from his devoted family’ Location South Transept",
+      "St Anthony, Watsons of Youghal, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title The Holy Family Artist Watsons of Youghal Date Window Installed 1909 Inscriptions ‘ Jesus Mary and Joseph pray for us’ ‘Erected to the memory of Denis and Mrs Hanly Newtown by their devoted sons John and Michael, AD 1909’ Signature bottom left corner: ‘Watson Youghal’ Location North Transept Order date 26 March 1909, £41 Ordered by Rev A.M. Humphrey, CC, Ballina Killaloe. Erect a window of the Holy Family similar to the one in the transept opposite (viz) The Crucifixion, and ventilator. [9]",
+      "The Holy Family, Watsons of Youghal, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Mary Immaculate Artist Watsons of Youghal Date Window Installed Unknown Inscriptions In memory of William and Katherine McKeogh and their decd. Family from their son David Location North transept",
+      "Mary Immaculate, Watsons of Youghal, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] http://killaloe-ballina.ie/explore/history.html",
+      "[2] https://cashel-emly.ie/church/ballina/our-lady-st-lua/",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/22306007/catholic-church-of-our-lady-and-saint-lua-ballina-ballina-co-tipperary-north",
+      "[4] Order Books, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland",
+      "[5] Ibid",
+      "[6] Ibid",
+      "[7] Ibid",
+      "[8] Ibid",
+      "[9] Ibid"
+    ],
+    "Photo Gallery": [
+      "Baptism of the Lord, Watsons of Youghal, 1908 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Holy Family, Watsons of Youghal, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Mary Immaculate, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady of Good Counsel, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady of Lourdes, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady of the Rosary, Watsons of Youghal, 1908 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart, Watsons of Youghal, 1908 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Ailbe, Watsons of Youghal, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Albert, Watsons of Youghal, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Anthony, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of St Bernadette, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid, Watsons of Youghal, 1908 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Peter, Watsons of Youghal, 1908 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Teresa, Our Lady of Lourdes and St Bernadette, Watsons of Yougal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Teresa, Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Crucifixion, Watsons of Youghal, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Signature 'Watsons Youghal' on Holy Family light, Watsons of Youghal, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Ballina (1) killaloe (8) Stained glass (128) Watsons of Youghal (10)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:51.444270+00:00"
+}

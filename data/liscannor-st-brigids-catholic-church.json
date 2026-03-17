@@ -1,0 +1,96 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/liscannor-st-brigids-catholic-church",
+  "slug": "liscannor-st-brigids-catholic-church",
+  "title": "Liscannor, St Brigid's Catholic Church",
+  "metadata": {
+    "Church Name": "St Brigid’s Catholic Church",
+    "Address": "Liscannor",
+    "Eircode": "V95 EN29",
+    "GPS Coordinates": "52.939971323653275, -9.394181552719992",
+    "Date Church Built": "1858",
+    "Parish": "Liscannor & Moymore",
+    "Diocese": "Galway, Kilmacduagh & Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "Michael Hilary, Dublin (1978 renovation)"
+  },
+  "gps": {
+    "latitude": 52.939971323653275,
+    "longitude": -9.394181552719992
+  },
+  "stainedGlassWindowTitles": [
+    "The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, St Patrick, St Therese and St Augustine.",
+    "Leaded lights with painted medallions Symbols of the Eucharist, Alpha & Omega, ect"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, St Patrick, St Therese and St Augustine.",
+      "images": []
+    },
+    {
+      "title": "Leaded lights with painted medallions Symbols of the Eucharist, Alpha & Omega, ect",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Crucifixion John Bishop Earley 1915 Top panels",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-Top-panels-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-Top-panels-561x561.jpg"
+    },
+    {
+      "title": "Crucifixion John Bishop Earley 1915",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-561x561.jpg"
+    },
+    {
+      "title": "Liscannor Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Liscannor-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Liscannor-Church-561x561.jpg"
+    },
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-window-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Crucifixion John Bishop Earley 1915 Top panels",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-Top-panels-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-John-Bishop-Earley-1915-Top-panels-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The original church, constructed in 1787, was located behind the current building. Fr Edmund Power, Parish Priest, arranged for the demolition of the old church in 1856 due to safety concerns. The new church was completed in 1858 on land donated by Mr O’Brien MP. In 1978, Fr T. Kelly oversaw significant renovations, including the installation of a new roof, flooring, and heating system. [1]",
+      "This is one of two churches in the parish of Liscannor and Moymore. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20401507",
+      "Freestanding double-height Roman Catholic church, dated 1858, comprising four-bay nave with central gabled entrance porch. Three-bay single-storey sacristy added to rear, c. 1985. Pitched artificial slate roof with cross finials and cast-iron rainwater goods. Cut-stone copings to porch roof. Snecked stone walls. Cut-stone quoins to porch. Rendered walls to rear. Timber matchboard door. Lancet windows with timber Y-tracery and leaded stained glass. Tripartite window to west gable. Retaining interior features including raked galleries, clustered cast-iron piers and carved marble altar. Graveyard to site with various cut-stone grave markers. Octagonal cut-stone piers with moulded cappings and cast-iron gates. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, St Patrick, St Therese and St Augustine. Artist John Bishop Earley and William Earley of Earley & Co Date Window Installed 1915 Inscriptions ‘ To the most Sacred Heart of Jesus, This window is dedicated in loving memory of Augustine and Catherine Greene formerly of Maryville, Liscannor, R.I.P. AD 1915’ St Patrick and St Augustine (hidden behind altar) Location Sanctuary, 3 light window with six panels Donor Greene family",
+      "The stained glass window behind the altar was created by Earley and Company. It is inaccurate to attribute the sanctuary window to “Meyer of Munich,” as stated by Tom May. [4] Additionally, this detail is incorrectly presented on the parish website. [5]",
+      "Michael Earley says that the peacock feathers are typical of Earley and Company. The faces may have been completed by William Earley. [7]",
+      "The donors of this window are the Greene family. Augustine Greene of Liscannor married Catherine Kenny from Freagh Castle Miltown Malbay about 1850 and he died in 1908 at the age of 93. [6]",
+      "The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, St Patrick, St Therese and St Augustine. John Bishop Earley of Earley & Co. 1915, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Leaded lights with painted medallions Symbols of the Eucharist, Alpha & Omega, ect Artist Abbey Stained Glass Studio Date Window Installed 1978-79 Commissioned Job 4138 of 22 September 1978, Work Order 025713, for Guerin and Considine Ltd. Leaded lights executed in tinted cathedral glass in rectangular pattern, light amber, 15 windows. Inscriptions Pray for the soul of John Thynne, presented by Margaret Thynne. Location Nave and Gallery Donor Thynne family",
+      "Nave window in memory of Thynne family, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 118",
+      "[2] https://clonfertgalway.ie/parish/liscannor-moymore/#",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20401507/saint-brigids-catholic-church-liscannor-liscannor-co-clare",
+      "[4] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 118",
+      "[5] https://clonfertgalway.ie/parish/liscannor-moymore/#",
+      "[6] https://www.clarelibrary.ie/eolas/coclare/genealogy/don_tran/fam_his/frost/greenes.htm",
+      "[7] Michael Earley email 5 February 2026"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, John Bishop Earley of Earley & Co., 1915 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Crucifixion, with Blessed Virgin Mary, Mary Magdalene, St John the Evangelist, St Patrick, St Therese and St Augustine. John Bishop Earley of Earley & Co. 1915 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Liscannor Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave window in memory of Thynne family, Abbey Stained Glass Studio, 1978 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Earley and Company (15) Earley Studios (18) John Bishop Earley (4) Liscannor (3) Stained glass (128) William Earley (5)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:55.974988+00:00"
+}

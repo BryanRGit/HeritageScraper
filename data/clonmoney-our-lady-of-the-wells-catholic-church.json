@@ -1,0 +1,87 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/clonmoney-our-lady-of-the-wells-catholic-church",
+  "slug": "clonmoney-our-lady-of-the-wells-catholic-church",
+  "title": "Clonmoney, Our Lady of the Wells Catholic Church",
+  "metadata": {
+    "Church Name": "Our Lady of the Wells Catholic Church",
+    "Address": "Clonmoney North, Bunratty, Co Clare",
+    "Eircode": "V95 RX45",
+    "GPS Coordinates": "52.71807506159104, -8.838012720314644",
+    "Date Church Built": "1800-1840",
+    "Parish": "Newmarket-On-Fergus",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.71807506159104,
+    "longitude": -8.838012720314644
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-1-561x561.jpg"
+    },
+    {
+      "title": "Church interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-interior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-interior-561x561.jpg"
+    },
+    {
+      "title": "Holy Spirit Window in sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Spirit-Window-in-sanctuary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Holy-Spirit-Window-in-sanctuary-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart in Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-in-Gallery.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-in-Gallery-561x561.jpg"
+    },
+    {
+      "title": "Symbols of the Eucharist-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-2-561x561.jpg"
+    },
+    {
+      "title": "Symbols of the Eucharist",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Church exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-1-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-1-561x561.jpg"
+  },
+  "sections": {
+    "Description": [
+      "Clonmoney gets its name from the five natural wells at the site, two of which are still visible. Built around 1829 it was renovated and extended in 1986/1987. The gate, railing and cut stone entrance are from an estate in Castlecrine and were presented by the Normoyle family of Drumline, Newmarket-on-Fergus. [1]"
+    ],
+    "Protected Structure": [
+      "Reg No 20405105",
+      "Freestanding T-plan gable-fronted double-height Roman Catholic church, built c. 1820, with gabled projecting entrance porch and three-bay side elevations having single-bay transepts. Gabled projecting porches added to transepts and two-bay single-storey sacristy with dormer attic added, c. 1985. Hipped roofed over holy well to site. [2]"
+    ],
+    "Stained Glass Description": [
+      "Window Title The Holy Spirit Artist Unknown Location Sanctuary Date Window Installed Unknown Inscriptions None",
+      "Holy Spirit Window in sanctuary, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Eucharist, Lamb of God, Bread and Wine Artist Unknown Location Nave Date Window Installed Unknown Inscriptions None",
+      "Symbols of the Eucharist Lamb of God and Bread and Wine, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Eucharist, Pascal Candle and Chalice Artist Unknown Location Nave Date Window Installed Unknown Inscriptions None",
+      "Symbols of the Eucharist, Pascal candle and Chalice, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Sacred Heart Artist Unknown Location Gallery Date Window Installed Unknown Inscriptions None",
+      "Sacred Heart in Gallery, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.newmarketonfergusparish.ie/church/our-lady-of-the-wells-clonmoney/",
+      "[2] https://www.buildingsofireland.ie/buildings-search/building/20405105/catholic-church-of-our-lady-of-the-wells-clonmoney-west-hurlers-cross-co-clare"
+    ],
+    "Photo Gallery": [
+      "Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church interior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Holy Spirit Window in sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart in Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Symbols of the Eucharist Lamb of God and Bread and Wine Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Symbols of the Eucharist, Pascal Candle and Chalice Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Clonmoney (1) Clonmoney North (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:53:24.229283+00:00"
+}

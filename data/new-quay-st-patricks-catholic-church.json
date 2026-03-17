@@ -1,0 +1,143 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/new-quay-st-patricks-catholic-church",
+  "slug": "new-quay-st-patricks-catholic-church",
+  "title": "New Quay, St Patrick’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Patrick’s Catholic Church",
+    "Address": "New Quay, Dooneen, Burren",
+    "Eircode": "H91 RP74",
+    "GPS Coordinates": "53.13913113970579, -9.066484523673738",
+    "Date Church Built": "1938-1939",
+    "Parish": "Carron & New Quay",
+    "Diocese": "Galway, Kilmacduagh & Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "W.H. Byrne, Dublin"
+  },
+  "gps": {
+    "latitude": 53.13913113970579,
+    "longitude": -9.066484523673738
+  },
+  "stainedGlassWindowTitles": [
+    "Our Lady of the Fertile Rock",
+    "St Patrick",
+    "St Joseph"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Our Lady of the Fertile Rock",
+      "images": [
+        {
+          "title": "Our Lady of the Fertile Rock, George W Walsh 1992",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Patrick",
+      "images": [
+        {
+          "title": "St Patrick",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Patrick-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Patrick-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Joseph",
+      "images": [
+        {
+          "title": "St Joseph",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-6-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-6-561x561.jpg"
+    },
+    {
+      "title": "Detail of Our Lady from Our Lady of the Fertile Rock, George W Walsh 1992",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-of-Our-Lady-from-Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-of-Our-Lady-from-Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-561x561.jpg"
+    },
+    {
+      "title": "Nave and Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-Gallery-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-Gallery-1-561x561.jpg"
+    },
+    {
+      "title": "Our Lady of the Fertile Rock, George W Walsh 1992",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-561x561.jpg"
+    },
+    {
+      "title": "St Joseph",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-561x561.jpg"
+    },
+    {
+      "title": "St Patrick",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Patrick-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Patrick-561x561.jpg"
+    },
+    {
+      "title": "Stations of the Cross New Quay",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stations-of-the-Cross-New-Quay-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stations-of-the-Cross-New-Quay-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Our Lady of the Fertile Rock, George W Walsh 1992",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-of-the-Fertile-Rock-George-W-Walsh-1992-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church was built in 1938-39 on the site of an earlier 1840 church. The south sanctuary’s stained glass windows, from the original church, commemorate Valentine Joseph Skerrett (d. 1895) and Patrick De Basterot Skerrett (d. 1896). Built by Owen Larkin and designed by W.H. Byrne, the church was opened and blessed by Bishop Dr Browne on 15 October 1939. [1]",
+      "Valentine Joseph Skerrett died",
+      "at Finavarra House on 27 July 1895. [2]",
+      "The Stations of the Cross (Watercolours, 1940) are by Sean O’Sullivan R.H.A.",
+      "Collage of the Stations of the Cross by Sean O’Sullivan, 1940 ,",
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Protected Structure": [
+      "Reg Number 20400312",
+      "Freestanding gable-fronted double-height Roman Catholic church, built 1938-39, with six-bay nave elevation. Pitched slate roof with rendered bellcote and cross finial. Roughcast rendered walls with render plat bands and surrounds to openings, and inscribed foundation stone. Breakfront gabled porch with cross finial and round-headed door opening. Recessed timber matchboard double leaf doors with blank fanlight and plaque above, flanked by square-headed replacement windows and having stained glass oculus above. Round-headed openings with replacement windows. Retaining interior features including arched chancel screen, organ loft with panelled timber balustrade, exposed roof timbers and marble memorial from earlier church. Statue of Blessed Virgin Mary and kneeling children to site. Rubble stone boundary walls with crenellated copings and cut-stone piers. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Our Lady of the Fertile Rock Artist George W Walsh Date Window Installed 1992 Inscriptions ‘Santa Maria De Petra Fertilis Ora Pro Noris’ (Saint Mary of the fertile rock, pray for us) Location Gallery over the entrance, Rose window",
+      "Our Lady of the Fertile Rock, George W Walsh 1992 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "‘The theme of the window is Mary of the Fertile Rock and shows a young Mother and Child emerging from the Burren landscape with its marks of the past, i.e. churches, carvings, flowers, ect.",
+      "I have endeavoured to show Time and rhythm of seasons passing the working farms, fishing and missionary work through the centuries",
+      "The figure of the Virgin manifests Herself through nature and through nature the prime relationship with God takes place. ‘",
+      "Explanation of the stained glass window by the artist George Walsh (framed on nave wall).",
+      "George Walsh (born 1939) is recognised as one of Ireland’s leading contemporary stained glass artists.",
+      "He has more than a hundred windows listed in the Gazetteer of Irish Stained Glass from the 1960s onward. [4] County Clare has his stained glass windows in Kilshanny, Lahinch, Ennis (Lifford) and here at New Quay [5]",
+      "Window Title St Patrick Artist Unknown Date Window Installed Originally installed in in old church and reinstalled in current church Inscriptions In loving memory of Patrick De Basterot Skerrett died 12 th Feb 1896 aged 34. His mother presents this window Location Nave at clerestory level Donor Anna Skerrett",
+      "St Patrick, artist unknown, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Joseph Artist Unknown Date Window Installed Originally installed in in old church and reinstalled in current church Inscriptions ‘In Memoriam Valentine Joseph Skerrett who died 27 July 1895 aged 39, from his mother’ Location Sanctuary at clerestory level Donor Anna Skerrett",
+      "Valentine Joseph Skerritt and Patrick de Basterot Skerritt were born in Finavarra County Clare to parents William and Anna. They were part of a large family with nine brothers and four sisters. Valentine passed away in Finvarra in 1895 at 39 years old and Patrick died in Tully County Galway in 1896 aged 34. [6]",
+      "St Joseph, artist unknown, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 134",
+      "[2] Clare Journal 5 September 1895",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20400312/saint-patricks-catholic-church-dooneen-bunratty-upper-behagh-clare",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition",
+      "[5] https://georgewwalsh.wordpress.com/st-patricks-new-quay-co-clare/",
+      "[6] Ancestry.com search https://www.ancestry.com/family-tree/person/tree/31241374/person/422462935168/story"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of Our Lady from Our Lady of the Fertile Rock, George W Walsh 1992 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady of the Fertile Rock, George W Walsh 1992 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Joseph Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Collage of the Stations of the Cross New Quay by Sean O'Sullivan, 1940 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords George W Walsh (5) New Quay (1) Sean O'Sullivan RHA (1) Skerrett (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:35.184377+00:00"
+}

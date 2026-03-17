@@ -1,0 +1,174 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilnasoolagh-church-of-ireland",
+  "slug": "kilnasoolagh-church-of-ireland",
+  "title": "Kilnasoolagh Church of Ireland",
+  "metadata": {
+    "Church Name": "Kilnasoolagh Church of Ireland",
+    "Address": "Newmarket on Fergus",
+    "Eircode": "V95 H339",
+    "GPS Coordinates": "52.76051409364744, -8.908143470585323",
+    "Date Church Built": "1815",
+    "Parish": "Kilnasololagh",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland",
+    "Architect": "James Pain (1815, build)"
+  },
+  "gps": {
+    "latitude": 52.76051409364744,
+    "longitude": -8.908143470585323
+  },
+  "stainedGlassWindowTitles": [
+    "La Touche Memorial Window Window Number W1 Iconography Angels with scrolls [4]",
+    "IHS, Alpha and Omega Window Number W2",
+    "O’Brien Coat of Arms Window Number W3",
+    "Studdert Memorial window Iconography Christ as Sower (left) Christ as Good Shepherd (right) [8] Window Number W4",
+    "Lamb of God and Dove of Peace / Holy Spirit Window Number W5",
+    "O’Brien Coat of Arms with the Four Gospels Window Number W6 Iconography O’Brien Coat of Arms with the Four Gospels, St Mark (winged Lion), St Luke (winged ox), St John (rising eagle) and St Mathew (winged figure)"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "La Touche Memorial Window Window Number W1 Iconography Angels with scrolls [4]",
+      "images": [
+        {
+          "title": "La Touche Memorial Window W1",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "IHS, Alpha and Omega Window Number W2",
+      "images": [
+        {
+          "title": "IHS Alpha Omega W2",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/IHS-Alpha-Omega-W2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/IHS-Alpha-Omega-W2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "O’Brien Coat of Arms Window Number W3",
+      "images": [
+        {
+          "title": "OBrien Memorial window W3",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/OBrien-Memorial-window-W3-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/OBrien-Memorial-window-W3-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Studdert Memorial window Iconography Christ as Sower (left) Christ as Good Shepherd (right) [8] Window Number W4",
+      "images": []
+    },
+    {
+      "title": "Lamb of God and Dove of Peace / Holy Spirit Window Number W5",
+      "images": []
+    },
+    {
+      "title": "O’Brien Coat of Arms with the Four Gospels Window Number W6 Iconography O’Brien Coat of Arms with the Four Gospels, St Mark (winged Lion), St Luke (winged ox), St John (rising eagle) and St Mathew (winged figure)",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Studdert Memorial Window W4",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Studdert-Memorial-Window-W4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Studdert-Memorial-Window-W4-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-9-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-9-561x561.jpg"
+    },
+    {
+      "title": "Richard Morriss signature W4",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Richard-Morriss-signature-W4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Richard-Morriss-signature-W4-561x561.jpg"
+    },
+    {
+      "title": "OBrien Memorial window W3",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/OBrien-Memorial-window-W3-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/OBrien-Memorial-window-W3-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-2-561x561.jpg"
+    },
+    {
+      "title": "Nave W6 Obrien and Gospels",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-W6-Obrien-and-Gospels-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-W6-Obrien-and-Gospels-561x561.jpg"
+    },
+    {
+      "title": "Lamb and Dove",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Lamb-and-Dove-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Lamb-and-Dove-561x561.jpg"
+    },
+    {
+      "title": "La Touche Memorial Window W1",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-561x561.jpg"
+    },
+    {
+      "title": "Kilnasoolagh Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilnasoolagh-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilnasoolagh-Church-561x561.jpg"
+    },
+    {
+      "title": "IHS Alpha Omega W2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/IHS-Alpha-Omega-W2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/IHS-Alpha-Omega-W2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "La Touche Memorial Window W1",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/La-Touche-Memorial-Window-W1-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church stands on a Christian site dating back to at least 1256. A baroque monument to Sir Donat O’Brien, who helped build the second church in 1686, is inside to the left of the chancel. The current church was built in 1815 by James Pain. [1]",
+      "Architects Welland & Gillespie re-ordered the church in 1864. The spire, damaged by lightning in 1991, was later repaired.",
+      "A comprehensive history of the church by Edwin Bailey is available online [2]",
+      "In County Clare, the Church of Ireland has two parish groupings: Drumcliffe Union with Kilnasoolagh (including Shannon) covering Mid and West Clare, and Killaloe and Stradbally Union in East Clare. [3]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20405111",
+      "Freestanding double-height Church of Ireland church, built 1816, with five-bay nave, three-stage entrance tower with spire and with single-bay single-storey vestry to rear. Pitched artificial slate roof with cast-iron rainwater goods and pinnacles. Cut-limestone spire behind castellated parapet. Cut-stone chimneystack to vestry. Irregularly coursed stone walls with stepped corner buttresses. String course and render circular panel to tower. Pointed arch openings with cut-stone surrounds, tracery and paired leaded windows. Round-headed door opening with timber matchboard door. Monument to Sir Donat O’ Brien (d. 1717) by English sculptor William Kidwell (1662-1736). Graveyard to site with various cut-stone grave markers and mausolea, from c. 1870 to present. Freestanding gable-fronted cut-stone lych gate, erected 1931, with round-headed opening and inscribed plaques. Gateway, c. 1750, comprising cut-stone piers with pedimented round-headed opening having wrought-iron gates set in rubble stone-built boundary walls."
+    ],
+    "Stained Glass Windows": [
+      "Window Title La Touche Memorial Window Window Number W1 Iconography Angels with scrolls [4] Artist William Warrington and Son, London Date Window Installed 1842 Inscriptions ‘In as much as ye have done it, unto one of the last of these my brethren, ye have done it unto me ’ [5] ‘I was sick and ye visited me ’ [6] ‘ Merry are the merciful for they shall obtain all the blessing, as taught heal saying (?) ’ [7] ‘In memory of Elizabeth La Touche died Feb 21 st 1842’ Location 3 lances and 6 panel tracery lights, sanctuary, east Donor La Touche family for original installation in Kirwin House. Donated to this church by Mrs. McCausland of Quinville. History Window initially installed in Kirwin House Orphanage circa 1842. Moved and installed in this church in 1959",
+      "La Touche Memorial Window, William Warrington and Son, London, 1842, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title IHS, Alpha and Omega Window Number W2 Artist Unknown Date Window Installed Unknown Inscriptions IHS, Alpha and Omega Location Nave, south wall, near sanctuary Donor Unknown",
+      "Alpha and Omega, with IHS, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title O’Brien Coat of Arms Window Number W3 Artist Unknown Date Window Installed Circa 1921 Inscriptions Brass plaque: ‘In loving memory of Edward Arthur O’Brien, son of Edward O’Brien Barrister-at-law and nephew of the 13 th Baron Inchiquin. Born 1840, died 1921. This tablet was placed here by his wife Edith’ Location 2 lancets, nave, south wall Donor Edith O’Brien for her husband Edward",
+      "O’Brien Coat of Arms, Circa 1921, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Studdert Memorial window Iconography Christ as Sower (left) Christ as Good Shepherd (right) [8] Window Number W4 Artist Richard Morris and Sons, Kennington Road, London (signature) Date Window Installed 1887 Inscriptions ‘ To the Glory of God in Loving memory of Major Charles Studdert died 11 th December 1887. Erected by his wife Elizabeth R Studdert ’ St Mathew Chap 12 verse 3 (left) [9] St John, Chap 10 verse 11 (The Good Shepherd) (right) [10] Location 2 lancets, centre nave, south wall Donor Mrs Studdert of Newmarket House [11]",
+      "Studdert Memorial window, Richard Morris and Sons, Kennington Road, London, 1887, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Lamb of God and Dove of Peace / Holy Spirit Window Number W5 Artist Unknown Date Window Installed Unknown Inscriptions None Location Nave, south wall, rear of church Donor Unknown",
+      "Lamb of God and Dove of Peace / Holy Spirit, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title O’Brien Coat of Arms with the Four Gospels Window Number W6 Iconography O’Brien Coat of Arms with the Four Gospels, St Mark (winged Lion), St Luke (winged ox), St John (rising eagle) and St Mathew (winged figure) Artist Unknown Date Window Installed Unknown Inscriptions None Location Nave, rear of church Donor O’Brien family (?)",
+      "O’Brien Coat of Arms with the Four Gospels, St Mark (winged Lion), St Luke (winged ox), St John (rising eagle) and St Mathew (winged figure), Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://drumcliffeunion.ie/kilnasoolagh-parish-2/",
+      "[2] https://drumcliffeunion.ie/an-appreciation/ Kilnasoolagh Church, A Appreciation by Edwin Bailey and Hilary Gilmore",
+      "[3] https://drumcliffeunion.ie/about-us/",
+      "[4] https://www.gloine.ie/search/window/14847/W01",
+      "[5] Mathew 25:49",
+      "[6] Mathew 25:36",
+      "[7] Mathew 5:7",
+      "[8] https://www.gloine.ie/search/window/14848/W04",
+      "[9] Mathew 13:4, parable of the sower",
+      "[10] John 10:11, I am the Good Shepherd",
+      "[11] Kilnasoolagh Church, Newmarket on Fergus, An Appreciation, Edwin R Bailey, 1992, page 31, (Clare County Library Ennis)"
+    ],
+    "Photo Gallery": [
+      "Studdert Memorial window, Richard Morris and Sons, Kennington Road, London, 1887 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary of the church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Studdert Memorial window, Richard Morris and Sons, Kennington Road, London (signature) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 O’Brien Coat of Arms, Circa 1921 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Three of the nave windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 O’Brien Coat of Arms with the Four Gospels, St Mark (winged Lion), St Luke (winged ox), St John (rising eagle) and St Mathew (winged figure) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lamb of God and Dove of Peace / Holy Spirit Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 La Touche Memorial Window, William Warrington and Son, London, 1842 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilnasoolagh Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Alpha and Omega, with IHS Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Donat O'Brien (1) James Pain (1) Kilnasoolagh (2) O'Brien Coat of Arms (1) Richard Morris and Sons (1) Stained glass (128) Studdert (1) William Warrington and Sons London (3)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:19.808803+00:00"
+}

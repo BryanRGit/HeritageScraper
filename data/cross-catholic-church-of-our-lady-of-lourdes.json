@@ -1,0 +1,212 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/cross-catholic-church-of-our-lady-of-lourdes",
+  "slug": "cross-catholic-church-of-our-lady-of-lourdes",
+  "title": "Cross, Catholic Church of Our Lady of Lourdes",
+  "metadata": {
+    "Church Name": "Our Lady of Lourdes’ Catholic Church",
+    "Address": "Cross",
+    "Eircode": "V15 V060",
+    "GPS Coordinates": "52.59974016670041, -9.77288003231364",
+    "Date Church Built": "August 1959",
+    "Parish": "Cross (Kilballyowen)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "John Thompson, Limerick"
+  },
+  "gps": {
+    "latitude": 52.59974016670041,
+    "longitude": -9.77288003231364
+  },
+  "stainedGlassWindowTitles": [
+    "Stations of the Cross: 1. Jesus is condemned to death 2. Jesus takes up his Cross 3. Jesus falls the first time 4. Jesus meets his Mother 5. Simon of Cyrene helps Jesus carry the Cross 6. Veronica wipes the face of Jesus 7. Jesus falls for the second time 8. Jesus meets the women of Jerusalem 9. Jesus falls for the third time 10. Jesus is stripped of his garments, Division of Robes. 11. Jesus is nailed to the Cross 12. Jesus dies on the Cross 13. Jesus is taken down from the Cross 14. Jesus is laid in the tomb",
+    "Mysteries of the Rosary: · Annunciation · Nativity and Presentation of Jesus · Ascension and Resurrection · Christ on the Mount of Olives and Christ in the temple · Crucifixion · Jesus Crowning Mary · Jesus torture and Crown of Thorns · Baptism of Jesus by John the Baptist",
+    "Jesus Crowning Mary (high) Baptism of Jesus by John the Baptist (ground floor) Ascension and Resurrection (ground floor)"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Stations of the Cross: 1. Jesus is condemned to death 2. Jesus takes up his Cross 3. Jesus falls the first time 4. Jesus meets his Mother 5. Simon of Cyrene helps Jesus carry the Cross 6. Veronica wipes the face of Jesus 7. Jesus falls for the second time 8. Jesus meets the women of Jerusalem 9. Jesus falls for the third time 10. Jesus is stripped of his garments, Division of Robes. 11. Jesus is nailed to the Cross 12. Jesus dies on the Cross 13. Jesus is taken down from the Cross 14. Jesus is laid in the tomb",
+      "images": []
+    },
+    {
+      "title": "Mysteries of the Rosary: · Annunciation · Nativity and Presentation of Jesus · Ascension and Resurrection · Christ on the Mount of Olives and Christ in the temple · Crucifixion · Jesus Crowning Mary · Jesus torture and Crown of Thorns · Baptism of Jesus by John the Baptist",
+      "images": [
+        {
+          "title": "Baptism of Jesus by John the Baptist",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-561x561.jpg"
+        },
+        {
+          "title": "Jesus torture and Crown of Thorns",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-torture-and-Crown-of-Thorns-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-torture-and-Crown-of-Thorns-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Jesus Crowning Mary (high) Baptism of Jesus by John the Baptist (ground floor) Ascension and Resurrection (ground floor)",
+      "images": [
+        {
+          "title": "Baptism of Jesus by John the Baptist",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "2nd and 1st Stations",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/2nd-and-1st-Stations-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/2nd-and-1st-Stations-561x561.jpg"
+    },
+    {
+      "title": "4th and 3rd Stations",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/4th-and-3rd-Stations-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/4th-and-3rd-Stations-561x561.jpg"
+    },
+    {
+      "title": "6th and 5th Stations",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/6th-and-5th-Stations-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/6th-and-5th-Stations-561x561.jpg"
+    },
+    {
+      "title": "8th and 7th Station",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/8th-and-7th-Station-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/8th-and-7th-Station-561x561.jpg"
+    },
+    {
+      "title": "10th and 9th Station",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/10th-and-9th-Station-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/10th-and-9th-Station-561x561.jpg"
+    },
+    {
+      "title": "12th and 11th Station",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/12th-and-11th-Station-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/12th-and-11th-Station-561x561.jpg"
+    },
+    {
+      "title": "14th and 13th Station",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/14th-and-13th-Station-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/14th-and-13th-Station-561x561.jpg"
+    },
+    {
+      "title": "Annunciation",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Annunciation-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Annunciation-561x561.jpg"
+    },
+    {
+      "title": "Ascension and Resurrection",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ascension-and-Resurrection-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ascension-and-Resurrection-561x561.jpg"
+    },
+    {
+      "title": "Baptism of Jesus by John the Baptist",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-561x561.jpg"
+    },
+    {
+      "title": "Christ on Mount of Olives, Christ in the temple",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-on-Mount-of-Olives-Christ-in-the-temple-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-on-Mount-of-Olives-Christ-in-the-temple-561x561.jpg"
+    },
+    {
+      "title": "Church Interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Intereior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Intereior-561x561.jpg"
+    },
+    {
+      "title": "Church Interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Interior-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Interior-5-561x561.jpg"
+    },
+    {
+      "title": "Cross Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cross-Church-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cross-Church-exterior-561x561.jpg"
+    },
+    {
+      "title": "Crucifixion",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-561x561.jpg"
+    },
+    {
+      "title": "Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Gallery-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Gallery-561x561.jpg"
+    },
+    {
+      "title": "Immaculate Conception",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Immaculate-Conception-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Immaculate-Conception-561x561.jpg"
+    },
+    {
+      "title": "Jesus crowning Mary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-crowning-Mary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-crowning-Mary-561x561.jpg"
+    },
+    {
+      "title": "Jesus torture and Crown of Thorns",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-torture-and-Crown-of-Thorns-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Jesus-torture-and-Crown-of-Thorns-561x561.jpg"
+    },
+    {
+      "title": "Life of Jesus and Mary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Life-of-Jesus-and-Mary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Life-of-Jesus-and-Mary-561x561.jpg"
+    },
+    {
+      "title": "Stations of the Cross on West Wall",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stations-of-the-Cross-on-West-Wall-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stations-of-the-Cross-on-West-Wall-561x561.jpg"
+    },
+    {
+      "title": "Resurrection",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Ascension-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Ascension-561x561.jpg"
+    },
+    {
+      "title": "The Nativity and Presentation of Jesus",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-and-Presentation-of-Jesus-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-and-Presentation-of-Jesus-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Baptism of Jesus by John the Baptist",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-of-Jesus-by-John-the-Baptist-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The original church in Cross was built in 1806 by Fr O’Gorman, which was renovated in 1870 and 1894 before it was demolished in 1958. The new church was designed by architect John Thompson and the contractor was Michael Halpin of Querrin. [1] The newly elected President Eamon de Valera attended the blessing of the new chapel in August 1959 by Bishop Rodgers. [2]",
+      "Church Interior showing west wall of the Stations of the Cross and north wall over entrance, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Stained Glass Windows": [
+      "The stained glass windows in the church include the Stations of the Cross and scenes from the lives of Jesus and Mary are by Willie Earley and Abbey Stained Glass Studios (Job 494 of 23 December 1958 for 32 windows).",
+      "There are two cartoon designs; a background cartoon and a figurative drawn layout on top of the cutline ‘Station of the Cross, influence Harry Clarke’. [3]",
+      "West Wall, Stations of the Cross",
+      "Window Title Stations of the Cross: 1. Jesus is condemned to death 2. Jesus takes up his Cross 3. Jesus falls the first time 4. Jesus meets his Mother 5. Simon of Cyrene helps Jesus carry the Cross 6. Veronica wipes the face of Jesus 7. Jesus falls for the second time 8. Jesus meets the women of Jerusalem 9. Jesus falls for the third time 10. Jesus is stripped of his garments, Division of Robes. 11. Jesus is nailed to the Cross 12. Jesus dies on the Cross 13. Jesus is taken down from the Cross 14. Jesus is laid in the tomb Artist Willie Earley, Abbey Stained Glass Location West Wall, facing Loop Head Date Window Installed 1959 Inscriptions None",
+      "Stations of the Cross, (West wall facing Loop Head), Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "9. Jesus falls for the third time, 10. Jesus is stripped of his garments, Division of Robes. Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "11. Jesus is nailed to the Cross, 12. Jesus dies on the Cross. Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "East Wall, Mysteries of the Rosary",
+      "Window Title Mysteries of the Rosary: · Annunciation · Nativity and Presentation of Jesus · Ascension and Resurrection · Christ on the Mount of Olives and Christ in the temple · Crucifixion · Jesus Crowning Mary · Jesus torture and Crown of Thorns · Baptism of Jesus by John the Baptist Artist Willie Earley, Abbey Stained Glass Studios Location East Wall, facing Carrigaholt Date Window Installed 1959 Inscriptions None",
+      "Life of Jesus and Mary, (east wall facing Carrigaholt), Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "The Nativity and Presentation of Jesus, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Annunciation, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "North Wall, Life of Jesus and Mary",
+      "Window Title Jesus Crowning Mary (high) Baptism of Jesus by John the Baptist (ground floor) Ascension and Resurrection (ground floor) Artist Willie Earley, Abbey Stained Glass Studios Location North Wall, at main entrance Date Window Installed 1959 Inscriptions None",
+      "North wall and Gallery. Crowning of Mary (top), Jesus Baptism (bottom left), Resurrection (bottom right), Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated history by Ciaran O’Murchada, page 116",
+      "[2] President at Church dedication, Irish Times, 17 August 1959",
+      "[3] Email from Finola Finlay on 14 November 2025"
+    ],
+    "Photo Gallery": [
+      "1. Jesus is condemned to death, 2. Jesus takes up his Cross Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 3. Jesus falls the first time, 4. Jesus meets his Mother Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 5. Simon of Cyrene helps Jesus carry the Cross, 6. Veronica wipes the face of Jesus Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 7. Jesus falls for the second time, 8. Jesus meets the women of Jerusalem Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 9. Jesus falls for the third time, 10. Jesus is stripped of his garments, Division of Robes. Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 11. Jesus is nailed to the Cross, 12. Jesus dies on the Cross Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 13. Jesus is taken down from the Cross 14. Jesus is laid in the tomb Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Annunciation Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ascension and Resurrection Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Baptism of Jesus by John the Baptist Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ on the Mount of Olives and Christ in the temple Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church Interior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church Interior showing west wall of the Stations of the Cross and north wall over entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cross Church, Our Lady of Lourdes Catholic Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Crucifixion of Christ Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 North wall and Gallery. Crowning of Mary (top), Jesus Baptism (bottom left), Resurrection (bottom right) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Immaculate Conception Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Jesus crowning Mary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Jesus torture and Crown of Thorns Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Life of Jesus and Mary, (east wall facing Carrigaholt) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Stations of the Cross, (West wall facing Loop Head) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Resurrection Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Nativity and Presentation of Jesus Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Stained glass (128) Willie Earley (4)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:54:00.024734+00:00"
+}

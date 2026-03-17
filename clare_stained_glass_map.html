@@ -1,0 +1,3971 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bb24c84379f52481aa98143e01e08255 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bb24c84379f52481aa98143e01e08255" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bb24c84379f52481aa98143e01e08255 = L.map(
+                "map_bb24c84379f52481aa98143e01e08255",
+                {
+                    center: [52.9045, -9.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0ec93555d69c55a92debd03556542ef4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_0ec93555d69c55a92debd03556542ef4.addTo(map_bb24c84379f52481aa98143e01e08255);
+        
+    
+            var marker_cluster_010a21838899e9e059e5544a3b88b687 = L.markerClusterGroup(
+                {}
+            );
+        
+    
+            var marker_28382cdf4f60ffb915e25c5a1efbc98e = L.marker(
+                [52.954188214128, -8.828082777945],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_821edbbaa983fc36843ce6da6b6199e6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_28382cdf4f60ffb915e25c5a1efbc98e.setIcon(icon_821edbbaa983fc36843ce6da6b6199e6);
+        
+    
+        var popup_c66d3562b3a65ff408e7071e3b3f55a9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c7b964c7694aee70841d1965da2425e3 = $(`<div id="html_c7b964c7694aee70841d1965da2425e3" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Immaculate Conception</b><br>Ballinruan<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ballinruan-catholic-church-of-the-immaculate-conception' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c66d3562b3a65ff408e7071e3b3f55a9.setContent(html_c7b964c7694aee70841d1965da2425e3);
+            
+        
+
+        marker_28382cdf4f60ffb915e25c5a1efbc98e.bindPopup(popup_c66d3562b3a65ff408e7071e3b3f55a9)
+        ;
+
+        
+    
+    
+            var marker_d783a9e5736f4ff14e5af3c30440868e = L.marker(
+                [52.733734311878, -9.062571129325],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d37304c57deee50d24369363379b4b1c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d783a9e5736f4ff14e5af3c30440868e.setIcon(icon_d37304c57deee50d24369363379b4b1c);
+        
+    
+        var popup_0e5912a237bc9a33addb76a184a171ef = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7a96bfc09a69b750eac85de0c1217260 = $(`<div id="html_7a96bfc09a69b750eac85de0c1217260" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Christ the King</b><br>Ballycorick<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ballycorick-catholic-church-of-christ-the-king' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0e5912a237bc9a33addb76a184a171ef.setContent(html_7a96bfc09a69b750eac85de0c1217260);
+            
+        
+
+        marker_d783a9e5736f4ff14e5af3c30440868e.bindPopup(popup_0e5912a237bc9a33addb76a184a171ef)
+        ;
+
+        
+    
+    
+            var marker_0c90e6011de1d87bfedc3f38d53efe3c = L.marker(
+                [52.78384288568916, -9.029951368241884],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_31b8ef762422200538a286b39744d60c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0c90e6011de1d87bfedc3f38d53efe3c.setIcon(icon_31b8ef762422200538a286b39744d60c);
+        
+    
+        var popup_32a96b2afcf03d9cd8637aaca4516e6c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_492a02ff24fcf74e1b0e19dcaef8644a = $(`<div id="html_492a02ff24fcf74e1b0e19dcaef8644a" style="width: 100.0%; height: 100.0%;"><b>St John the Baptist&#x27;s Catholic Church</b><br>Ballyea<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ballyea-st-john-the-baptists-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_32a96b2afcf03d9cd8637aaca4516e6c.setContent(html_492a02ff24fcf74e1b0e19dcaef8644a);
+            
+        
+
+        marker_0c90e6011de1d87bfedc3f38d53efe3c.bindPopup(popup_32a96b2afcf03d9cd8637aaca4516e6c)
+        ;
+
+        
+    
+    
+            var marker_66c71ab99f55d91d0c8facbedfddb42e = L.marker(
+                [53.113822691661, -9.151390636876],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_6197fbb51c8150e883dd6d65ba749a60 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_66c71ab99f55d91d0c8facbedfddb42e.setIcon(icon_6197fbb51c8150e883dd6d65ba749a60);
+        
+    
+        var popup_052d55a9d196ffd541159c5a55881860 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_13356516ca9e84dbbea1211bea928b87 = $(`<div id="html_13356516ca9e84dbbea1211bea928b87" style="width: 100.0%; height: 100.0%;"><b>St John the Baptist’s Catholic Church</b><br>Ballyvaughan<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ballyvaughan-st-john-the-baptists-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_052d55a9d196ffd541159c5a55881860.setContent(html_13356516ca9e84dbbea1211bea928b87);
+            
+        
+
+        marker_66c71ab99f55d91d0c8facbedfddb42e.bindPopup(popup_052d55a9d196ffd541159c5a55881860)
+        ;
+
+        
+    
+    
+            var marker_062f0532f2a2f7b47a8c01f3ba94e196 = L.marker(
+                [52.887378704216, -8.949129110644],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_7c51ae472a9b1723b0049e7ef25248e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_062f0532f2a2f7b47a8c01f3ba94e196.setIcon(icon_7c51ae472a9b1723b0049e7ef25248e8);
+        
+    
+        var popup_1a82188a80b9a82b0cde6129b63a8c0b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ea3d2eb56f2c1427779d3d7bf864f02c = $(`<div id="html_ea3d2eb56f2c1427779d3d7bf864f02c" style="width: 100.0%; height: 100.0%;"><b>Immaculate Conception Catholic Church</b><br>Barefield<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/barefield-immaculate-conception-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_1a82188a80b9a82b0cde6129b63a8c0b.setContent(html_ea3d2eb56f2c1427779d3d7bf864f02c);
+            
+        
+
+        marker_062f0532f2a2f7b47a8c01f3ba94e196.bindPopup(popup_1a82188a80b9a82b0cde6129b63a8c0b)
+        ;
+
+        
+    
+    
+            var marker_99d54bfad9ced82765c62266778d0300 = L.marker(
+                [52.714065295977, -9.589581196005],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f948d28679e2fceaa10f5df09ffd82e3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_99d54bfad9ced82765c62266778d0300.setIcon(icon_f948d28679e2fceaa10f5df09ffd82e3);
+        
+    
+        var popup_97a8773d649fe77c6090e6ef788ac666 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_639f14aedf2a6cef62914a51f303cc58 = $(`<div id="html_639f14aedf2a6cef62914a51f303cc58" style="width: 100.0%; height: 100.0%;"><b>St Senan’s Catholic Church</b><br>Bealaha<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/bealaha-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_97a8773d649fe77c6090e6ef788ac666.setContent(html_639f14aedf2a6cef62914a51f303cc58);
+            
+        
+
+        marker_99d54bfad9ced82765c62266778d0300.bindPopup(popup_97a8773d649fe77c6090e6ef788ac666)
+        ;
+
+        
+    
+    
+            var marker_3a4c8fa4cfc3c493469322df5746a98f = L.marker(
+                [52.786909398989, -8.732055671854],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_b2d06fe6a47f5744ef277edc3c48eaf7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3a4c8fa4cfc3c493469322df5746a98f.setIcon(icon_b2d06fe6a47f5744ef277edc3c48eaf7);
+        
+    
+        var popup_5eff72d469c5a18963b686c270a5b543 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_cc9ec7830cfa3421f192cf85c686ccfb = $(`<div id="html_cc9ec7830cfa3421f192cf85c686ccfb" style="width: 100.0%; height: 100.0%;"><b>The Lady Chapel</b><br>Belvoir<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/belvoir-the-lady-chapel' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5eff72d469c5a18963b686c270a5b543.setContent(html_cc9ec7830cfa3421f192cf85c686ccfb);
+            
+        
+
+        marker_3a4c8fa4cfc3c493469322df5746a98f.bindPopup(popup_5eff72d469c5a18963b686c270a5b543)
+        ;
+
+        
+    
+    
+            var marker_79597efb1466782218b1c3e2ca838ebb = L.marker(
+                [52.883155691849, -8.59928758284],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_33a660ecd66b22f7fbd56cfec335a5cc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_79597efb1466782218b1c3e2ca838ebb.setIcon(icon_33a660ecd66b22f7fbd56cfec335a5cc);
+        
+    
+        var popup_7e416b78d061a38ba378e532e8130b52 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5323d48b0c7e1fc5b523202a5ad24a8a = $(`<div id="html_5323d48b0c7e1fc5b523202a5ad24a8a" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Our Lady of the Assumption</b><br>Bodyke<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/bodyke-catholic-church-of-our-lady-of-the-assumption' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_7e416b78d061a38ba378e532e8130b52.setContent(html_5323d48b0c7e1fc5b523202a5ad24a8a);
+            
+        
+
+        marker_79597efb1466782218b1c3e2ca838ebb.bindPopup(popup_7e416b78d061a38ba378e532e8130b52)
+        ;
+
+        
+    
+    
+            var marker_b30f2fe8ccdbb7acfdc0e90ff7a7afbb = L.marker(
+                [53.030810292359, -8.932560099723],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f05d60b903d12306388a299130794507 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b30f2fe8ccdbb7acfdc0e90ff7a7afbb.setIcon(icon_f05d60b903d12306388a299130794507);
+        
+    
+        var popup_deb40ebae28ce0573499368b649ac192 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ef2a1b53149d98ad577547375c07f450 = $(`<div id="html_ef2a1b53149d98ad577547375c07f450" style="width: 100.0%; height: 100.0%;"><b>All Saints’ Catholic Church</b><br>Boston<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/boston-all-saints-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_deb40ebae28ce0573499368b649ac192.setContent(html_ef2a1b53149d98ad577547375c07f450);
+            
+        
+
+        marker_b30f2fe8ccdbb7acfdc0e90ff7a7afbb.bindPopup(popup_deb40ebae28ce0573499368b649ac192)
+        ;
+
+        
+    
+    
+            var marker_b50c3e79ebc53db0107323e02a28f648 = L.marker(
+                [52.761764318106, -8.526174504555],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_5a6de2cfc1c6b3d5f45af3c32c5a2050 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b50c3e79ebc53db0107323e02a28f648.setIcon(icon_5a6de2cfc1c6b3d5f45af3c32c5a2050);
+        
+    
+        var popup_3367aee7a2bd20f0f75d03b986a7851f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d9464ac562fc2a03b89ac19df2f8893b = $(`<div id="html_d9464ac562fc2a03b89ac19df2f8893b" style="width: 100.0%; height: 100.0%;"><b>St Thomas&#x27; Catholic Church</b><br>Bridgetown (Whitehill)<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/bridgetown-whitehill-st-thomas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_3367aee7a2bd20f0f75d03b986a7851f.setContent(html_d9464ac562fc2a03b89ac19df2f8893b);
+            
+        
+
+        marker_b50c3e79ebc53db0107323e02a28f648.bindPopup(popup_3367aee7a2bd20f0f75d03b986a7851f)
+        ;
+
+        
+    
+    
+            var marker_16ccc78b97cabb05b4428b752297b34e = L.marker(
+                [52.667696, -8.6903075],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_98e3883e2c7fd6e394435188b5ce10e0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_16ccc78b97cabb05b4428b752297b34e.setIcon(icon_98e3883e2c7fd6e394435188b5ce10e0);
+        
+    
+        var popup_e53c57802eb7018579778b2d321068d8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_941df6da31d7f40572f3a6be9af45f99 = $(`<div id="html_941df6da31d7f40572f3a6be9af45f99" style="width: 100.0%; height: 100.0%;"><b>St Peter&#x27;s Catholic Church</b><br>Broadford<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/broadford-st-peters-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_e53c57802eb7018579778b2d321068d8.setContent(html_941df6da31d7f40572f3a6be9af45f99);
+            
+        
+
+        marker_16ccc78b97cabb05b4428b752297b34e.bindPopup(popup_e53c57802eb7018579778b2d321068d8)
+        ;
+
+        
+    
+    
+            var marker_eee83450fde837688b812a51a1a7e9ad = L.marker(
+                [52.696634206314, -8.812075019261],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_8c9588586434329872c46acfc213f8ac = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_eee83450fde837688b812a51a1a7e9ad.setIcon(icon_8c9588586434329872c46acfc213f8ac);
+        
+    
+        var popup_93535069d2663ce4bcda5df0c3342a8c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7894e99f8d5782e813ac4fe75a50c2fa = $(`<div id="html_7894e99f8d5782e813ac4fe75a50c2fa" style="width: 100.0%; height: 100.0%;"><b>Bunratty Castle</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/bunratty-castle' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_93535069d2663ce4bcda5df0c3342a8c.setContent(html_7894e99f8d5782e813ac4fe75a50c2fa);
+            
+        
+
+        marker_eee83450fde837688b812a51a1a7e9ad.bindPopup(popup_93535069d2663ce4bcda5df0c3342a8c)
+        ;
+
+        
+    
+    
+            var marker_7473c805091581fbea1e4275e1208a26 = L.marker(
+                [52.640864584893, -9.135276930935],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3d943d2f7f2d8358bd41744bcf8fb779 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7473c805091581fbea1e4275e1208a26.setIcon(icon_3d943d2f7f2d8358bd41744bcf8fb779);
+        
+    
+        var popup_bf4573c986bb00d2bb17f9cefc09ebbf = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a2970dc2b4d5b0490f94ea509a051592 = $(`<div id="html_a2970dc2b4d5b0490f94ea509a051592" style="width: 100.0%; height: 100.0%;"><b>Cahiracon House</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cahiracon-house' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_bf4573c986bb00d2bb17f9cefc09ebbf.setContent(html_a2970dc2b4d5b0490f94ea509a051592);
+            
+        
+
+        marker_7473c805091581fbea1e4275e1208a26.bindPopup(popup_bf4573c986bb00d2bb17f9cefc09ebbf)
+        ;
+
+        
+    
+    
+            var marker_1e376b58342431e58fb6664f272187a0 = L.marker(
+                [52.602711502743, -9.709897297299],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2718df5743414cc468ca83d968ed4f16 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1e376b58342431e58fb6664f272187a0.setIcon(icon_2718df5743414cc468ca83d968ed4f16);
+        
+    
+        var popup_4b3ff71587f0ac6a2305337733bd9f31 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5cca8167a549f63d0bfc3e9f73257b1b = $(`<div id="html_5cca8167a549f63d0bfc3e9f73257b1b" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Blessed Virgin Mary</b><br>Carrigaholt<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/carrigaholt-catholic-church-of-the-blessed-virgin-mary' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_4b3ff71587f0ac6a2305337733bd9f31.setContent(html_5cca8167a549f63d0bfc3e9f73257b1b);
+            
+        
+
+        marker_1e376b58342431e58fb6664f272187a0.bindPopup(popup_4b3ff71587f0ac6a2305337733bd9f31)
+        ;
+
+        
+    
+    
+            var marker_4db40027b474bacb11828922f674ae1f = L.marker(
+                [52.718648311085, -8.927659200936],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_50afa8f8a5053c36bf02419f0bbf5d29 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4db40027b474bacb11828922f674ae1f.setIcon(icon_50afa8f8a5053c36bf02419f0bbf5d29);
+        
+    
+        var popup_3b7729bf952579857fd52de6317094f7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8d03b6feec7fb5b425b9523d2e6881b1 = $(`<div id="html_8d03b6feec7fb5b425b9523d2e6881b1" style="width: 100.0%; height: 100.0%;"><b>St Conaire’s Catholic Church</b><br>Carrigerry<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/carrigerry-st-conaires-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_3b7729bf952579857fd52de6317094f7.setContent(html_8d03b6feec7fb5b425b9523d2e6881b1);
+            
+        
+
+        marker_4db40027b474bacb11828922f674ae1f.bindPopup(popup_3b7729bf952579857fd52de6317094f7)
+        ;
+
+        
+    
+    
+            var marker_c8311422c73914f2ac4d5386d8ccea67 = L.marker(
+                [52.751187781222, -8.90993063753],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_fbb402a4bce754035cc1055e2e7ad166 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c8311422c73914f2ac4d5386d8ccea67.setIcon(icon_fbb402a4bce754035cc1055e2e7ad166);
+        
+    
+        var popup_43be2d2ba9609b62788f046d3842ed43 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5c7c80eaeb428234640264a53c69d096 = $(`<div id="html_5c7c80eaeb428234640264a53c69d096" style="width: 100.0%; height: 100.0%;"><b>Carrigoran House</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/carrigoran-house' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_43be2d2ba9609b62788f046d3842ed43.setContent(html_5c7c80eaeb428234640264a53c69d096);
+            
+        
+
+        marker_c8311422c73914f2ac4d5386d8ccea67.bindPopup(popup_43be2d2ba9609b62788f046d3842ed43)
+        ;
+
+        
+    
+    
+            var marker_0dbc2645c729d06e5762afa1452e9940 = L.marker(
+                [53.037692295871, -9.07645709304],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4992fdd482e0f535d0dcbb3bf009ec81 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0dbc2645c729d06e5762afa1452e9940.setIcon(icon_4992fdd482e0f535d0dcbb3bf009ec81);
+        
+    
+        var popup_dffb1b7559275879609872435b596e35 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_158b9bcc26be04643f2f6606c8258d75 = $(`<div id="html_158b9bcc26be04643f2f6606c8258d75" style="width: 100.0%; height: 100.0%;"><b>St Columba’s Catholic Church</b><br>Carron<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/carron-st-columbas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_dffb1b7559275879609872435b596e35.setContent(html_158b9bcc26be04643f2f6606c8258d75);
+            
+        
+
+        marker_0dbc2645c729d06e5762afa1452e9940.bindPopup(popup_dffb1b7559275879609872435b596e35)
+        ;
+
+        
+    
+    
+            var marker_37aef421586d529deb8d75738960d7fb = L.marker(
+                [52.818019712725, -9.008180708163],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_b2e7a178274120ac07f81620448a8531 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_37aef421586d529deb8d75738960d7fb.setIcon(icon_b2e7a178274120ac07f81620448a8531);
+        
+    
+        var popup_d49e8398d6ed9dd97253278221387259 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f4927be7b5a8e6abd79cbb95ac69bb05 = $(`<div id="html_f4927be7b5a8e6abd79cbb95ac69bb05" style="width: 100.0%; height: 100.0%;"><b>Eden Vale House</b><br>Clarecastle<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clarecastle-edenvale-house' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d49e8398d6ed9dd97253278221387259.setContent(html_f4927be7b5a8e6abd79cbb95ac69bb05);
+            
+        
+
+        marker_37aef421586d529deb8d75738960d7fb.bindPopup(popup_d49e8398d6ed9dd97253278221387259)
+        ;
+
+        
+    
+    
+            var marker_e4a1af71d0e53f80f1819c407d2463f4 = L.marker(
+                [52.816152308516, -8.966630608294],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_b8a7cbe5878604b191fb29e4522a80e4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e4a1af71d0e53f80f1819c407d2463f4.setIcon(icon_b8a7cbe5878604b191fb29e4522a80e4);
+        
+    
+        var popup_9b433561765fde32433fa70c9b92047f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_4305f7e926b1edd795cca26f471046ea = $(`<div id="html_4305f7e926b1edd795cca26f471046ea" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Oratory, Clarecastle Day Care Centre</b><br>Clarecastle<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clarecastle-st-josephs-oratory-clarecastle-day-care-centre' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_9b433561765fde32433fa70c9b92047f.setContent(html_4305f7e926b1edd795cca26f471046ea);
+            
+        
+
+        marker_e4a1af71d0e53f80f1819c407d2463f4.bindPopup(popup_9b433561765fde32433fa70c9b92047f)
+        ;
+
+        
+    
+    
+            var marker_6d42063dd92f349cd477e2efeda2b110 = L.marker(
+                [52.814922515682, -8.968621058841],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a5f8eb4e49e565637d5be1f3ba2aa69e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6d42063dd92f349cd477e2efeda2b110.setIcon(icon_a5f8eb4e49e565637d5be1f3ba2aa69e);
+        
+    
+        var popup_fb68599e773e11a9d94b1b807e0ab0eb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_48abcfba029dcec0da58c06662afd40e = $(`<div id="html_48abcfba029dcec0da58c06662afd40e" style="width: 100.0%; height: 100.0%;"><b>St Peter and St Paul’s Catholic Church</b><br>Clarecastle<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clarecastle-st-peter-and-st-pauls-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fb68599e773e11a9d94b1b807e0ab0eb.setContent(html_48abcfba029dcec0da58c06662afd40e);
+            
+        
+
+        marker_6d42063dd92f349cd477e2efeda2b110.bindPopup(popup_fb68599e773e11a9d94b1b807e0ab0eb)
+        ;
+
+        
+    
+    
+            var marker_86945acabd60649ad2c4968bccd1195a = L.marker(
+                [52.720381814391, -8.557925572879],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_00fd941c640e9e0c8532de9e9b84dd42 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_86945acabd60649ad2c4968bccd1195a.setIcon(icon_00fd941c640e9e0c8532de9e9b84dd42);
+        
+    
+        var popup_fedda9bf0b552826ce3d7193997cb617 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_35fe0cef4ca6675a1f67287c1124b8ab = $(`<div id="html_35fe0cef4ca6675a1f67287c1124b8ab" style="width: 100.0%; height: 100.0%;"><b>St Senan’s Catholic Church</b><br>Clonlara<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clonlara-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fedda9bf0b552826ce3d7193997cb617.setContent(html_35fe0cef4ca6675a1f67287c1124b8ab);
+            
+        
+
+        marker_86945acabd60649ad2c4968bccd1195a.bindPopup(popup_fedda9bf0b552826ce3d7193997cb617)
+        ;
+
+        
+    
+    
+            var marker_e11c2839c9131ca001f19abc62b136f6 = L.marker(
+                [52.717436287886, -8.838294199127],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_bf6da9790327fd8be8383eb468ad6fea = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e11c2839c9131ca001f19abc62b136f6.setIcon(icon_bf6da9790327fd8be8383eb468ad6fea);
+        
+    
+        var popup_56183c202a9c55d24afd64ebaf790c3c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_982eea3402591272884770c289ce97c6 = $(`<div id="html_982eea3402591272884770c289ce97c6" style="width: 100.0%; height: 100.0%;"><b>Our Lady of the Wells Catholic Church</b><br>Clonmoney<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clonmoney-our-lady-of-the-wells-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_56183c202a9c55d24afd64ebaf790c3c.setContent(html_982eea3402591272884770c289ce97c6);
+            
+        
+
+        marker_e11c2839c9131ca001f19abc62b136f6.bindPopup(popup_56183c202a9c55d24afd64ebaf790c3c)
+        ;
+
+        
+    
+    
+            var marker_d9a5ccd722741b95d59121be31d45e44 = L.marker(
+                [52.927704501398, -9.238753537293],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_88730bc0f1cebe95ffe4d36a8b7481d7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d9a5ccd722741b95d59121be31d45e44.setIcon(icon_88730bc0f1cebe95ffe4d36a8b7481d7);
+        
+    
+        var popup_b0463e299c1dfa245510505acd8cf97a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_3da298c9c47ccc5da6214faf098d42c4 = $(`<div id="html_3da298c9c47ccc5da6214faf098d42c4" style="width: 100.0%; height: 100.0%;"><b>St Columba’s Catholic Church</b><br>Cloonah (Clouna)<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cloonah-clouna-st-columbas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b0463e299c1dfa245510505acd8cf97a.setContent(html_3da298c9c47ccc5da6214faf098d42c4);
+            
+        
+
+        marker_d9a5ccd722741b95d59121be31d45e44.bindPopup(popup_b0463e299c1dfa245510505acd8cf97a)
+        ;
+
+        
+    
+    
+            var marker_fd64d421d45f056257afaae43812e4c5 = L.marker(
+                [52.867584881777, -9.274682397616],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2f6351d8b8538b0849a833e7c1666fcf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fd64d421d45f056257afaae43812e4c5.setIcon(icon_2f6351d8b8538b0849a833e7c1666fcf);
+        
+    
+        var popup_5eb5933dcaaa23110d4839567ba110d2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_0b52fafdd280baa7a9a32802e36300f0 = $(`<div id="html_0b52fafdd280baa7a9a32802e36300f0" style="width: 100.0%; height: 100.0%;"><b>Oratory of the Blessed Mary Ever Virgin</b><br>Cloonanaha<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cloonanaha-oratory-of-the-blessed-mary-ever-virgin' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5eb5933dcaaa23110d4839567ba110d2.setContent(html_0b52fafdd280baa7a9a32802e36300f0);
+            
+        
+
+        marker_fd64d421d45f056257afaae43812e4c5.bindPopup(popup_5eb5933dcaaa23110d4839567ba110d2)
+        ;
+
+        
+    
+    
+            var marker_3c33416f0f97e9e8be66a85c26b7bb46 = L.marker(
+                [52.863081788115, -8.86781878251],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a5ab760d88467e067ce4197e5a207cb1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3c33416f0f97e9e8be66a85c26b7bb46.setIcon(icon_a5ab760d88467e067ce4197e5a207cb1);
+        
+    
+        var popup_c48246f10a309d48beab8c3e91934ba8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c11d1a13b77200c4a67282bb9db5b97a = $(`<div id="html_c11d1a13b77200c4a67282bb9db5b97a" style="width: 100.0%; height: 100.0%;"><b>Blessed Pope John XXIII Catholic Church</b><br>Clooney<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/clooney-blessed-pope-john-xxiii-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c48246f10a309d48beab8c3e91934ba8.setContent(html_c11d1a13b77200c4a67282bb9db5b97a);
+            
+        
+
+        marker_3c33416f0f97e9e8be66a85c26b7bb46.bindPopup(popup_c48246f10a309d48beab8c3e91934ba8)
+        ;
+
+        
+    
+    
+            var marker_2d7b3676b2827fa6d66dfebbbe75cc38 = L.marker(
+                [52.942981609582, -8.57259356816],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_06aa9ddd0600987c3b69d3576d209f12 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2d7b3676b2827fa6d66dfebbbe75cc38.setIcon(icon_06aa9ddd0600987c3b69d3576d209f12);
+        
+    
+        var popup_f3b81746ccb434eba295a45e932100d8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c2a8575bc3f064f8d41461c9bd3d7f95 = $(`<div id="html_c2a8575bc3f064f8d41461c9bd3d7f95" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Cloonusker (Clonusker)<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cloonusker-clonusker-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_f3b81746ccb434eba295a45e932100d8.setContent(html_c2a8575bc3f064f8d41461c9bd3d7f95);
+            
+        
+
+        marker_2d7b3676b2827fa6d66dfebbbe75cc38.bindPopup(popup_f3b81746ccb434eba295a45e932100d8)
+        ;
+
+        
+    
+    
+            var marker_a6ee16e1b6de15752445400b8f0e0b14 = L.marker(
+                [52.830871601045, -9.183502210855],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d9a26c2e688c9d11955bd58d57eefa77 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a6ee16e1b6de15752445400b8f0e0b14.setIcon(icon_d9a26c2e688c9d11955bd58d57eefa77);
+        
+    
+        var popup_3d0cf1ff54be9ad561d5c1fa6301d130 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9f9f09986dacde3b63fcd0f9d96e0788 = $(`<div id="html_9f9f09986dacde3b63fcd0f9d96e0788" style="width: 100.0%; height: 100.0%;"><b>St Michael the Archangel Catholic Church</b><br>Connolly<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/connolly-st-michael-the-archangel-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_3d0cf1ff54be9ad561d5c1fa6301d130.setContent(html_9f9f09986dacde3b63fcd0f9d96e0788);
+            
+        
+
+        marker_a6ee16e1b6de15752445400b8f0e0b14.bindPopup(popup_3d0cf1ff54be9ad561d5c1fa6301d130)
+        ;
+
+        
+    
+    
+            var marker_7b583a183cc54ed21475426e7d325099 = L.marker(
+                [52.649940090557, -9.215706488684],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4ff11e1725ac30abaf1733bc6402f4da = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7b583a183cc54ed21475426e7d325099.setIcon(icon_4ff11e1725ac30abaf1733bc6402f4da);
+        
+    
+        var popup_5500cc1ce9d9deb5d3c5a78cf5453fed = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f96ffecb1c2c83202ffd39499a147f8a = $(`<div id="html_f96ffecb1c2c83202ffd39499a147f8a" style="width: 100.0%; height: 100.0%;"><b>St Benedict’s Catholic Church</b><br>Coolmeen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/coolmeen-st-benedicts-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5500cc1ce9d9deb5d3c5a78cf5453fed.setContent(html_f96ffecb1c2c83202ffd39499a147f8a);
+            
+        
+
+        marker_7b583a183cc54ed21475426e7d325099.bindPopup(popup_5500cc1ce9d9deb5d3c5a78cf5453fed)
+        ;
+
+        
+    
+    
+            var marker_ea0de0c7b9d9ca65449163126c102be7 = L.marker(
+                [52.702909695312, -9.420289466819],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_266a85c3ceccdd5c84b231b5fd55634e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ea0de0c7b9d9ca65449163126c102be7.setIcon(icon_266a85c3ceccdd5c84b231b5fd55634e);
+        
+    
+        var popup_178419c91596d225b36a56efcca81005 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_04613529a161c7b108f63922e7423374 = $(`<div id="html_04613529a161c7b108f63922e7423374" style="width: 100.0%; height: 100.0%;"><b>St Senan&#x27;s Catholic Church</b><br>Cooraclare<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cooraclare-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_178419c91596d225b36a56efcca81005.setContent(html_04613529a161c7b108f63922e7423374);
+            
+        
+
+        marker_ea0de0c7b9d9ca65449163126c102be7.bindPopup(popup_178419c91596d225b36a56efcca81005)
+        ;
+
+        
+    
+    
+            var marker_cbf738110a219f14e7b000124172578d = L.marker(
+                [52.805736704173, -9.346930966408],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_78f10d555e1bb8896d4f38ab7d228939 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cbf738110a219f14e7b000124172578d.setIcon(icon_78f10d555e1bb8896d4f38ab7d228939);
+        
+    
+        var popup_05db38fe5081e04de958297281873a42 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f6071fb46524755460b588dff2d38ce5 = $(`<div id="html_f6071fb46524755460b588dff2d38ce5" style="width: 100.0%; height: 100.0%;"><b>The Most Holy Redeemer Catholic Church</b><br>Coore<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/coore-the-most-holy-redeemer-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_05db38fe5081e04de958297281873a42.setContent(html_f6071fb46524755460b588dff2d38ce5);
+            
+        
+
+        marker_cbf738110a219f14e7b000124172578d.bindPopup(popup_05db38fe5081e04de958297281873a42)
+        ;
+
+        
+    
+    
+            var marker_51c401594ea5c54f09cdcde38055e771 = L.marker(
+                [52.945481093109, -9.062394774082],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f1d6fb3216651c9715f2e9e955ecb5cd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_51c401594ea5c54f09cdcde38055e771.setIcon(icon_f1d6fb3216651c9715f2e9e955ecb5cd);
+        
+    
+        var popup_95e90cc7173d38fa2bbdd3672572ca24 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9f1bed539268d63f21325595e371ef5f = $(`<div id="html_9f1bed539268d63f21325595e371ef5f" style="width: 100.0%; height: 100.0%;"><b>Clare Heritage Museum,  formerly St Catherine’s Church of Ireland</b><br>Corofin<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/corofin-clare-heritage-museum-formerly-st-catherines-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_95e90cc7173d38fa2bbdd3672572ca24.setContent(html_9f1bed539268d63f21325595e371ef5f);
+            
+        
+
+        marker_51c401594ea5c54f09cdcde38055e771.bindPopup(popup_95e90cc7173d38fa2bbdd3672572ca24)
+        ;
+
+        
+    
+    
+            var marker_77cda2edfa2b3c1182b8701a98f39ff8 = L.marker(
+                [52.944759117879, -9.062913027156],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_34abd797d9686bcf5a909d7a7e135109 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_77cda2edfa2b3c1182b8701a98f39ff8.setIcon(icon_34abd797d9686bcf5a909d7a7e135109);
+        
+    
+        var popup_c3c5823beaed6823d10e309236829a5e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_34bc3e4c2f23cb4910228e267fcaa132 = $(`<div id="html_34bc3e4c2f23cb4910228e267fcaa132" style="width: 100.0%; height: 100.0%;"><b>St Brigid’s Catholic Church</b><br>Corofin<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/corofin-st-brigids-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c3c5823beaed6823d10e309236829a5e.setContent(html_34bc3e4c2f23cb4910228e267fcaa132);
+            
+        
+
+        marker_77cda2edfa2b3c1182b8701a98f39ff8.bindPopup(popup_c3c5823beaed6823d10e309236829a5e)
+        ;
+
+        
+    
+    
+            var marker_3694fb63e6acffeb878c3f6339402aeb = L.marker(
+                [52.691618517363, -9.227920933267],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_7eb37d08973b0d3a7be07d01fc33f933 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3694fb63e6acffeb878c3f6339402aeb.setIcon(icon_7eb37d08973b0d3a7be07d01fc33f933);
+        
+    
+        var popup_cb5529b2ccec920f306ad04662af0c4a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9c163d191568b2e290e8ca16f45271b0 = $(`<div id="html_9c163d191568b2e290e8ca16f45271b0" style="width: 100.0%; height: 100.0%;"><b>St Mary&#x27;s Catholic Church</b><br>Cranny<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cranny-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_cb5529b2ccec920f306ad04662af0c4a.setContent(html_9c163d191568b2e290e8ca16f45271b0);
+            
+        
+
+        marker_3694fb63e6acffeb878c3f6339402aeb.bindPopup(popup_cb5529b2ccec920f306ad04662af0c4a)
+        ;
+
+        
+    
+    
+            var marker_2ee7a00daa161e2f804e1be2f85285f0 = L.marker(
+                [52.697991194529, -8.755508404577],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_bfaacfb6c204b5e919ffe274dbcfb505 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2ee7a00daa161e2f804e1be2f85285f0.setIcon(icon_bfaacfb6c204b5e919ffe274dbcfb505);
+        
+    
+        var popup_c8478cfb87e156437ff2604656c5b22d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_b87986110be66ebc381c464dd569c081 = $(`<div id="html_b87986110be66ebc381c464dd569c081" style="width: 100.0%; height: 100.0%;"><b>St John’s Catholic Church</b><br>Cratloe<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cratloe-st-johns-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c8478cfb87e156437ff2604656c5b22d.setContent(html_b87986110be66ebc381c464dd569c081);
+            
+        
+
+        marker_2ee7a00daa161e2f804e1be2f85285f0.bindPopup(popup_c8478cfb87e156437ff2604656c5b22d)
+        ;
+
+        
+    
+    
+            var marker_04c69da21a9afd603f1199575682c187 = L.marker(
+                [52.745966107001, -9.429835867803],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_90f922e8d4e849a19f05946e774285a1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_04c69da21a9afd603f1199575682c187.setIcon(icon_90f922e8d4e849a19f05946e774285a1);
+        
+    
+        var popup_62a39b32cf5bdb798063fefbaef0f500 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d1b2e57d31364c02caedd08440acaab2 = $(`<div id="html_d1b2e57d31364c02caedd08440acaab2" style="width: 100.0%; height: 100.0%;"><b> St Mary&#x27;s Catholic Church</b><br>Cree<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cree-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_62a39b32cf5bdb798063fefbaef0f500.setContent(html_d1b2e57d31364c02caedd08440acaab2);
+            
+        
+
+        marker_04c69da21a9afd603f1199575682c187.bindPopup(popup_62a39b32cf5bdb798063fefbaef0f500)
+        ;
+
+        
+    
+    
+            var marker_e4357a985e1c33237a1823bef3efe4ba = L.marker(
+                [52.598662205319, -9.773002467013],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_ae61e1b8fe87b513e389b3c9fec15fe6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e4357a985e1c33237a1823bef3efe4ba.setIcon(icon_ae61e1b8fe87b513e389b3c9fec15fe6);
+        
+    
+        var popup_2ba403005f648e200a75f23e41cea892 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_90bce7934075129d1b49f2620bbf4cd5 = $(`<div id="html_90bce7934075129d1b49f2620bbf4cd5" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Our Lady of Lourdes</b><br>Cross<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/cross-catholic-church-of-our-lady-of-lourdes' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2ba403005f648e200a75f23e41cea892.setContent(html_90bce7934075129d1b49f2620bbf4cd5);
+            
+        
+
+        marker_e4357a985e1c33237a1823bef3efe4ba.bindPopup(popup_2ba403005f648e200a75f23e41cea892)
+        ;
+
+        
+    
+    
+            var marker_165d891df2096805a321a52851f83442 = L.marker(
+                [52.938366701332, -8.900512312027],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_23ba15cd93945bbc3d714d036cd64366 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_165d891df2096805a321a52851f83442.setIcon(icon_23ba15cd93945bbc3d714d036cd64366);
+        
+    
+        var popup_5f7855256e7291e34f9e760a4df45612 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1142ec15d69abb2d3b6ff72b1f9bd103 = $(`<div id="html_1142ec15d69abb2d3b6ff72b1f9bd103" style="width: 100.0%; height: 100.0%;"><b>St Cronan&#x27;s Catholic Church</b><br>Crusheen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/crusheen-st-cronans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5f7855256e7291e34f9e760a4df45612.setContent(html_1142ec15d69abb2d3b6ff72b1f9bd103);
+            
+        
+
+        marker_165d891df2096805a321a52851f83442.bindPopup(popup_5f7855256e7291e34f9e760a4df45612)
+        ;
+
+        
+    
+    
+            var marker_3cfead001e6966fcb7fef73e913b3fa1 = L.marker(
+                [53.025812079676, -9.366988273974],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_15ad1923deb51812e47f091e65d11851 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3cfead001e6966fcb7fef73e913b3fa1.setIcon(icon_15ad1923deb51812e47f091e65d11851);
+        
+    
+        var popup_97686b53ca8e71714b00025ef83c9998 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_37e64e84524ab4e7bb692f72cbe5a7fe = $(`<div id="html_37e64e84524ab4e7bb692f72cbe5a7fe" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Holy Rosary</b><br>Doolin<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/doolin-catholic-church-of-the-holy-rosary' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_97686b53ca8e71714b00025ef83c9998.setContent(html_37e64e84524ab4e7bb692f72cbe5a7fe);
+            
+        
+
+        marker_3cfead001e6966fcb7fef73e913b3fa1.bindPopup(popup_97686b53ca8e71714b00025ef83c9998)
+        ;
+
+        
+    
+    
+            var marker_5e0fbc4c267837a2466e5a25b652a888 = L.marker(
+                [52.623289116949, -9.646565480924],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_01540cd93d01a442753121ce27f4d255 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5e0fbc4c267837a2466e5a25b652a888.setIcon(icon_01540cd93d01a442753121ce27f4d255);
+        
+    
+        var popup_a04c69dcac0f7ad2c770e7abfd4b0f77 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ccc0a2de4f4813bcca6e529c8180f45e = $(`<div id="html_ccc0a2de4f4813bcca6e529c8180f45e" style="width: 100.0%; height: 100.0%;"><b>Holy Spirit Catholic Church</b><br>Doonaha<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/doonaha-holy-spirit-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_a04c69dcac0f7ad2c770e7abfd4b0f77.setContent(html_ccc0a2de4f4813bcca6e529c8180f45e);
+            
+        
+
+        marker_5e0fbc4c267837a2466e5a25b652a888.bindPopup(popup_a04c69dcac0f7ad2c770e7abfd4b0f77)
+        ;
+
+        
+    
+    
+            var marker_4a6b611c8d90a5b302bc3e6d7e8c6fb2 = L.marker(
+                [52.73080031049, -9.529672465068],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_edbad701e3af83bc9f42cf73ac87613d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4a6b611c8d90a5b302bc3e6d7e8c6fb2.setIcon(icon_edbad701e3af83bc9f42cf73ac87613d);
+        
+    
+        var popup_da8882af7227900b0bd620be2d260b35 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_0e73dd59f3657385c92047dad7a442c0 = $(`<div id="html_0e73dd59f3657385c92047dad7a442c0" style="width: 100.0%; height: 100.0%;"><b>Our Lady Assumed into Heaven Catholic Church</b><br>Doonbeg<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/doonbeg-our-lady-assumed-into-heaven-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_da8882af7227900b0bd620be2d260b35.setContent(html_0e73dd59f3657385c92047dad7a442c0);
+            
+        
+
+        marker_4a6b611c8d90a5b302bc3e6d7e8c6fb2.bindPopup(popup_da8882af7227900b0bd620be2d260b35)
+        ;
+
+        
+    
+    
+            var marker_c6c92c8bcd387bb52e64e390e7275d3d = L.marker(
+                [52.831956596501, -8.918732474055],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_72a541228e4793ea916bac9227c3e17a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c6c92c8bcd387bb52e64e390e7275d3d.setIcon(icon_72a541228e4793ea916bac9227c3e17a);
+        
+    
+        var popup_5c2390f0c0231652a7327c75bc504ef6 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_548ff3277d1c51444a8ed74eb41ffc59 = $(`<div id="html_548ff3277d1c51444a8ed74eb41ffc59" style="width: 100.0%; height: 100.0%;"><b>St Brecan&#x27;s Catholic Church</b><br>Doora<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/doora-st-brecans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5c2390f0c0231652a7327c75bc504ef6.setContent(html_548ff3277d1c51444a8ed74eb41ffc59);
+            
+        
+
+        marker_c6c92c8bcd387bb52e64e390e7275d3d.bindPopup(popup_5c2390f0c0231652a7327c75bc504ef6)
+        ;
+
+        
+    
+    
+            var marker_c12bd61e6f625c6cc6992cc770c74cce = L.marker(
+                [52.782628886766, -8.906548874875],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_ab9bf78c65ddfcb3e4722b136a12ea4e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c12bd61e6f625c6cc6992cc770c74cce.setIcon(icon_ab9bf78c65ddfcb3e4722b136a12ea4e);
+        
+    
+        var popup_ed453e2fc8c79017a4099581abccd9ed = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9c6a9d439c9a4855c0657fd7ef92df0b = $(`<div id="html_9c6a9d439c9a4855c0657fd7ef92df0b" style="width: 100.0%; height: 100.0%;"><b>Dromoland Castle</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/dromoland-castle-2' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ed453e2fc8c79017a4099581abccd9ed.setContent(html_9c6a9d439c9a4855c0657fd7ef92df0b);
+            
+        
+
+        marker_c12bd61e6f625c6cc6992cc770c74cce.bindPopup(popup_ed453e2fc8c79017a4099581abccd9ed)
+        ;
+
+        
+    
+    
+            var marker_7f9bd10f3f92ca66751233cc951f1650 = L.marker(
+                [52.894927697673, -8.726010308008],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_efe049428c121e72f6f8e047a084e69a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7f9bd10f3f92ca66751233cc951f1650.setIcon(icon_efe049428c121e72f6f8e047a084e69a);
+        
+    
+        var popup_b1c8528597bf6916c0726034fc68c55c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7250018c4e26291507a1f2f033aff880 = $(`<div id="html_7250018c4e26291507a1f2f033aff880" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Immaculate Conception</b><br>Drumcharley<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/drumcharley-catholic-church-of-the-immaculate-conception' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b1c8528597bf6916c0726034fc68c55c.setContent(html_7250018c4e26291507a1f2f033aff880);
+            
+        
+
+        marker_7f9bd10f3f92ca66751233cc951f1650.bindPopup(popup_b1c8528597bf6916c0726034fc68c55c)
+        ;
+
+        
+    
+    
+            var marker_f94260b43adf42f93df78ba970d3caf0 = L.marker(
+                [52.902109982866, -9.05799469401],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_82b589fc187b61b87c5907f626b00f90 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f94260b43adf42f93df78ba970d3caf0.setIcon(icon_82b589fc187b61b87c5907f626b00f90);
+        
+    
+        var popup_55c1fbbb6223532c2a2d76e0d9752e43 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_28cb2406e02c071f063c293e90f79067 = $(`<div id="html_28cb2406e02c071f063c293e90f79067" style="width: 100.0%; height: 100.0%;"><b>St Tola’s Catholic Church</b><br>Dysart<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/dysart-st-tolas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_55c1fbbb6223532c2a2d76e0d9752e43.setContent(html_28cb2406e02c071f063c293e90f79067);
+            
+        
+
+        marker_f94260b43adf42f93df78ba970d3caf0.bindPopup(popup_55c1fbbb6223532c2a2d76e0d9752e43)
+        ;
+
+        
+    
+    
+            var marker_cce7b4d90c84dff2136d69faba9fb457 = L.marker(
+                [52.832899518699, -9.003801666668],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_979ed6c77354d130dc362457bc02b95a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cce7b4d90c84dff2136d69faba9fb457.setIcon(icon_979ed6c77354d130dc362457bc02b95a);
+        
+    
+        var popup_d1e43c7118bbefb24c770fecd2616842 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_442a4d0f7e64f4757c88e3d1a83f4e5e = $(`<div id="html_442a4d0f7e64f4757c88e3d1a83f4e5e" style="width: 100.0%; height: 100.0%;"><b> Cahercalla, Saint John of God Catholic Chapel</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-cahercalla-saint-john-of-god-catholic-chapel' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d1e43c7118bbefb24c770fecd2616842.setContent(html_442a4d0f7e64f4757c88e3d1a83f4e5e);
+            
+        
+
+        marker_cce7b4d90c84dff2136d69faba9fb457.bindPopup(popup_d1e43c7118bbefb24c770fecd2616842)
+        ;
+
+        
+    
+    
+            var marker_6994d5995d32974ce4d0dd38bc6ad235 = L.marker(
+                [52.837156184407, -8.991176173552],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_aa2e7bc50d555226af70a2cb6ce31e27 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6994d5995d32974ce4d0dd38bc6ad235.setIcon(icon_aa2e7bc50d555226af70a2cb6ce31e27);
+        
+    
+        var popup_6b1461ea44a3f5d83b36d38353e216d2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9f35441296f2136f540f9d96df9639bf = $(`<div id="html_9f35441296f2136f540f9d96df9639bf" style="width: 100.0%; height: 100.0%;"><b> Revenue Commissioners Office</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-revenue-commissioners-office' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_6b1461ea44a3f5d83b36d38353e216d2.setContent(html_9f35441296f2136f540f9d96df9639bf);
+            
+        
+
+        marker_6994d5995d32974ce4d0dd38bc6ad235.bindPopup(popup_6b1461ea44a3f5d83b36d38353e216d2)
+        ;
+
+        
+    
+    
+            var marker_39da2a5415f13243314e693d55cbe5eb = L.marker(
+                [52.841799884495, -8.98327187122],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_eac4d8ffe79f2fa629602df4420e8e18 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_39da2a5415f13243314e693d55cbe5eb.setIcon(icon_eac4d8ffe79f2fa629602df4420e8e18);
+        
+    
+        var popup_0d015099df3e1cf67a2936cd17d46350 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_3da50af9babe224dce10039c26f19ca9 = $(`<div id="html_3da50af9babe224dce10039c26f19ca9" style="width: 100.0%; height: 100.0%;"><b>Catholic Cathedral of SS Peter and Paul</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-catholic-cathedral-of-ss-peter-and-paul' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0d015099df3e1cf67a2936cd17d46350.setContent(html_3da50af9babe224dce10039c26f19ca9);
+            
+        
+
+        marker_39da2a5415f13243314e693d55cbe5eb.bindPopup(popup_0d015099df3e1cf67a2936cd17d46350)
+        ;
+
+        
+    
+    
+            var marker_ea06a64093dde87715d7a81f422def0c = L.marker(
+                [52.854009593303, -8.950745560672],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_8777e7dc7f1d1cdde47a38bfb7bdfc2a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ea06a64093dde87715d7a81f422def0c.setIcon(icon_8777e7dc7f1d1cdde47a38bfb7bdfc2a);
+        
+    
+        var popup_8d67a111d45df76ca939d930304680d3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_267e726d3d124b52e7746cf5dc2a111c = $(`<div id="html_267e726d3d124b52e7746cf5dc2a111c" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Our Lady, Fahy Hall, Roslevan</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-catholic-church-of-our-lady-fahy-hall-roslevan' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_8d67a111d45df76ca939d930304680d3.setContent(html_267e726d3d124b52e7746cf5dc2a111c);
+            
+        
+
+        marker_ea06a64093dde87715d7a81f422def0c.bindPopup(popup_8d67a111d45df76ca939d930304680d3)
+        ;
+
+        
+    
+    
+            var marker_4099a52be361e5da91f9dd6d772a6a0d = L.marker(
+                [52.847738295257, -8.992963195309],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_134c4e48dadfb99d53ef1ca358157cd8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4099a52be361e5da91f9dd6d772a6a0d.setIcon(icon_134c4e48dadfb99d53ef1ca358157cd8);
+        
+    
+        var popup_5673143e819158ee538bb0694e93e98b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7ec0fc5a76f8fee347d5ad60e4ccfde1 = $(`<div id="html_7ec0fc5a76f8fee347d5ad60e4ccfde1" style="width: 100.0%; height: 100.0%;"><b>Christ the King Catholic Oratory, Cloughleigh</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-christ-the-king-catholic-oratory-cloughleigh' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5673143e819158ee538bb0694e93e98b.setContent(html_7ec0fc5a76f8fee347d5ad60e4ccfde1);
+            
+        
+
+        marker_4099a52be361e5da91f9dd6d772a6a0d.bindPopup(popup_5673143e819158ee538bb0694e93e98b)
+        ;
+
+        
+    
+    
+            var marker_65a8e3ae1fb53b93af1be4b6c433db72 = L.marker(
+                [52.844137220105, -8.981818533028],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_9733c79f45ae0960942ef58f368532a6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_65a8e3ae1fb53b93af1be4b6c433db72.setIcon(icon_9733c79f45ae0960942ef58f368532a6);
+        
+    
+        var popup_c5a6caa5a1293e6c87ba917a656950b5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9a83cf6dc6b5d667a597833e9ad1c6c2 = $(`<div id="html_9a83cf6dc6b5d667a597833e9ad1c6c2" style="width: 100.0%; height: 100.0%;"><b>Clare Museum</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-clare-museum' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c5a6caa5a1293e6c87ba917a656950b5.setContent(html_9a83cf6dc6b5d667a597833e9ad1c6c2);
+            
+        
+
+        marker_65a8e3ae1fb53b93af1be4b6c433db72.bindPopup(popup_c5a6caa5a1293e6c87ba917a656950b5)
+        ;
+
+        
+    
+    
+            var marker_f8a02c6ab3d40e95465662963a944bd8 = L.marker(
+                [52.846989497937, -8.985466002014],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_be0205a53b8554cd2501bda65c7e7ded = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f8a02c6ab3d40e95465662963a944bd8.setIcon(icon_be0205a53b8554cd2501bda65c7e7ded);
+        
+    
+        var popup_10dd65e68a2bc78facb12bd69dd91c5b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d59d673e4564c8fe52575cdbbd3c6c27 = $(`<div id="html_d59d673e4564c8fe52575cdbbd3c6c27" style="width: 100.0%; height: 100.0%;"><b>Colaiste Muire Secondary School</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-colaiste-muire-secondary-school' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_10dd65e68a2bc78facb12bd69dd91c5b.setContent(html_d59d673e4564c8fe52575cdbbd3c6c27);
+            
+        
+
+        marker_f8a02c6ab3d40e95465662963a944bd8.bindPopup(popup_10dd65e68a2bc78facb12bd69dd91c5b)
+        ;
+
+        
+    
+    
+            var marker_de364db052407476178c3254c1936ff7 = L.marker(
+                [52.859261693833, -8.978877239385],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_64df8bb13743c93c21032d84de7e4161 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_de364db052407476178c3254c1936ff7.setIcon(icon_64df8bb13743c93c21032d84de7e4161);
+        
+    
+        var popup_d57546cd264245788da3aea25a7754fb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_670a85df88cf96d8e3ee6f45485f6c77 = $(`<div id="html_670a85df88cf96d8e3ee6f45485f6c77" style="width: 100.0%; height: 100.0%;"><b>former Our Lady’s Psychiatric Hospital Chapel, derelict</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-former-our-ladys-psychiatric-hospital-chapel-derelict' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d57546cd264245788da3aea25a7754fb.setContent(html_670a85df88cf96d8e3ee6f45485f6c77);
+            
+        
+
+        marker_de364db052407476178c3254c1936ff7.bindPopup(popup_d57546cd264245788da3aea25a7754fb)
+        ;
+
+        
+    
+    
+            var marker_1a3174801e7760614923fd36357660a9 = L.marker(
+                [52.8546366, -9.0845416],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_7f4c94662b5fd2eda9d8d943396d1200 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1a3174801e7760614923fd36357660a9.setIcon(icon_7f4c94662b5fd2eda9d8d943396d1200);
+        
+    
+        var popup_2d5e95acdb915d4ddb8077b5fceb38e6 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9579d51218c8c079e69c8c111d708754 = $(`<div id="html_9579d51218c8c079e69c8c111d708754" style="width: 100.0%; height: 100.0%;"><b>General Hospital Chapel</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-general-hospital-chapel' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2d5e95acdb915d4ddb8077b5fceb38e6.setContent(html_9579d51218c8c079e69c8c111d708754);
+            
+        
+
+        marker_1a3174801e7760614923fd36357660a9.bindPopup(popup_2d5e95acdb915d4ddb8077b5fceb38e6)
+        ;
+
+        
+    
+    
+            var marker_8f7dcb5dd3ed6ee038a0cdcafdb6d760 = L.marker(
+                [52.844790086544, -8.979163900474],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_67c8429e48c6117517823c75b2b6ad7d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8f7dcb5dd3ed6ee038a0cdcafdb6d760.setIcon(icon_67c8429e48c6117517823c75b2b6ad7d);
+        
+    
+        var popup_fd4ece523b868f8280d7e71df5d51890 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d4cb8c75855eb033e0334196f6b0e292 = $(`<div id="html_d4cb8c75855eb033e0334196f6b0e292" style="width: 100.0%; height: 100.0%;"><b>Poor Clare Monastery</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-poor-clare-monastery' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fd4ece523b868f8280d7e71df5d51890.setContent(html_d4cb8c75855eb033e0334196f6b0e292);
+            
+        
+
+        marker_8f7dcb5dd3ed6ee038a0cdcafdb6d760.bindPopup(popup_fd4ece523b868f8280d7e71df5d51890)
+        ;
+
+        
+    
+    
+            var marker_1598cc55aae7ea03af6cbec52f069d19 = L.marker(
+                [52.845466003216, -8.986280220089],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3e073a0b574d520d3d4a84397c2adb66 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1598cc55aae7ea03af6cbec52f069d19.setIcon(icon_3e073a0b574d520d3d4a84397c2adb66);
+        
+    
+        var popup_00ecf465eb972d690a30a4061d9cd318 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_722112328be647f3fea0fceb72016ed7 = $(`<div id="html_722112328be647f3fea0fceb72016ed7" style="width: 100.0%; height: 100.0%;"><b>St Columba’s Church of Ireland, Drumcliffe</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-columbas-church-of-ireland-drumcliffe' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_00ecf465eb972d690a30a4061d9cd318.setContent(html_722112328be647f3fea0fceb72016ed7);
+            
+        
+
+        marker_1598cc55aae7ea03af6cbec52f069d19.bindPopup(popup_00ecf465eb972d690a30a4061d9cd318)
+        ;
+
+        
+    
+    
+            var marker_abe43a1b99a218671cf18b4b9e7ce6bc = L.marker(
+                [53.175879846, -8.146006147],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3a5d2f245106984fa74fe5f6a733132b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_abe43a1b99a218671cf18b4b9e7ce6bc.setIcon(icon_3a5d2f245106984fa74fe5f6a733132b);
+        
+    
+        var popup_9c7b3e1f12903f70c6347a301f445580 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_24db51af63ed9e59c0ad83365328f10f = $(`<div id="html_24db51af63ed9e59c0ad83365328f10f" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s College</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-flannans-college' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_9c7b3e1f12903f70c6347a301f445580.setContent(html_24db51af63ed9e59c0ad83365328f10f);
+            
+        
+
+        marker_abe43a1b99a218671cf18b4b9e7ce6bc.bindPopup(popup_9c7b3e1f12903f70c6347a301f445580)
+        ;
+
+        
+    
+    
+            var marker_70a232dbcfce3ddf6c623dad6ae612d7 = L.marker(
+                [52.867561286719, -9.078192817549],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_86c2919381d22905f377b43430d06f6e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_70a232dbcfce3ddf6c623dad6ae612d7.setIcon(icon_86c2919381d22905f377b43430d06f6e);
+        
+    
+        var popup_72e81c1589b4f6baddf44d7e53098bc4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c6901dfbd17e64cd7535a2741c66294e = $(`<div id="html_c6901dfbd17e64cd7535a2741c66294e" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Catholic Church, Lifford</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-josephs-catholic-church-lifford' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_72e81c1589b4f6baddf44d7e53098bc4.setContent(html_c6901dfbd17e64cd7535a2741c66294e);
+            
+        
+
+        marker_70a232dbcfce3ddf6c623dad6ae612d7.bindPopup(popup_72e81c1589b4f6baddf44d7e53098bc4)
+        ;
+
+        
+    
+    
+            var marker_c051688235739bab5786413e9e8be2e3 = L.marker(
+                [52.844697885609, -8.981099533374],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_50e28fade6da20899cd99d7260ccd0b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c051688235739bab5786413e9e8be2e3.setIcon(icon_50e28fade6da20899cd99d7260ccd0b8);
+        
+    
+        var popup_d263846592db1d558cc852a5687af512 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_3aa4d947f7ea1e33842d5968d420c4b4 = $(`<div id="html_3aa4d947f7ea1e33842d5968d420c4b4" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Immaculate Conception Franciscan Friary Church</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-marys-immaculate-conception-franciscan-friary-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d263846592db1d558cc852a5687af512.setContent(html_3aa4d947f7ea1e33842d5968d420c4b4);
+            
+        
+
+        marker_c051688235739bab5786413e9e8be2e3.bindPopup(popup_d263846592db1d558cc852a5687af512)
+        ;
+
+        
+    
+    
+            var marker_82ef469fdf30db2f7196fd5183174674 = L.marker(
+                [52.841643897277, -8.978820158624],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_29618396d6ff830879d8bf23ef12a608 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_82ef469fdf30db2f7196fd5183174674.setIcon(icon_29618396d6ff830879d8bf23ef12a608);
+        
+    
+        var popup_0d8d42933be238585393167abc115b32 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_49fd9b50291d7739ae4f20c6afd66a98 = $(`<div id="html_49fd9b50291d7739ae4f20c6afd66a98" style="width: 100.0%; height: 100.0%;"><b>St. Xavier’s Sisters of Mercy Convent</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-xaviers-sisters-of-mercy-convent' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0d8d42933be238585393167abc115b32.setContent(html_49fd9b50291d7739ae4f20c6afd66a98);
+            
+        
+
+        marker_82ef469fdf30db2f7196fd5183174674.bindPopup(popup_0d8d42933be238585393167abc115b32)
+        ;
+
+        
+    
+    
+            var marker_d3423b5b104f550f53ebb569fa88959f = L.marker(
+                [52.843534184081, -8.981710909392],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2b6004c00417800044378f3d0cfb1c9b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d3423b5b104f550f53ebb569fa88959f.setIcon(icon_2b6004c00417800044378f3d0cfb1c9b);
+        
+    
+        var popup_8c578960727f92794d36ad567ce19e23 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2ffdad6f0598ecbdea7f1d9a1c42c0da = $(`<div id="html_2ffdad6f0598ecbdea7f1d9a1c42c0da" style="width: 100.0%; height: 100.0%;"><b>Temple Gate Hotel</b><br>Ennis<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennis-temple-gate-hotel' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_8c578960727f92794d36ad567ce19e23.setContent(html_2ffdad6f0598ecbdea7f1d9a1c42c0da);
+            
+        
+
+        marker_d3423b5b104f550f53ebb569fa88959f.bindPopup(popup_8c578960727f92794d36ad567ce19e23)
+        ;
+
+        
+    
+    
+            var marker_f1fce64e229c0eaa7d3b9f147dc2dc73 = L.marker(
+                [52.938751682145, -9.295904286809],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f3d1634a2e3c86f3cb587f78957a5a21 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f1fce64e229c0eaa7d3b9f147dc2dc73.setIcon(icon_f3d1634a2e3c86f3cb587f78957a5a21);
+        
+    
+        var popup_5914000850e816307a5ff2ef5f6afbd6 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d71573441fa4ff797ad6d42279b37a59 = $(`<div id="html_d71573441fa4ff797ad6d42279b37a59" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Our Lady and St Michael</b><br>Ennistymon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ennistymon-catholic-church-of-our-lady-and-st-michael' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5914000850e816307a5ff2ef5f6afbd6.setContent(html_d71573441fa4ff797ad6d42279b37a59);
+            
+        
+
+        marker_f1fce64e229c0eaa7d3b9f147dc2dc73.bindPopup(popup_5914000850e816307a5ff2ef5f6afbd6)
+        ;
+
+        
+    
+    
+            var marker_0fefb67be6accd93c684b27db16a3ff6 = L.marker(
+                [53.124348392302, -9.274653731508],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_912e1ede17657096fad0a80378b2c399 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0fefb67be6accd93c684b27db16a3ff6.setIcon(icon_912e1ede17657096fad0a80378b2c399);
+        
+    
+        var popup_5ebddc27da0244808c5d239ad148f5cb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d65ce8e8a11046eb81458e59da5aea8f = $(`<div id="html_d65ce8e8a11046eb81458e59da5aea8f" style="width: 100.0%; height: 100.0%;"><b>St Patrick&#x27;s Catholic Church</b><br>Fanore<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/fanore-st-patricks-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5ebddc27da0244808c5d239ad148f5cb.setContent(html_d65ce8e8a11046eb81458e59da5aea8f);
+            
+        
+
+        marker_0fefb67be6accd93c684b27db16a3ff6.bindPopup(popup_5ebddc27da0244808c5d239ad148f5cb)
+        ;
+
+        
+    
+    
+            var marker_ff0f43876d77b52a6c7be8a5760c40f9 = L.marker(
+                [52.926945687703, -8.646793863106],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0218b358b2d3ea404a22b991b057690c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ff0f43876d77b52a6c7be8a5760c40f9.setIcon(icon_0218b358b2d3ea404a22b991b057690c);
+        
+    
+        var popup_7d1ef8acf814ca5bf40c100970bf9800 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_00745fef716b26427f85f44ceb16a4d9 = $(`<div id="html_00745fef716b26427f85f44ceb16a4d9" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Feakle<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/feakle-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_7d1ef8acf814ca5bf40c100970bf9800.setContent(html_00745fef716b26427f85f44ceb16a4d9);
+            
+        
+
+        marker_ff0f43876d77b52a6c7be8a5760c40f9.bindPopup(popup_7d1ef8acf814ca5bf40c100970bf9800)
+        ;
+
+        
+    
+    
+            var marker_9fe0d0366273037d1f2aa38c634047e3 = L.marker(
+                [52.98726131813, -8.64676410735],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_1b0de79f39d534814a04eb04eeb9d677 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9fe0d0366273037d1f2aa38c634047e3.setIcon(icon_1b0de79f39d534814a04eb04eeb9d677);
+        
+    
+        var popup_083167f4c2cb0938dc3b644e11d1a66e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2d5f0a60b8a8f05a39bf0960cffb5c9d = $(`<div id="html_2d5f0a60b8a8f05a39bf0960cffb5c9d" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Flagmount<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/flagmount-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_083167f4c2cb0938dc3b644e11d1a66e.setContent(html_2d5f0a60b8a8f05a39bf0960cffb5c9d);
+            
+        
+
+        marker_9fe0d0366273037d1f2aa38c634047e3.bindPopup(popup_083167f4c2cb0938dc3b644e11d1a66e)
+        ;
+
+        
+    
+    
+            var marker_568931acf824ec8a67077ef0ff0aabf2 = L.marker(
+                [52.799075815267, -8.477409430071],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_dcd0806616486a8ac490e0b73ab28953 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_568931acf824ec8a67077ef0ff0aabf2.setIcon(icon_dcd0806616486a8ac490e0b73ab28953);
+        
+    
+        var popup_564748dd73fe6d469945b3d252a94ad2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_f069ab913a76b92e08815abe412d89d2 = $(`<div id="html_f069ab913a76b92e08815abe412d89d2" style="width: 100.0%; height: 100.0%;"><b>Sacred Heart and St Lua&#x27;s Catholic Church</b><br>Garraunboy<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/garraunboy-sacred-heart-and-st-luas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_564748dd73fe6d469945b3d252a94ad2.setContent(html_f069ab913a76b92e08815abe412d89d2);
+            
+        
+
+        marker_568931acf824ec8a67077ef0ff0aabf2.bindPopup(popup_564748dd73fe6d469945b3d252a94ad2)
+        ;
+
+        
+    
+    
+            var marker_8e5b934734012e31fabbb0b437209051 = L.marker(
+                [52.876143894566, -9.176678838756],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_fb5b7c3ebfda8e05888838edee1d108f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8e5b934734012e31fabbb0b437209051.setIcon(icon_fb5b7c3ebfda8e05888838edee1d108f);
+        
+    
+        var popup_286c14554a572cd5a5bb72bdf9b16d72 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_47710296c57a38d416d99b68f5b8ffa0 = $(`<div id="html_47710296c57a38d416d99b68f5b8ffa0" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Immaculate Conception</b><br>Inagh<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/inagh-catholic-church-of-the-immaculate-conception' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_286c14554a572cd5a5bb72bdf9b16d72.setContent(html_47710296c57a38d416d99b68f5b8ffa0);
+            
+        
+
+        marker_8e5b934734012e31fabbb0b437209051.bindPopup(popup_286c14554a572cd5a5bb72bdf9b16d72)
+        ;
+
+        
+    
+    
+            var marker_168a6d06e2a01eb516bc896eff048971 = L.marker(
+                [52.822478214662, -9.05907771972],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_ff3991ac31baa2999c3038d719a08941 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_168a6d06e2a01eb516bc896eff048971.setIcon(icon_ff3991ac31baa2999c3038d719a08941);
+        
+    
+        var popup_ad932af7eec9ac415b436bef051b5b13 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_e3992c0c46090176f8c5af1821f35998 = $(`<div id="html_e3992c0c46090176f8c5af1821f35998" style="width: 100.0%; height: 100.0%;"><b>Our Lady of the Wayside Catholic Church</b><br>Inch<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/inch-our-lady-of-the-wayside-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ad932af7eec9ac415b436bef051b5b13.setContent(html_e3992c0c46090176f8c5af1821f35998);
+            
+        
+
+        marker_168a6d06e2a01eb516bc896eff048971.bindPopup(popup_ad932af7eec9ac415b436bef051b5b13)
+        ;
+
+        
+    
+    
+            var marker_f23bc5034bba04a6ee1f86718638484d = L.marker(
+                [52.578656488368, -9.867931124693],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d1a5ec4680e8ae12fa01c99d0d7286fb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f23bc5034bba04a6ee1f86718638484d.setIcon(icon_d1a5ec4680e8ae12fa01c99d0d7286fb);
+        
+    
+        var popup_dff4b7527c1e54f5683327dcf718cdf6 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c43ac817af52429efe37b5dadeb85dc7 = $(`<div id="html_c43ac817af52429efe37b5dadeb85dc7" style="width: 100.0%; height: 100.0%;"><b>Our Lady Star of the Sea Catholic Church, Church of the Little Ark</b><br>Kilbaha<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilbaha-our-lady-star-of-the-sea-catholic-church-church-of-the-little-ark' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_dff4b7527c1e54f5683327dcf718cdf6.setContent(html_c43ac817af52429efe37b5dadeb85dc7);
+            
+        
+
+        marker_f23bc5034bba04a6ee1f86718638484d.bindPopup(popup_dff4b7527c1e54f5683327dcf718cdf6)
+        ;
+
+        
+    
+    
+            var marker_43fd5eb19fa1eb739911c75f8324c7a3 = L.marker(
+                [52.801575885528, -8.56722202551],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_cb92949509a4463ad414b7a94f9c9bc2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_43fd5eb19fa1eb739911c75f8324c7a3.setIcon(icon_cb92949509a4463ad414b7a94f9c9bc2);
+        
+    
+        var popup_fde1a7752146210b93eff5fe2e00b77d = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d2ad6ea5229f5193ec8aed7243b24502 = $(`<div id="html_d2ad6ea5229f5193ec8aed7243b24502" style="width: 100.0%; height: 100.0%;"><b>Kilbane,	St Mary&#x27;s Catholic Church</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilbanest-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fde1a7752146210b93eff5fe2e00b77d.setContent(html_d2ad6ea5229f5193ec8aed7243b24502);
+            
+        
+
+        marker_43fd5eb19fa1eb739911c75f8324c7a3.bindPopup(popup_fde1a7752146210b93eff5fe2e00b77d)
+        ;
+
+        
+    
+    
+            var marker_b1780852438402f4dd79709d5a3df430 = L.marker(
+                [52.951749792766, -8.649122271989],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d51ffe2f83d117f99f204a3024ea6c2b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b1780852438402f4dd79709d5a3df430.setIcon(icon_d51ffe2f83d117f99f204a3024ea6c2b);
+        
+    
+        var popup_ef7cb2e896719ccecfdb24237e65df7a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6853e0ee3ac25eedaed1e19186f23606 = $(`<div id="html_6853e0ee3ac25eedaed1e19186f23606" style="width: 100.0%; height: 100.0%;"><b>St Josephs Catholic Church</b><br>Kilclaren<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilclaren-st-josephs-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ef7cb2e896719ccecfdb24237e65df7a.setContent(html_6853e0ee3ac25eedaed1e19186f23606);
+            
+        
+
+        marker_b1780852438402f4dd79709d5a3df430.bindPopup(popup_ef7cb2e896719ccecfdb24237e65df7a)
+        ;
+
+        
+    
+    
+            var marker_56773088b3398a2203bc55fdf8cf9fa2 = L.marker(
+                [52.672551112563, -9.10805267706],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_27d29ac1a7302543178c35922c183560 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_56773088b3398a2203bc55fdf8cf9fa2.setIcon(icon_27d29ac1a7302543178c35922c183560);
+        
+    
+        var popup_511c3840110ff040fad942d53bb153cd = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_b7b5a0c097d62d01b9ef6602871751c6 = $(`<div id="html_b7b5a0c097d62d01b9ef6602871751c6" style="width: 100.0%; height: 100.0%;"><b>St Michael’s Catholic Church</b><br>Kildysart<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kildysart-st-michaels-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_511c3840110ff040fad942d53bb153cd.setContent(html_b7b5a0c097d62d01b9ef6602871751c6);
+            
+        
+
+        marker_56773088b3398a2203bc55fdf8cf9fa2.bindPopup(popup_511c3840110ff040fad942d53bb153cd)
+        ;
+
+        
+    
+    
+            var marker_996f1adc989e56d55ee96aad0673518a = L.marker(
+                [52.990639518476, -9.217076510758],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f33fb94750dd09a037f810d34540ca76 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_996f1adc989e56d55ee96aad0673518a.setIcon(icon_f33fb94750dd09a037f810d34540ca76);
+        
+    
+        var popup_e0755e61a4460e584c518c998387b343 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7f0474af50295a288f1ba36f5ce24f9d = $(`<div id="html_7f0474af50295a288f1ba36f5ce24f9d" style="width: 100.0%; height: 100.0%;"><b>Church of Ireland, St Fachan</b><br>Kilfenora Cathedral<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilfenora-cathedral-church-of-ireland-st-fachan' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_e0755e61a4460e584c518c998387b343.setContent(html_7f0474af50295a288f1ba36f5ce24f9d);
+            
+        
+
+        marker_996f1adc989e56d55ee96aad0673518a.bindPopup(popup_e0755e61a4460e584c518c998387b343)
+        ;
+
+        
+    
+    
+            var marker_ab4cf7cf94b33b7ece50b4645a56c121 = L.marker(
+                [52.990055006458, -9.219239460872],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_04d0959e8cd3b83c6ed3b06490967def = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ab4cf7cf94b33b7ece50b4645a56c121.setIcon(icon_04d0959e8cd3b83c6ed3b06490967def);
+        
+    
+        var popup_fdbfbc6b29dd7bb30a4fbcbbf0cc38a7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_7428d005c3d27ba41c808cf3a18c125a = $(`<div id="html_7428d005c3d27ba41c808cf3a18c125a" style="width: 100.0%; height: 100.0%;"><b>St Fachanan’s Catholic Church</b><br>Kilfenora<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilfenora-st-fachanans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fdbfbc6b29dd7bb30a4fbcbbf0cc38a7.setContent(html_7428d005c3d27ba41c808cf3a18c125a);
+            
+        
+
+        marker_ab4cf7cf94b33b7ece50b4645a56c121.bindPopup(popup_fdbfbc6b29dd7bb30a4fbcbbf0cc38a7)
+        ;
+
+        
+    
+    
+            var marker_022f35296c35339971bbb0a4145df8aa = L.marker(
+                [52.676993605065, -9.645522269255],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_561575fc2c687113c79bb91fb05b334d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_022f35296c35339971bbb0a4145df8aa.setIcon(icon_561575fc2c687113c79bb91fb05b334d);
+        
+    
+        var popup_a7eb613ed2e6239781b2398dec2cdd60 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d0aec8145e1bd351b7869544d2534492 = $(`<div id="html_d0aec8145e1bd351b7869544d2534492" style="width: 100.0%; height: 100.0%;"><b>Immaculate Conception and St Senan’s Catholic Church</b><br>Kilkee<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilkee-immaculate-conception-and-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_a7eb613ed2e6239781b2398dec2cdd60.setContent(html_d0aec8145e1bd351b7869544d2534492);
+            
+        
+
+        marker_022f35296c35339971bbb0a4145df8aa.bindPopup(popup_a7eb613ed2e6239781b2398dec2cdd60)
+        ;
+
+        
+    
+    
+            var marker_e2ef4f5fa8c126df586b3a921610c268 = L.marker(
+                [52.806357384104, -8.750232331804],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3c6c5702aa247d5f05bdd30514d2d65d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e2ef4f5fa8c126df586b3a921610c268.setIcon(icon_3c6c5702aa247d5f05bdd30514d2d65d);
+        
+    
+        var popup_0382882f287681f81f7dc8cdb821cd93 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9dca883f49228d1373731a6bb6f3517d = $(`<div id="html_9dca883f49228d1373731a6bb6f3517d" style="width: 100.0%; height: 100.0%;"><b>St Senan&#x27;s Catholic Church</b><br>Kilkishen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilkishen-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0382882f287681f81f7dc8cdb821cd93.setContent(html_9dca883f49228d1373731a6bb6f3517d);
+            
+        
+
+        marker_e2ef4f5fa8c126df586b3a921610c268.bindPopup(popup_0382882f287681f81f7dc8cdb821cd93)
+        ;
+
+        
+    
+    
+            var marker_b0a438d9e12ec9547756cc49688d5641 = L.marker(
+                [52.807542417574, -8.43545347845],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_7deb0af00ae01d5960774ce2cf9776a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b0a438d9e12ec9547756cc49688d5641.setIcon(icon_7deb0af00ae01d5960774ce2cf9776a9);
+        
+    
+        var popup_b18870e08f0dd1a56027f31d4dfbd8d5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_64ba17480c17710b809684ca74559713 = $(`<div id="html_64ba17480c17710b809684ca74559713" style="width: 100.0%; height: 100.0%;"><b>Our Lady and St Lua’s Catholic Church</b><br>Killaloe Ballina<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/killaloe-ballina-our-lady-and-st-luas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b18870e08f0dd1a56027f31d4dfbd8d5.setContent(html_64ba17480c17710b809684ca74559713);
+            
+        
+
+        marker_b0a438d9e12ec9547756cc49688d5641.bindPopup(popup_b18870e08f0dd1a56027f31d4dfbd8d5)
+        ;
+
+        
+    
+    
+            var marker_8f7fc2fc89e57ec4465379baf163d5f4 = L.marker(
+                [52.806851497296, -8.444531331046],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_54f63a9ce156236aa2f40c489b157138 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8f7fc2fc89e57ec4465379baf163d5f4.setIcon(icon_54f63a9ce156236aa2f40c489b157138);
+        
+    
+        var popup_c103ee6e087e764e10ae299644bc1d4c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_e8b37df4315dcd83a746f2cdb6b22ef0 = $(`<div id="html_e8b37df4315dcd83a746f2cdb6b22ef0" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s Catholic Church</b><br>Killaloe<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/killaloe-st-flannans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c103ee6e087e764e10ae299644bc1d4c.setContent(html_e8b37df4315dcd83a746f2cdb6b22ef0);
+            
+        
+
+        marker_8f7fc2fc89e57ec4465379baf163d5f4.bindPopup(popup_c103ee6e087e764e10ae299644bc1d4c)
+        ;
+
+        
+    
+    
+            var marker_d1e4f2b0d8a5baf30fb9268c46addaab = L.marker(
+                [52.806300009976, -8.439063815604],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_7912b8e72b0a60c7b075e2fc68e8fb61 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d1e4f2b0d8a5baf30fb9268c46addaab.setIcon(icon_7912b8e72b0a60c7b075e2fc68e8fb61);
+        
+    
+        var popup_a206ed24110bca7fedab05c4df33937a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2313c2075b51bf4671786a238889b7d4 = $(`<div id="html_2313c2075b51bf4671786a238889b7d4" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s Church of Ireland Cathedral</b><br>Killaloe<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/killaloe-st-flannans-church-of-ireland-cathedral' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_a206ed24110bca7fedab05c4df33937a.setContent(html_2313c2075b51bf4671786a238889b7d4);
+            
+        
+
+        marker_d1e4f2b0d8a5baf30fb9268c46addaab.bindPopup(popup_a206ed24110bca7fedab05c4df33937a)
+        ;
+
+        
+    
+    
+            var marker_e29547b17f7acb76f80395f395b52274 = L.marker(
+                [52.614546708118, -9.411105164053],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0672985b0d68b058982927aa2aa2bedc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e29547b17f7acb76f80395f395b52274.setIcon(icon_0672985b0d68b058982927aa2aa2bedc);
+        
+    
+        var popup_3b4ecac24eef80d30c6a37c3b1d31d8a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_791d2055f25d1eb9d842de1b3b651d3e = $(`<div id="html_791d2055f25d1eb9d842de1b3b651d3e" style="width: 100.0%; height: 100.0%;"><b>St Imy’s Catholic Church</b><br>Killimer<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/killimer-st-imys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_3b4ecac24eef80d30c6a37c3b1d31d8a.setContent(html_791d2055f25d1eb9d842de1b3b651d3e);
+            
+        
+
+        marker_e29547b17f7acb76f80395f395b52274.bindPopup(popup_3b4ecac24eef80d30c6a37c3b1d31d8a)
+        ;
+
+        
+    
+    
+            var marker_6fa777e4c2bcc3aaa3557b669a3fa6af = L.marker(
+                [52.819820606531, -9.108894387776],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_1506ecf19efb013007fc8f1d4d8664b9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6fa777e4c2bcc3aaa3557b669a3fa6af.setIcon(icon_1506ecf19efb013007fc8f1d4d8664b9);
+        
+    
+        var popup_68c39b97581856ce65b698b029078b73 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_83c9b576354f0945ab1e0b00ff5e91cf = $(`<div id="html_83c9b576354f0945ab1e0b00ff5e91cf" style="width: 100.0%; height: 100.0%;"><b>St John the Baptist’s Catholic Church</b><br>Kilmaley<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilmaley-st-john-the-baptists-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_68c39b97581856ce65b698b029078b73.setContent(html_83c9b576354f0945ab1e0b00ff5e91cf);
+            
+        
+
+        marker_6fa777e4c2bcc3aaa3557b669a3fa6af.bindPopup(popup_68c39b97581856ce65b698b029078b73)
+        ;
+
+        
+    
+    
+            var marker_41397a5722054e00bf5177e5509d5025 = L.marker(
+                [52.722660392859, -9.320371732731],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d1f9d0a0c8be17666702076ad9da99fc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_41397a5722054e00bf5177e5509d5025.setIcon(icon_d1f9d0a0c8be17666702076ad9da99fc);
+        
+    
+        var popup_84deabea60f289f4e55220e31c056ecb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6566092e71e8df3ac61f16a60990e537 = $(`<div id="html_6566092e71e8df3ac61f16a60990e537" style="width: 100.0%; height: 100.0%;"><b>St Michael the Archangel&#x27;s Catholic Church</b><br>Kilmihil<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilmihil-st-michael-the-archangels-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_84deabea60f289f4e55220e31c056ecb.setContent(html_6566092e71e8df3ac61f16a60990e537);
+            
+        
+
+        marker_41397a5722054e00bf5177e5509d5025.bindPopup(popup_84deabea60f289f4e55220e31c056ecb)
+        ;
+
+        
+    
+    
+            var marker_9e8083a2672c8728675259d5cdc0a489 = L.marker(
+                [52.657461800919, -9.308044132454],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_dc0861a45d79148f33b048999db6f6ee = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9e8083a2672c8728675259d5cdc0a489.setIcon(icon_dc0861a45d79148f33b048999db6f6ee);
+        
+    
+        var popup_326dab8c47a6df7cb7e811d09983f36c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ee4dba4e3f1348df1e1273d1d528c6dd = $(`<div id="html_ee4dba4e3f1348df1e1273d1d528c6dd" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Kilmurray McMahon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilmurray-mcmahon-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_326dab8c47a6df7cb7e811d09983f36c.setContent(html_ee4dba4e3f1348df1e1273d1d528c6dd);
+            
+        
+
+        marker_9e8083a2672c8728675259d5cdc0a489.bindPopup(popup_326dab8c47a6df7cb7e811d09983f36c)
+        ;
+
+        
+    
+    
+            var marker_1810f76c0aa7700f44cfac5e32b39ee7 = L.marker(
+                [52.775602798339, -8.783685261749],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0fd53c37b58b7d357aec3788d1bf7b83 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1810f76c0aa7700f44cfac5e32b39ee7.setIcon(icon_0fd53c37b58b7d357aec3788d1bf7b83);
+        
+    
+        var popup_bd23d425cecc04d7b061f9dea5f03e7b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_38bd4cc30f08f5fd9f942b4e267a5679 = $(`<div id="html_38bd4cc30f08f5fd9f942b4e267a5679" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Kilmurry<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilmurry-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_bd23d425cecc04d7b061f9dea5f03e7b.setContent(html_38bd4cc30f08f5fd9f942b4e267a5679);
+            
+        
+
+        marker_1810f76c0aa7700f44cfac5e32b39ee7.bindPopup(popup_bd23d425cecc04d7b061f9dea5f03e7b)
+        ;
+
+        
+    
+    
+            var marker_cb24f6adf0a5b6a35dd46ee435fec8ce = L.marker(
+                [52.972141999273, -9.07963668419],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4abf67810467b4ab7c8058d5a621d3a7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cb24f6adf0a5b6a35dd46ee435fec8ce.setIcon(icon_4abf67810467b4ab7c8058d5a621d3a7);
+        
+    
+        var popup_edb9d554e00aae1b5b39e71405502fbf = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_203747d9d54b46bbc4ce698896f06715 = $(`<div id="html_203747d9d54b46bbc4ce698896f06715" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Catholic Church</b><br>Kilnaboy<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilnaboy-st-josephs-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_edb9d554e00aae1b5b39e71405502fbf.setContent(html_203747d9d54b46bbc4ce698896f06715);
+            
+        
+
+        marker_cb24f6adf0a5b6a35dd46ee435fec8ce.bindPopup(popup_edb9d554e00aae1b5b39e71405502fbf)
+        ;
+
+        
+    
+    
+            var marker_937cd2a47ad4df8f4531db9fe3f3a90f = L.marker(
+                [52.867561286719, -9.078192817549],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_137a4134afea5567e1bef5675c7354d1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_937cd2a47ad4df8f4531db9fe3f3a90f.setIcon(icon_137a4134afea5567e1bef5675c7354d1);
+        
+    
+        var popup_2ae79febb0fb9ffcb89eb817f2002e97 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6508fb98481cf0620fd6f81290ca9b51 = $(`<div id="html_6508fb98481cf0620fd6f81290ca9b51" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Catholic Church</b><br>Kilnamona<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilnamona-st-josephs-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2ae79febb0fb9ffcb89eb817f2002e97.setContent(html_6508fb98481cf0620fd6f81290ca9b51);
+            
+        
+
+        marker_937cd2a47ad4df8f4531db9fe3f3a90f.bindPopup(popup_2ae79febb0fb9ffcb89eb817f2002e97)
+        ;
+
+        
+    
+    
+            var marker_a40e501c3cec0ebf180b2bf3ca59674a = L.marker(
+                [52.760519186389, -8.908288035965],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3c3acccba33eadfc6bb33e856d205ca7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a40e501c3cec0ebf180b2bf3ca59674a.setIcon(icon_3c3acccba33eadfc6bb33e856d205ca7);
+        
+    
+        var popup_ab9b906d89dcf6580b632a8021f1be53 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1ea32adf511e5eb7fdbb56ac543880fe = $(`<div id="html_1ea32adf511e5eb7fdbb56ac543880fe" style="width: 100.0%; height: 100.0%;"><b>Kilnasoolagh Church of Ireland</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilnasoolagh-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ab9b906d89dcf6580b632a8021f1be53.setContent(html_1ea32adf511e5eb7fdbb56ac543880fe);
+            
+        
+
+        marker_a40e501c3cec0ebf180b2bf3ca59674a.bindPopup(popup_ab9b906d89dcf6580b632a8021f1be53)
+        ;
+
+        
+    
+    
+            var marker_e3369808caf8479ecd830df20d177dbf = L.marker(
+                [52.641711199024, -9.484240873477],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a06d3f3536ca8f25b8606ccf5d99cbad = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e3369808caf8479ecd830df20d177dbf.setIcon(icon_a06d3f3536ca8f25b8606ccf5d99cbad);
+        
+    
+        var popup_38ff8009881ab620732fcb7d19c5546c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1c816d9ea790a912aaa513efb33a57d6 = $(`<div id="html_1c816d9ea790a912aaa513efb33a57d6" style="width: 100.0%; height: 100.0%;"><b>Kilrush Community Hospital</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-community-hospital' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_38ff8009881ab620732fcb7d19c5546c.setContent(html_1c816d9ea790a912aaa513efb33a57d6);
+            
+        
+
+        marker_e3369808caf8479ecd830df20d177dbf.bindPopup(popup_38ff8009881ab620732fcb7d19c5546c)
+        ;
+
+        
+    
+    
+            var marker_81d4c681be550a2a55d52062c0cc018c = L.marker(
+                [52.637328008487, -9.478139686155],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_bd9a30a1233c25a6fc443292411da181 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_81d4c681be550a2a55d52062c0cc018c.setIcon(icon_bd9a30a1233c25a6fc443292411da181);
+        
+    
+        var popup_63e235c89b640eeb0edba99788e39615 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_41410fa222cfa4421d06432a3dadbb21 = $(`<div id="html_41410fa222cfa4421d06432a3dadbb21" style="width: 100.0%; height: 100.0%;"><b> Teach Cheoil, former St Senan’s Church of Ireland</b><br>Kilrush<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-teach-cheoil-former-st-senans-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_63e235c89b640eeb0edba99788e39615.setContent(html_41410fa222cfa4421d06432a3dadbb21);
+            
+        
+
+        marker_81d4c681be550a2a55d52062c0cc018c.bindPopup(popup_63e235c89b640eeb0edba99788e39615)
+        ;
+
+        
+    
+    
+            var marker_7905a9261119968a1ca63a36cc935d99 = L.marker(
+                [52.640376716219, -9.486790564604],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_74bc258894bcd5edc3dcb4d71204d924 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7905a9261119968a1ca63a36cc935d99.setIcon(icon_74bc258894bcd5edc3dcb4d71204d924);
+        
+    
+        var popup_2a97b468cece1de197c8c37c599f3047 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d4e4538dcfd0066cc98f9e59b0219e3b = $(`<div id="html_d4e4538dcfd0066cc98f9e59b0219e3b" style="width: 100.0%; height: 100.0%;"><b>Convent of Mercy (new)</b><br>Kilrush<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-convent-of-mercy-new' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2a97b468cece1de197c8c37c599f3047.setContent(html_d4e4538dcfd0066cc98f9e59b0219e3b);
+            
+        
+
+        marker_7905a9261119968a1ca63a36cc935d99.bindPopup(popup_2a97b468cece1de197c8c37c599f3047)
+        ;
+
+        
+    
+    
+            var marker_fee81ed77f0104b782b40873b1f352d3 = L.marker(
+                [52.639721586667, -9.488708260231],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_77e8d34bc30d712f564fc90069f16279 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fee81ed77f0104b782b40873b1f352d3.setIcon(icon_77e8d34bc30d712f564fc90069f16279);
+        
+    
+        var popup_2695e4ce0abf9385ea52aeab8f6cf34a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_608c4c75cf0e9e5630906b0b4400ca46 = $(`<div id="html_608c4c75cf0e9e5630906b0b4400ca46" style="width: 100.0%; height: 100.0%;"><b>Former Convent of Mercy</b><br>Kilrush<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-former-convent-of-mercy' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2695e4ce0abf9385ea52aeab8f6cf34a.setContent(html_608c4c75cf0e9e5630906b0b4400ca46);
+            
+        
+
+        marker_fee81ed77f0104b782b40873b1f352d3.bindPopup(popup_2695e4ce0abf9385ea52aeab8f6cf34a)
+        ;
+
+        
+    
+    
+            var marker_5892dcb94295d9b4a60bd8220b22de0d = L.marker(
+                [52.638075799978, -9.488226468437],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0d84afc5254fd44d6fcb142e1f047cf5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5892dcb94295d9b4a60bd8220b22de0d.setIcon(icon_0d84afc5254fd44d6fcb142e1f047cf5);
+        
+    
+        var popup_2920aecf8c0d335ee67211a6abd64616 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d3ea90c31013aec6615d96d72e8f6b76 = $(`<div id="html_d3ea90c31013aec6615d96d72e8f6b76" style="width: 100.0%; height: 100.0%;"><b>St Senan’s Catholic Church</b><br>Kilrush<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2920aecf8c0d335ee67211a6abd64616.setContent(html_d3ea90c31013aec6615d96d72e8f6b76);
+            
+        
+
+        marker_5892dcb94295d9b4a60bd8220b22de0d.bindPopup(popup_2920aecf8c0d335ee67211a6abd64616)
+        ;
+
+        
+    
+    
+            var marker_b41746125da894bdcd4e74e64eb3c510 = L.marker(
+                [52.980777999843, -9.300417438755],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_abb20300ae2af770c7eac8874093aa83 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b41746125da894bdcd4e74e64eb3c510.setIcon(icon_abb20300ae2af770c7eac8874093aa83);
+        
+    
+        var popup_69a433be88a2eb837f2d003a694d382f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d5de72684ca96abeb28cc5c026b17687 = $(`<div id="html_d5de72684ca96abeb28cc5c026b17687" style="width: 100.0%; height: 100.0%;"><b>St Augustine’s Catholic Church</b><br>Kilshanny<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kilshanny-st-augustines-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_69a433be88a2eb837f2d003a694d382f.setContent(html_d5de72684ca96abeb28cc5c026b17687);
+            
+        
+
+        marker_b41746125da894bdcd4e74e64eb3c510.bindPopup(popup_69a433be88a2eb837f2d003a694d382f)
+        ;
+
+        
+    
+    
+            var marker_c860ab72e3e832246a4536c378909425 = L.marker(
+                [52.723440580407, -8.554603405555],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_afbf9fbd172122c2f49943ac2c388180 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c860ab72e3e832246a4536c378909425.setIcon(icon_afbf9fbd172122c2f49943ac2c388180);
+        
+    
+        var popup_f263f2955bc86419207c77b6bfd4ea51 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_21b58eb373589b878fc98cc32b0731e2 = $(`<div id="html_21b58eb373589b878fc98cc32b0731e2" style="width: 100.0%; height: 100.0%;"><b>(Clonlara), Saint Senan’s Church of Ireland</b><br>Kiltenanlea<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kiltenanlea-clonlara-saint-senans-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_f263f2955bc86419207c77b6bfd4ea51.setContent(html_21b58eb373589b878fc98cc32b0731e2);
+            
+        
+
+        marker_c860ab72e3e832246a4536c378909425.bindPopup(popup_f263f2955bc86419207c77b6bfd4ea51)
+        ;
+
+        
+    
+    
+            var marker_d797cb60ccc54c4401fe1fbdd5145950 = L.marker(
+                [52.962455201411, -9.167069573499],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_d428606dcb3be26601c4376f622acba6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d797cb60ccc54c4401fe1fbdd5145950.setIcon(icon_d428606dcb3be26601c4376f622acba6);
+        
+    
+        var popup_2660e1be7acd875e3912dcd41fd44d52 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6bdc36db88e70afec9dae7bd29891be5 = $(`<div id="html_6bdc36db88e70afec9dae7bd29891be5" style="width: 100.0%; height: 100.0%;"><b>St Attracta’s Catholic Church</b><br>Kiltoraght<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/kiltoraght-st-attractas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_2660e1be7acd875e3912dcd41fd44d52.setContent(html_6bdc36db88e70afec9dae7bd29891be5);
+            
+        
+
+        marker_d797cb60ccc54c4401fe1fbdd5145950.bindPopup(popup_2660e1be7acd875e3912dcd41fd44d52)
+        ;
+
+        
+    
+    
+            var marker_98a89070ed3a0f7e834da418d18e325f = L.marker(
+                [52.793885908459, -8.831968712077],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2f93e742e4cba264b49ec9701777670f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_98a89070ed3a0f7e834da418d18e325f.setIcon(icon_2f93e742e4cba264b49ec9701777670f);
+        
+    
+        var popup_7571605f2ab3b943ae550c1f55bc8e22 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_809e674d6c606683c31a77dd25da0154 = $(`<div id="html_809e674d6c606683c31a77dd25da0154" style="width: 100.0%; height: 100.0%;"><b>Knappogue Castle</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/knappogue-castle' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_7571605f2ab3b943ae550c1f55bc8e22.setContent(html_809e674d6c606683c31a77dd25da0154);
+            
+        
+
+        marker_98a89070ed3a0f7e834da418d18e325f.bindPopup(popup_7571605f2ab3b943ae550c1f55bc8e22)
+        ;
+
+        
+    
+    
+            var marker_343ed30b323ecd8fa0e800de74ffb450 = L.marker(
+                [52.661050119124305, -9.397462573535766],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0c009b7459f6a02ea8c47dc9647da727 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_343ed30b323ecd8fa0e800de74ffb450.setIcon(icon_0c009b7459f6a02ea8c47dc9647da727);
+        
+    
+        var popup_b0f689cf994890e68d38fb0ee5055fc3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c20b75eec0c675aa6b7d650595c3df38 = $(`<div id="html_c20b75eec0c675aa6b7d650595c3df38" style="width: 100.0%; height: 100.0%;"><b>St Senan’s Catholic Church</b><br>Knockerra<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/knockerra-st-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b0f689cf994890e68d38fb0ee5055fc3.setContent(html_c20b75eec0c675aa6b7d650595c3df38);
+            
+        
+
+        marker_343ed30b323ecd8fa0e800de74ffb450.bindPopup(popup_b0f689cf994890e68d38fb0ee5055fc3)
+        ;
+
+        
+    
+    
+            var marker_5a4ca34fdd61d002cb7df787a09c86ab = L.marker(
+                [52.907643589614, -8.771391272904],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_ac5e75c63bf740bde0e27d379f6a9f1f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5a4ca34fdd61d002cb7df787a09c86ab.setIcon(icon_ac5e75c63bf740bde0e27d379f6a9f1f);
+        
+    
+        var popup_7b41194c85af703eddca559d9d9bccc4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_95a942c4d4c79f4bb07c182894f925d4 = $(`<div id="html_95a942c4d4c79f4bb07c182894f925d4" style="width: 100.0%; height: 100.0%;"><b>St James&#x27;s Catholic Church</b><br>Knockjames<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/knockjames-st-jamess-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_7b41194c85af703eddca559d9d9bccc4.setContent(html_95a942c4d4c79f4bb07c182894f925d4);
+            
+        
+
+        marker_5a4ca34fdd61d002cb7df787a09c86ab.bindPopup(popup_7b41194c85af703eddca559d9d9bccc4)
+        ;
+
+        
+    
+    
+            var marker_30d33e9cdec6aa8aa2b7b91877e51588 = L.marker(
+                [52.620437886855, -9.256175825957],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_debebef42ee4a6c6c951d53aed48592a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_30d33e9cdec6aa8aa2b7b91877e51588.setIcon(icon_debebef42ee4a6c6c951d53aed48592a);
+        
+    
+        var popup_49d0c79e34d95a91c954780d24a2563e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6ff046ddfc2b53eb01715f8ebeac36b8 = $(`<div id="html_6ff046ddfc2b53eb01715f8ebeac36b8" style="width: 100.0%; height: 100.0%;"><b>St Kieran’s Catholic Church</b><br>Labasheeda<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/labasheeda-st-kierans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_49d0c79e34d95a91c954780d24a2563e.setContent(html_6ff046ddfc2b53eb01715f8ebeac36b8);
+            
+        
+
+        marker_30d33e9cdec6aa8aa2b7b91877e51588.bindPopup(popup_49d0c79e34d95a91c954780d24a2563e)
+        ;
+
+        
+    
+    
+            var marker_d79a6564735d2447f2c516634167c31d = L.marker(
+                [52.931107512177, -9.345609894649],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_c8173babdd1aa0a3da687e9341dba660 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d79a6564735d2447f2c516634167c31d.setIcon(icon_c8173babdd1aa0a3da687e9341dba660);
+        
+    
+        var popup_09b3997ad4aaebb4a6a98cb9ecc9484b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_b5da0cf5b59dd5aa0ff86a49eec98184 = $(`<div id="html_b5da0cf5b59dd5aa0ff86a49eec98184" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of the Immaculate Conception</b><br>Lahinch<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/lahinch-catholic-church-of-the-immaculate-conception' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_09b3997ad4aaebb4a6a98cb9ecc9484b.setContent(html_b5da0cf5b59dd5aa0ff86a49eec98184);
+            
+        
+
+        marker_d79a6564735d2447f2c516634167c31d.bindPopup(popup_09b3997ad4aaebb4a6a98cb9ecc9484b)
+        ;
+
+        
+    
+    
+            var marker_8cd9259a2adbb69d9f9c217781cc292f = L.marker(
+                [52.937659184885, -9.393590339177],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_e47209a8d8312be0850b88eb743d3ce0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8cd9259a2adbb69d9f9c217781cc292f.setIcon(icon_e47209a8d8312be0850b88eb743d3ce0);
+        
+    
+        var popup_4b3f20db30cb3d4e5e97f4fedbb19334 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_b4e22571e698c64fe651cf668178968e = $(`<div id="html_b4e22571e698c64fe651cf668178968e" style="width: 100.0%; height: 100.0%;"><b>St Brigid&#x27;s Catholic Church</b><br>Liscannor<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/liscannor-st-brigids-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_4b3f20db30cb3d4e5e97f4fedbb19334.setContent(html_b4e22571e698c64fe651cf668178968e);
+            
+        
+
+        marker_8cd9259a2adbb69d9f9c217781cc292f.bindPopup(popup_4b3f20db30cb3d4e5e97f4fedbb19334)
+        ;
+
+        
+    
+    
+            var marker_67a36c388d4076a60f8bd342e1a93e72 = L.marker(
+                [52.675, -9.608611],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_46987f8fb4b7136013a369074173c032 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_67a36c388d4076a60f8bd342e1a93e72.setIcon(icon_46987f8fb4b7136013a369074173c032);
+        
+    
+        var popup_a9765580ed732fba804388e83fe44cf2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6d0bde5ddd98b842abf37464bce443ad = $(`<div id="html_6d0bde5ddd98b842abf37464bce443ad" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s Catholic Church</b><br>Lisdeen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/lisdeen-st-flannans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_a9765580ed732fba804388e83fe44cf2.setContent(html_6d0bde5ddd98b842abf37464bce443ad);
+            
+        
+
+        marker_67a36c388d4076a60f8bd342e1a93e72.bindPopup(popup_a9765580ed732fba804388e83fe44cf2)
+        ;
+
+        
+    
+    
+            var marker_381e1fdf558f732626ba11093e66cae4 = L.marker(
+                [53.030234287973, -9.290229570721],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f3620655632d244d7b40c5fc7e215a24 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_381e1fdf558f732626ba11093e66cae4.setIcon(icon_f3620655632d244d7b40c5fc7e215a24);
+        
+    
+        var popup_d75183ae76643ff048d3a18bf7da6d45 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_bb3ab5fe818f08b2a96d5e444c0e8be4 = $(`<div id="html_bb3ab5fe818f08b2a96d5e444c0e8be4" style="width: 100.0%; height: 100.0%;"><b>Catholic Church of Corpus Christi</b><br>Lisdoonvarna<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/lisdoonvarna-catholic-church-of-corpus-christi' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d75183ae76643ff048d3a18bf7da6d45.setContent(html_bb3ab5fe818f08b2a96d5e444c0e8be4);
+            
+        
+
+        marker_381e1fdf558f732626ba11093e66cae4.bindPopup(popup_d75183ae76643ff048d3a18bf7da6d45)
+        ;
+
+        
+    
+    
+            var marker_152db07ddff3926faaa063e1f8913a36 = L.marker(
+                [53.030582095045, -9.290651012813],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_6996d574847869e02ad0eb1e4105059b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_152db07ddff3926faaa063e1f8913a36.setIcon(icon_6996d574847869e02ad0eb1e4105059b);
+        
+    
+        var popup_fcbda4d1768d3a105895cd300e28b7b2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_be9ef007c7f4876ed51b925b5e4ff912 = $(`<div id="html_be9ef007c7f4876ed51b925b5e4ff912" style="width: 100.0%; height: 100.0%;"><b>Mary Immaculate Secondary School</b><br>Lisdoonvarna<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/lisdoonvarna-mary-immaculate-secondary-school' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fcbda4d1768d3a105895cd300e28b7b2.setContent(html_be9ef007c7f4876ed51b925b5e4ff912);
+            
+        
+
+        marker_152db07ddff3926faaa063e1f8913a36.bindPopup(popup_fcbda4d1768d3a105895cd300e28b7b2)
+        ;
+
+        
+    
+    
+            var marker_f9fb54896cb2ab2f6cd37c2b9db40f38 = L.marker(
+                [52.749083797796, -9.148838514997],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_89082d6448a0a57c68a09083c1893ea5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f9fb54896cb2ab2f6cd37c2b9db40f38.setIcon(icon_89082d6448a0a57c68a09083c1893ea5);
+        
+    
+        var popup_4104ff9a6de64131404881cb9b371928 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_89723722e28bf8e2b4c4feb5e8560563 = $(`<div id="html_89723722e28bf8e2b4c4feb5e8560563" style="width: 100.0%; height: 100.0%;"><b>Our Lady of the Wayside Catholic Church</b><br>Lissycasey<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/lissycasey-our-lady-of-the-wayside-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_4104ff9a6de64131404881cb9b371928.setContent(html_89723722e28bf8e2b4c4feb5e8560563);
+            
+        
+
+        marker_f9fb54896cb2ab2f6cd37c2b9db40f38.bindPopup(popup_4104ff9a6de64131404881cb9b371928)
+        ;
+
+        
+    
+    
+            var marker_94ed20ad7d484212582b3ce24e23a98d = L.marker(
+                [52.890471207393, -8.824041778605],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_955fabc467d03250cd6453c34809790f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_94ed20ad7d484212582b3ce24e23a98d.setIcon(icon_955fabc467d03250cd6453c34809790f);
+        
+    
+        var popup_c55951faae31f372db649d2debef6a00 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ecffe802304a73751b5bb0e9f7dcc85a = $(`<div id="html_ecffe802304a73751b5bb0e9f7dcc85a" style="width: 100.0%; height: 100.0%;"><b>Maghera,	St Stephen&#x27;s Catholic Church</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/magherast-stephens-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c55951faae31f372db649d2debef6a00.setContent(html_ecffe802304a73751b5bb0e9f7dcc85a);
+            
+        
+
+        marker_94ed20ad7d484212582b3ce24e23a98d.bindPopup(popup_c55951faae31f372db649d2debef6a00)
+        ;
+
+        
+    
+    
+            var marker_c88f14fb08692504624fcc59ec0e5ccd = L.marker(
+                [52.695569285515, -8.674240321235],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_13be3142c7c15aaf07e22871b1823045 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c88f14fb08692504624fcc59ec0e5ccd.setIcon(icon_13be3142c7c15aaf07e22871b1823045);
+        
+    
+        var popup_564193b3f1f4e2b9e7d6046d76fcc6f1 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8560655f5ae8c5608ff7cf60afcdf3ff = $(`<div id="html_8560655f5ae8c5608ff7cf60afcdf3ff" style="width: 100.0%; height: 100.0%;"><b>St John the Baptist Catholic Church</b><br>Meelick<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/meelick-st-john-the-baptist-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_564193b3f1f4e2b9e7d6046d76fcc6f1.setContent(html_8560655f5ae8c5608ff7cf60afcdf3ff);
+            
+        
+
+        marker_c88f14fb08692504624fcc59ec0e5ccd.bindPopup(popup_564193b3f1f4e2b9e7d6046d76fcc6f1)
+        ;
+
+        
+    
+    
+            var marker_73c8f166b27e1295670b60dc25be6d38 = L.marker(
+                [52.847226915344, -9.421065966329],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_0734ec61fb40c9baff4644427bd22f7c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_73c8f166b27e1295670b60dc25be6d38.setIcon(icon_0734ec61fb40c9baff4644427bd22f7c);
+        
+    
+        var popup_ce447d4fe2de2e66fe2996fe419cbfe8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8f6786ae4b6b5cd4deca9c603d3eb480 = $(`<div id="html_8f6786ae4b6b5cd4deca9c603d3eb480" style="width: 100.0%; height: 100.0%;"><b>Kilfarboy, Christ Church (Church of Ireland)</b><br>Miltown Malbay<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/miltown-malbay-kilfarboy-christ-church-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ce447d4fe2de2e66fe2996fe419cbfe8.setContent(html_8f6786ae4b6b5cd4deca9c603d3eb480);
+            
+        
+
+        marker_73c8f166b27e1295670b60dc25be6d38.bindPopup(popup_ce447d4fe2de2e66fe2996fe419cbfe8)
+        ;
+
+        
+    
+    
+            var marker_01879f0cd3f7248dd610a63944232896 = L.marker(
+                [52.858636403856, -9.400133336615],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_8ef113e57898ab9e7187e6cb5d1e2e42 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_01879f0cd3f7248dd610a63944232896.setIcon(icon_8ef113e57898ab9e7187e6cb5d1e2e42);
+        
+    
+        var popup_f2479982090f193c255894482e880167 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_495cd3f2536ad9eddf9ebe926361fa61 = $(`<div id="html_495cd3f2536ad9eddf9ebe926361fa61" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Catholic Church</b><br>Miltown Malbay<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/miltown-malbay-st-josephs-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_f2479982090f193c255894482e880167.setContent(html_495cd3f2536ad9eddf9ebe926361fa61);
+            
+        
+
+        marker_01879f0cd3f7248dd610a63944232896.bindPopup(popup_f2479982090f193c255894482e880167)
+        ;
+
+        
+    
+    
+            var marker_015799a4ec09f93477767ec15dbfc69b = L.marker(
+                [52.678967501353, -9.512726771418],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_50df5e399b369f1ed0e2058faca0ddbc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_015799a4ec09f93477767ec15dbfc69b.setIcon(icon_50df5e399b369f1ed0e2058faca0ddbc);
+        
+    
+        var popup_e9d9ce20fa0973fcaeb7e22b1706b347 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9e0f371ff0c0a7068747542584c30077 = $(`<div id="html_9e0f371ff0c0a7068747542584c30077" style="width: 100.0%; height: 100.0%;"><b>Little Senan’s Catholic Church</b><br>Monmore<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/monmore-little-senans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_e9d9ce20fa0973fcaeb7e22b1706b347.setContent(html_9e0f371ff0c0a7068747542584c30077);
+            
+        
+
+        marker_015799a4ec09f93477767ec15dbfc69b.bindPopup(popup_e9d9ce20fa0973fcaeb7e22b1706b347)
+        ;
+
+        
+    
+    
+            var marker_ff93d06644177e4749164769e58dadef = L.marker(
+                [52.932374311114, -8.442356981543],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_69ce3c84353e70078c327a3d17c0b4b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ff93d06644177e4749164769e58dadef.setIcon(icon_69ce3c84353e70078c327a3d17c0b4b8);
+        
+    
+        var popup_762f49123a8947f6cd0c332fac09dc31 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_943d2915b687cb5258929513e541a08e = $(`<div id="html_943d2915b687cb5258929513e541a08e" style="width: 100.0%; height: 100.0%;"><b> St Caimin’s Catholic Church</b><br>Mountshannon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/mountshannon-st-caimins-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_762f49123a8947f6cd0c332fac09dc31.setContent(html_943d2915b687cb5258929513e541a08e);
+            
+        
+
+        marker_ff93d06644177e4749164769e58dadef.bindPopup(popup_762f49123a8947f6cd0c332fac09dc31)
+        ;
+
+        
+    
+    
+            var marker_1a8484daf2777bf7eb55891b9a57f034 = L.marker(
+                [52.932462195369, -8.427218510037],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_23e57372aab814e1a7ed64d5bedce843 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1a8484daf2777bf7eb55891b9a57f034.setIcon(icon_23e57372aab814e1a7ed64d5bedce843);
+        
+    
+        var popup_b18fcf57b0918d8b40206025767dcc00 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_053b0ba5ea9e1ff82dd68a8446b9a5d4 = $(`<div id="html_053b0ba5ea9e1ff82dd68a8446b9a5d4" style="width: 100.0%; height: 100.0%;"><b>Church of Ireland</b><br>Mountshannon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/mountshannon-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b18fcf57b0918d8b40206025767dcc00.setContent(html_053b0ba5ea9e1ff82dd68a8446b9a5d4);
+            
+        
+
+        marker_1a8484daf2777bf7eb55891b9a57f034.bindPopup(popup_b18fcf57b0918d8b40206025767dcc00)
+        ;
+
+        
+    
+    
+            var marker_572931f0eabf7e8ee94eb731d62de6fe = L.marker(
+                [52.905613408846, -9.339699395625],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a213f1ddfbea5d00c3a1e8e95f267335 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_572931f0eabf7e8ee94eb731d62de6fe.setIcon(icon_a213f1ddfbea5d00c3a1e8e95f267335);
+        
+    
+        var popup_413e0121a76dcea593f409d738a5830e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_acbe6c225e5a03ff3382f782acfb9004 = $(`<div id="html_acbe6c225e5a03ff3382f782acfb9004" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Moybeg<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/moybeg-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_413e0121a76dcea593f409d738a5830e.setContent(html_acbe6c225e5a03ff3382f782acfb9004);
+            
+        
+
+        marker_572931f0eabf7e8ee94eb731d62de6fe.bindPopup(popup_413e0121a76dcea593f409d738a5830e)
+        ;
+
+        
+    
+    
+            var marker_119ec7b9285aacc04c8c813c2447c19c = L.marker(
+                [52.965156814533, -9.348847237112],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_60e1b2eeee9ebad668f5396cd69f3da4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_119ec7b9285aacc04c8c813c2447c19c.setIcon(icon_60e1b2eeee9ebad668f5396cd69f3da4);
+        
+    
+        var popup_981e1651e1aa166d7b531493fef41398 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ba3efe034aa37791dc6b9381efdb744e = $(`<div id="html_ba3efe034aa37791dc6b9381efdb744e" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s Catholic Church</b><br>Moymore<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/moymore-st-flannans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_981e1651e1aa166d7b531493fef41398.setContent(html_ba3efe034aa37791dc6b9381efdb744e);
+            
+        
+
+        marker_119ec7b9285aacc04c8c813c2447c19c.bindPopup(popup_981e1651e1aa166d7b531493fef41398)
+        ;
+
+        
+    
+    
+            var marker_b3762ed68443e1ec6ba464bf018a619d = L.marker(
+                [52.800275097974, -9.413814781892],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_eebac0e7ad5dd7360c0925d198fcdf76 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b3762ed68443e1ec6ba464bf018a619d.setIcon(icon_eebac0e7ad5dd7360c0925d198fcdf76);
+        
+    
+        var popup_dd13df70ddada6dc7909c74319e01565 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_97a731c5165c935f241cf876637b56dd = $(`<div id="html_97a731c5165c935f241cf876637b56dd" style="width: 100.0%; height: 100.0%;"><b>St Mary&#x27;s Catholic Church</b><br>Mullagh<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/mullagh-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_dd13df70ddada6dc7909c74319e01565.setContent(html_97a731c5165c935f241cf876637b56dd);
+            
+        
+
+        marker_b3762ed68443e1ec6ba464bf018a619d.bindPopup(popup_dd13df70ddada6dc7909c74319e01565)
+        ;
+
+        
+    
+    
+            var marker_cf83ca2ff8327d1a87ff3a416e502096 = L.marker(
+                [53.136731396959, -9.06692770732],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f2294daec59750f3938548cfb458b972 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cf83ca2ff8327d1a87ff3a416e502096.setIcon(icon_f2294daec59750f3938548cfb458b972);
+        
+    
+        var popup_20791711c190af13b83b9c7f9345831e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5f6960cfac4daa12a5d379eabd049b7e = $(`<div id="html_5f6960cfac4daa12a5d379eabd049b7e" style="width: 100.0%; height: 100.0%;"><b> St Patrick’s Catholic Church</b><br>New Quay<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/new-quay-st-patricks-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_20791711c190af13b83b9c7f9345831e.setContent(html_5f6960cfac4daa12a5d379eabd049b7e);
+            
+        
+
+        marker_cf83ca2ff8327d1a87ff3a416e502096.bindPopup(popup_20791711c190af13b83b9c7f9345831e)
+        ;
+
+        
+    
+    
+            var marker_e726afd3b844d03bc176795b965b58be = L.marker(
+                [52.76126961818, -8.893000115125],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_94cf67769e4ba0e03987012a51070dcc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e726afd3b844d03bc176795b965b58be.setIcon(icon_94cf67769e4ba0e03987012a51070dcc);
+        
+    
+        var popup_449dcc968ceeee33b2675d950e6e516e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_784d55ace2a867a337b1aacabf0f4d59 = $(`<div id="html_784d55ace2a867a337b1aacabf0f4d59" style="width: 100.0%; height: 100.0%;"><b>Our Lady of the Rosary Catholic Church</b><br>Newmarket-on-Fergus<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/newmarket-on-fergus-our-lady-of-the-rosary-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_449dcc968ceeee33b2675d950e6e516e.setContent(html_784d55ace2a867a337b1aacabf0f4d59);
+            
+        
+
+        marker_e726afd3b844d03bc176795b965b58be.bindPopup(popup_449dcc968ceeee33b2675d950e6e516e)
+        ;
+
+        
+    
+    
+            var marker_d5b3def4d515f1a7acd06d6f668b9335 = L.marker(
+                [53.01589109144, -9.181091575502],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4570a3860995df68e8deb5c09d653fec = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d5b3def4d515f1a7acd06d6f668b9335.setIcon(icon_4570a3860995df68e8deb5c09d653fec);
+        
+    
+        var popup_f942e086970074f6ee3e5c003cdd18e3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_0a04962fd26520a629601d262009f8c3 = $(`<div id="html_0a04962fd26520a629601d262009f8c3" style="width: 100.0%; height: 100.0%;"><b>St Mochua’s Catholic Church</b><br>Noughaval<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/noughaval-st-mochuas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_f942e086970074f6ee3e5c003cdd18e3.setContent(html_0a04962fd26520a629601d262009f8c3);
+            
+        
+
+        marker_d5b3def4d515f1a7acd06d6f668b9335.bindPopup(popup_f942e086970074f6ee3e5c003cdd18e3)
+        ;
+
+        
+    
+    
+            var marker_b367da4bec389409697b606ba302d2a7 = L.marker(
+                [52.840317796376, -8.671028795033],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_602e55350bbc9db35b137e5322652509 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b367da4bec389409697b606ba302d2a7.setIcon(icon_602e55350bbc9db35b137e5322652509);
+        
+    
+        var popup_17aca29f3a6318e3b98ad2793e14f910 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_82435c90051daf7b054fd3a756de6f6b = $(`<div id="html_82435c90051daf7b054fd3a756de6f6b" style="width: 100.0%; height: 100.0%;"><b>O&#x27;Callaghan&#x27;s Mills,	St Patrick’s Catholic Church</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ocallaghans-millsst-patricks-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_17aca29f3a6318e3b98ad2793e14f910.setContent(html_82435c90051daf7b054fd3a756de6f6b);
+            
+        
+
+        marker_b367da4bec389409697b606ba302d2a7.bindPopup(popup_17aca29f3a6318e3b98ad2793e14f910)
+        ;
+
+        
+    
+    
+            var marker_104665ff87d3336dd33eeee1b57ae875 = L.marker(
+                [52.754654284918, -8.677786872107],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_84b0baee48ad4336f71218d068c9200b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_104665ff87d3336dd33eeee1b57ae875.setIcon(icon_84b0baee48ad4336f71218d068c9200b);
+        
+    
+        var popup_5ac377ea8f73684a877e50dbde728350 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_29552a030138c194731bd154f59b4bc1 = $(`<div id="html_29552a030138c194731bd154f59b4bc1" style="width: 100.0%; height: 100.0%;"><b>St Vincent de Paul&#x27;s Catholic Church</b><br>Oatfield<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/oatfield-st-vincent-de-pauls-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_5ac377ea8f73684a877e50dbde728350.setContent(html_29552a030138c194731bd154f59b4bc1);
+            
+        
+
+        marker_104665ff87d3336dd33eeee1b57ae875.bindPopup(popup_5ac377ea8f73684a877e50dbde728350)
+        ;
+
+        
+    
+    
+            var marker_f60959256c727992dee0334f284e9c0c = L.marker(
+                [52.872401290979, -8.491287682434],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_5711073ac46d7189fa425d43147bb37c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f60959256c727992dee0334f284e9c0c.setIcon(icon_5711073ac46d7189fa425d43147bb37c);
+        
+    
+        var popup_53bcb07fe12f5a9a5bd24ccd4e0d1c2e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_e2269dc5427752cf586ba24618163b5c = $(`<div id="html_e2269dc5427752cf586ba24618163b5c" style="width: 100.0%; height: 100.0%;"><b>St Molua’s Catholic Church</b><br>Ogonnelloe<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ogonnelloe-st-moluas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_53bcb07fe12f5a9a5bd24ccd4e0d1c2e.setContent(html_e2269dc5427752cf586ba24618163b5c);
+            
+        
+
+        marker_f60959256c727992dee0334f284e9c0c.bindPopup(popup_53bcb07fe12f5a9a5bd24ccd4e0d1c2e)
+        ;
+
+        
+    
+    
+            var marker_f1ccb3faa9d857432a5a71c56c9dc957 = L.marker(
+                [52.691736115465, -8.623380860604],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4630f189845644eda96a6695d558f3a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f1ccb3faa9d857432a5a71c56c9dc957.setIcon(icon_4630f189845644eda96a6695d558f3a2);
+        
+    
+        var popup_0a098afa1dfe1bcd8c68950f1b8ffc48 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_944c84ba72906e3b155b640aa716af6e = $(`<div id="html_944c84ba72906e3b155b640aa716af6e" style="width: 100.0%; height: 100.0%;"><b>	St Patrick’s former Church of Ireland</b><br>Parteen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/parteen-st-patricks-former-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0a098afa1dfe1bcd8c68950f1b8ffc48.setContent(html_944c84ba72906e3b155b640aa716af6e);
+            
+        
+
+        marker_f1ccb3faa9d857432a5a71c56c9dc957.bindPopup(popup_0a098afa1dfe1bcd8c68950f1b8ffc48)
+        ;
+
+        
+    
+    
+            var marker_8515eb4b1c5507ed303584cb4ca1987a = L.marker(
+                [52.695671293277, -8.615791634012],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_6a0bca20a7b2082793cdb9a945ea0316 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8515eb4b1c5507ed303584cb4ca1987a.setIcon(icon_6a0bca20a7b2082793cdb9a945ea0316);
+        
+    
+        var popup_1fb80f9a620fab3f44f2b23fde007684 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1bde46d51b2a357a6b0648f742327ea6 = $(`<div id="html_1bde46d51b2a357a6b0648f742327ea6" style="width: 100.0%; height: 100.0%;"><b>St Patrick’s Catholic Church</b><br>Parteen<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/parteen-st-patricks-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_1fb80f9a620fab3f44f2b23fde007684.setContent(html_1bde46d51b2a357a6b0648f742327ea6);
+            
+        
+
+        marker_8515eb4b1c5507ed303584cb4ca1987a.bindPopup(popup_1fb80f9a620fab3f44f2b23fde007684)
+        ;
+
+        
+    
+    
+            var marker_d0f0a5d2a71a4ca4d2ef3d793dd74258 = L.marker(
+                [52.814945691645, -9.461396834562],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_dacec1146941454a7af5f6a81e4737d1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d0f0a5d2a71a4ca4d2ef3d793dd74258.setIcon(icon_dacec1146941454a7af5f6a81e4737d1);
+        
+    
+        var popup_00a7a2fd2e7d9bcdf3a671e09ac4b8b4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_01f37c67709f1195ab0c26baae09a920 = $(`<div id="html_01f37c67709f1195ab0c26baae09a920" style="width: 100.0%; height: 100.0%;"><b>Our Lady Star of the Sea Catholic Church</b><br>Quilty<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/quilty-our-lady-star-of-the-sea-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_00a7a2fd2e7d9bcdf3a671e09ac4b8b4.setContent(html_01f37c67709f1195ab0c26baae09a920);
+            
+        
+
+        marker_d0f0a5d2a71a4ca4d2ef3d793dd74258.bindPopup(popup_00a7a2fd2e7d9bcdf3a671e09ac4b8b4)
+        ;
+
+        
+    
+    
+            var marker_747d53d9e451be4d02538e0f2ae3116c = L.marker(
+                [52.818092383825, -8.863145368576],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_10b18ea1520104236099e5409472830e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_747d53d9e451be4d02538e0f2ae3116c.setIcon(icon_10b18ea1520104236099e5409472830e);
+        
+    
+        var popup_0826a7a900ec11a670827a4d0f832cf5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_0f0e58ab3a4508d8b17fcc6aacdea3b3 = $(`<div id="html_0f0e58ab3a4508d8b17fcc6aacdea3b3" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Quin<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/quin-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_0826a7a900ec11a670827a4d0f832cf5.setContent(html_0f0e58ab3a4508d8b17fcc6aacdea3b3);
+            
+        
+
+        marker_747d53d9e451be4d02538e0f2ae3116c.bindPopup(popup_0826a7a900ec11a670827a4d0f832cf5)
+        ;
+
+        
+    
+    
+            var marker_542c0ea3ed2dcbaf591db7fa8458870d = L.marker(
+                [52.934267112489, -9.099999009212],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f474d8d2426fa2fbb26c5d202c0b60b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_542c0ea3ed2dcbaf591db7fa8458870d.setIcon(icon_f474d8d2426fa2fbb26c5d202c0b60b8);
+        
+    
+        var popup_3297420e341ac79617d8f6bd2d9f1310 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_140dd10c3ce2d6f3204e0c897e27c903 = $(`<div id="html_140dd10c3ce2d6f3204e0c897e27c903" style="width: 100.0%; height: 100.0%;"><b>St Mary&#x27;s Catholic Church</b><br>Rath<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/rath-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_3297420e341ac79617d8f6bd2d9f1310.setContent(html_140dd10c3ce2d6f3204e0c897e27c903);
+            
+        
+
+        marker_542c0ea3ed2dcbaf591db7fa8458870d.bindPopup(popup_3297420e341ac79617d8f6bd2d9f1310)
+        ;
+
+        
+    
+    
+            var marker_19650d13dfb449531e2e19dbb8ba2791 = L.marker(
+                [52.928379496061, -8.990648113652],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2b31df2339ee17743a9714bc3c83825c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_19650d13dfb449531e2e19dbb8ba2791.setIcon(icon_2b31df2339ee17743a9714bc3c83825c);
+        
+    
+        var popup_236fa0c810713ea55409d854e9768328 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_abcfe422943dbe65fd8de0feb431091c = $(`<div id="html_abcfe422943dbe65fd8de0feb431091c" style="width: 100.0%; height: 100.0%;"><b>St Mary’s Catholic Church</b><br>Ruan<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/ruan-st-marys-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_236fa0c810713ea55409d854e9768328.setContent(html_abcfe422943dbe65fd8de0feb431091c);
+            
+        
+
+        marker_19650d13dfb449531e2e19dbb8ba2791.bindPopup(popup_236fa0c810713ea55409d854e9768328)
+        ;
+
+        
+    
+    
+            var marker_05a757e97fffa6c0868d0bb51a8ef573 = L.marker(
+                [52.915052102373, -8.531647300595],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_fb3a305a5eac251c1c7f39258d4c6a32 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_05a757e97fffa6c0868d0bb51a8ef573.setIcon(icon_fb3a305a5eac251c1c7f39258d4c6a32);
+        
+    
+        var popup_48436da27af64c23a5d92464cd76e6ee = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a7af75896bbcd10c691a825088518616 = $(`<div id="html_a7af75896bbcd10c691a825088518616" style="width: 100.0%; height: 100.0%;"><b>Sacred Heart Catholic Church</b><br>Scariff<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/scariff-sacred-heart-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_48436da27af64c23a5d92464cd76e6ee.setContent(html_a7af75896bbcd10c691a825088518616);
+            
+        
+
+        marker_05a757e97fffa6c0868d0bb51a8ef573.bindPopup(popup_48436da27af64c23a5d92464cd76e6ee)
+        ;
+
+        
+    
+    
+            var marker_5e371decb9f7981c25a522b8791fec5d = L.marker(
+                [52.699601106671, -8.889160868194],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_43f0c45caaf08e0056b2820310250118 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5e371decb9f7981c25a522b8791fec5d.setIcon(icon_43f0c45caaf08e0056b2820310250118);
+        
+    
+        var popup_e3e15226651c045c5ae2695087855a24 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_21b3c2569779b3d29f21e4907b5ce293 = $(`<div id="html_21b3c2569779b3d29f21e4907b5ce293" style="width: 100.0%; height: 100.0%;"><b>Shannon,	 Immaculate Mother of God Catholic Church</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/shannon-immaculate-mother-of-god-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_e3e15226651c045c5ae2695087855a24.setContent(html_21b3c2569779b3d29f21e4907b5ce293);
+            
+        
+
+        marker_5e371decb9f7981c25a522b8791fec5d.bindPopup(popup_e3e15226651c045c5ae2695087855a24)
+        ;
+
+        
+    
+    
+            var marker_4604a5199e3a84383f04e27cfbeef7d4 = L.marker(
+                [52.709346996951, -8.865548208759],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_730232e5031c29b1aaa8a3961fb55182 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4604a5199e3a84383f04e27cfbeef7d4.setIcon(icon_730232e5031c29b1aaa8a3961fb55182);
+        
+    
+        var popup_82bfbf8b4d244fea3fb710db924d989b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2d4bcfc191197fe7e7a6101e50880730 = $(`<div id="html_2d4bcfc191197fe7e7a6101e50880730" style="width: 100.0%; height: 100.0%;"><b> St John and St Paul Catholic Church</b><br>Shannon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/shannon-st-john-and-st-paul-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_82bfbf8b4d244fea3fb710db924d989b.setContent(html_2d4bcfc191197fe7e7a6101e50880730);
+            
+        
+
+        marker_4604a5199e3a84383f04e27cfbeef7d4.bindPopup(popup_82bfbf8b4d244fea3fb710db924d989b)
+        ;
+
+        
+    
+    
+            var marker_e022b443d00f40ec20c4f4b6c8c6cd07 = L.marker(
+                [52.7104544, -8.8788366],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_bb7316e135d799cd4cfc2ac962046875 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e022b443d00f40ec20c4f4b6c8c6cd07.setIcon(icon_bb7316e135d799cd4cfc2ac962046875);
+        
+    
+        var popup_fe04c246e296492eb5739cbe179e8421 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_3c4c323d6145d7c1a1ce2905b426b4fb = $(`<div id="html_3c4c323d6145d7c1a1ce2905b426b4fb" style="width: 100.0%; height: 100.0%;"><b>Adoration Catholic Chapel</b><br>Shannon<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/__trashed' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_fe04c246e296492eb5739cbe179e8421.setContent(html_3c4c323d6145d7c1a1ce2905b426b4fb);
+            
+        
+
+        marker_e022b443d00f40ec20c4f4b6c8c6cd07.bindPopup(popup_fe04c246e296492eb5739cbe179e8421)
+        ;
+
+        
+    
+    
+            var marker_c6bfde3896ac51058bb82aa974eb3d5d = L.marker(
+                [52.74189828557, -8.775623295817],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_ccde28f6214ebe91516e60cf3235202d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c6bfde3896ac51058bb82aa974eb3d5d.setIcon(icon_ccde28f6214ebe91516e60cf3235202d);
+        
+    
+        var popup_30352b0a6164ad4ac01505711ecb69bc = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_59c42358cce6c21c777d093c927c2c17 = $(`<div id="html_59c42358cce6c21c777d093c927c2c17" style="width: 100.0%; height: 100.0%;"><b>Sixmilebridge,	St Finnachta&#x27;s Catholic Church</b><br><br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/sixmilebridgest-finnachtas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_30352b0a6164ad4ac01505711ecb69bc.setContent(html_59c42358cce6c21c777d093c927c2c17);
+            
+        
+
+        marker_c6bfde3896ac51058bb82aa974eb3d5d.bindPopup(popup_30352b0a6164ad4ac01505711ecb69bc)
+        ;
+
+        
+    
+    
+            var marker_20630304d4823c4656db222a3a066acb = L.marker(
+                [52.740435392009, -8.771956129359],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_be733f779359c33920d3bc80499ec0aa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_20630304d4823c4656db222a3a066acb.setIcon(icon_be733f779359c33920d3bc80499ec0aa);
+        
+    
+        var popup_a37d4813c0a995df8d160501f2c2d6ae = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_cb478b9218edcc7e1f21a49689f1ee24 = $(`<div id="html_cb478b9218edcc7e1f21a49689f1ee24" style="width: 100.0%; height: 100.0%;"><b> Little Cratloe Catholic Church</b><br>Sixmilebridge<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/sixmilebridge-little-cratloe-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_a37d4813c0a995df8d160501f2c2d6ae.setContent(html_cb478b9218edcc7e1f21a49689f1ee24);
+            
+        
+
+        marker_20630304d4823c4656db222a3a066acb.bindPopup(popup_a37d4813c0a995df8d160501f2c2d6ae)
+        ;
+
+        
+    
+    
+            var marker_638706ff6cc2c32872b95553359c1771 = L.marker(
+                [52.742303382951, -8.77451504058],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_f1205be4d5f2e4fff5e5aeed135e2789 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_638706ff6cc2c32872b95553359c1771.setIcon(icon_f1205be4d5f2e4fff5e5aeed135e2789);
+        
+    
+        var popup_d9cfbce833869432c09f8f17b366fb94 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_bf1a0fb9c393248d6f281be5834965cb = $(`<div id="html_bf1a0fb9c393248d6f281be5834965cb" style="width: 100.0%; height: 100.0%;"><b>Kilfinaghty Public Library</b><br>Sixmilebridge<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/sixmilebridge-kilfinaghty-public-library' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_d9cfbce833869432c09f8f17b366fb94.setContent(html_bf1a0fb9c393248d6f281be5834965cb);
+            
+        
+
+        marker_638706ff6cc2c32872b95553359c1771.bindPopup(popup_d9cfbce833869432c09f8f17b366fb94)
+        ;
+
+        
+    
+    
+            var marker_a9465afadbd1f1dbf2abfe5c5c29124b = L.marker(
+                [53.041944812537, -9.259743499225],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2cc183efb9d40e0647d9b22c245441d1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a9465afadbd1f1dbf2abfe5c5c29124b.setIcon(icon_2cc183efb9d40e0647d9b22c245441d1);
+        
+    
+        var popup_362260b0130defd98727ee12f0d1abfd = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_68822ca3556915e32d2e6250667a0ad8 = $(`<div id="html_68822ca3556915e32d2e6250667a0ad8" style="width: 100.0%; height: 100.0%;"><b>Our Lady of Lourdes Catholic Church</b><br>Toovahera<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/toovahera-our-lady-of-lourdes-catholic-church-2' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_362260b0130defd98727ee12f0d1abfd.setContent(html_68822ca3556915e32d2e6250667a0ad8);
+            
+        
+
+        marker_a9465afadbd1f1dbf2abfe5c5c29124b.bindPopup(popup_362260b0130defd98727ee12f0d1abfd)
+        ;
+
+        
+    
+    
+            var marker_8aff1d0e0bf664245e574283fe4cce6b = L.marker(
+                [52.743816609841, -8.611985830875],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_2dbc5408e7b95fa738179e64975b1ea5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8aff1d0e0bf664245e574283fe4cce6b.setIcon(icon_2dbc5408e7b95fa738179e64975b1ea5);
+        
+    
+        var popup_cce43c431244fff7a2981dcbda9bbc4c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_fdb7bae05345ae5e43f86fd5f2fcca3b = $(`<div id="html_fdb7bae05345ae5e43f86fd5f2fcca3b" style="width: 100.0%; height: 100.0%;"><b>Mary Mother of God Catholic Church</b><br>Truagh<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/truagh-mary-mother-of-god-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_cce43c431244fff7a2981dcbda9bbc4c.setContent(html_fdb7bae05345ae5e43f86fd5f2fcca3b);
+            
+        
+
+        marker_8aff1d0e0bf664245e574283fe4cce6b.bindPopup(popup_cce43c431244fff7a2981dcbda9bbc4c)
+        ;
+
+        
+    
+    
+            var marker_6037a4b6aa7997d68ffa0497844d36a6 = L.marker(
+                [52.896676204585, -8.539491923777],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a01b08a93ff6e4c45230b2f4513e174a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6037a4b6aa7997d68ffa0497844d36a6.setIcon(icon_a01b08a93ff6e4c45230b2f4513e174a);
+        
+    
+        var popup_4802d306c1106a453f997eb449dc0166 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_40abf3c28049ec3208fa169270a4353d = $(`<div id="html_40abf3c28049ec3208fa169270a4353d" style="width: 100.0%; height: 100.0%;"><b>St Cronan’s Church of Ireland</b><br>Tuamgraney<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tuamgraney-st-cronans-church-of-ireland' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_4802d306c1106a453f997eb449dc0166.setContent(html_40abf3c28049ec3208fa169270a4353d);
+            
+        
+
+        marker_6037a4b6aa7997d68ffa0497844d36a6.bindPopup(popup_4802d306c1106a453f997eb449dc0166)
+        ;
+
+        
+    
+    
+            var marker_a484b64a943d5371f908fd3362c47fc9 = L.marker(
+                [52.897419092663, -8.542778132736],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_a7ebd48a94bd92b59c94a4af8dc541de = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a484b64a943d5371f908fd3362c47fc9.setIcon(icon_a7ebd48a94bd92b59c94a4af8dc541de);
+        
+    
+        var popup_b7b8e3d9359169facca3705d710b0da9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1e3b947df7161ce513d26b14146035e5 = $(`<div id="html_1e3b947df7161ce513d26b14146035e5" style="width: 100.0%; height: 100.0%;"><b>St Joseph&#x27;s Catholic Church</b><br>Tuamgraney<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tuamgraney-st-josephs-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_b7b8e3d9359169facca3705d710b0da9.setContent(html_1e3b947df7161ce513d26b14146035e5);
+            
+        
+
+        marker_a484b64a943d5371f908fd3362c47fc9.bindPopup(popup_b7b8e3d9359169facca3705d710b0da9)
+        ;
+
+        
+    
+    
+            var marker_ac64ee7f3dc635fc95e21ab97d6c83de = L.marker(
+                [52.98988778749, -8.894428475245],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_059923585fdac8976f95f013bb1cf4d7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ac64ee7f3dc635fc95e21ab97d6c83de.setIcon(icon_059923585fdac8976f95f013bb1cf4d7);
+        
+    
+        var popup_7a0741381c13da874a58dd449f1d7370 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ee6b7af1c0b719a96de52290e128e3d2 = $(`<div id="html_ee6b7af1c0b719a96de52290e128e3d2" style="width: 100.0%; height: 100.0%;"><b>St Michael’s Catholic Church</b><br>Tubber<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tubber-st-michaels-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_7a0741381c13da874a58dd449f1d7370.setContent(html_ee6b7af1c0b719a96de52290e128e3d2);
+            
+        
+
+        marker_ac64ee7f3dc635fc95e21ab97d6c83de.bindPopup(popup_7a0741381c13da874a58dd449f1d7370)
+        ;
+
+        
+    
+    
+            var marker_cb591d39e67472a6a523efbcfcde5788 = L.marker(
+                [52.866347419501, -8.756852694208],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_3ce07897551ccfb40d9142e0f0f54e61 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cb591d39e67472a6a523efbcfcde5788.setIcon(icon_3ce07897551ccfb40d9142e0f0f54e61);
+        
+    
+        var popup_f5a884247de735ba366aeb23e6d355a7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_63ac86d83ef2e85473cea6b311ac1773 = $(`<div id="html_63ac86d83ef2e85473cea6b311ac1773" style="width: 100.0%; height: 100.0%;"><b>Cnoc na Gaoithe Cultural Centre, former Convent</b><br>Tulla<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tulla-cnoc-na-gaoithe-cultural-centre-former-convent' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_f5a884247de735ba366aeb23e6d355a7.setContent(html_63ac86d83ef2e85473cea6b311ac1773);
+            
+        
+
+        marker_cb591d39e67472a6a523efbcfcde5788.bindPopup(popup_f5a884247de735ba366aeb23e6d355a7)
+        ;
+
+        
+    
+    
+            var marker_e3b11964fc8ec3f21ba3c44ce1ff5e20 = L.marker(
+                [52.866387484999, -8.756407112235],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_07fcddb40016639c196cafb0d1a1b1c0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e3b11964fc8ec3f21ba3c44ce1ff5e20.setIcon(icon_07fcddb40016639c196cafb0d1a1b1c0);
+        
+    
+        var popup_ebd48c0e758bf6d8d8ac441a03b2e0df = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_0f0f19d87bef01e96f750f0da86ddf9b = $(`<div id="html_0f0f19d87bef01e96f750f0da86ddf9b" style="width: 100.0%; height: 100.0%;"><b>Saints Peter and Paul Catholic Church</b><br>Tulla<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tulla-saints-peter-and-paul-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_ebd48c0e758bf6d8d8ac441a03b2e0df.setContent(html_0f0f19d87bef01e96f750f0da86ddf9b);
+            
+        
+
+        marker_e3b11964fc8ec3f21ba3c44ce1ff5e20.bindPopup(popup_ebd48c0e758bf6d8d8ac441a03b2e0df)
+        ;
+
+        
+    
+    
+            var marker_754deb97f69e0a3a1b63749c690de954 = L.marker(
+                [52.863031496696, -8.760816831496],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_4b02a0709c01f08cf5e5fab13a843b1a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_754deb97f69e0a3a1b63749c690de954.setIcon(icon_4b02a0709c01f08cf5e5fab13a843b1a);
+        
+    
+        var popup_c59b7dfa2df627a1af2d2e8d8b96b2c2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_174c5a0b3da8cca33ea7f62d4d894958 = $(`<div id="html_174c5a0b3da8cca33ea7f62d4d894958" style="width: 100.0%; height: 100.0%;"><b>St Joseph’s Secondary School</b><br>Tulla<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/tulla-st-josephs-secondary-school' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_c59b7dfa2df627a1af2d2e8d8b96b2c2.setContent(html_174c5a0b3da8cca33ea7f62d4d894958);
+            
+        
+
+        marker_754deb97f69e0a3a1b63749c690de954.bindPopup(popup_c59b7dfa2df627a1af2d2e8d8b96b2c2)
+        ;
+
+        
+    
+    
+            var marker_83851d3a0437b19f76eec13a333f1530 = L.marker(
+                [52.950884109806, -8.373260762716],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_8823256d97de11463e1933123bd271b4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_83851d3a0437b19f76eec13a333f1530.setIcon(icon_8823256d97de11463e1933123bd271b4);
+        
+    
+        var popup_bb5b3cb81da72cf24d49ffe0cd8109d4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d35e19a5d1d0d4b435a0f623d377519f = $(`<div id="html_d35e19a5d1d0d4b435a0f623d377519f" style="width: 100.0%; height: 100.0%;"><b> Factory, former church</b><br>Whitegate<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/whitegate-factory-former-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_bb5b3cb81da72cf24d49ffe0cd8109d4.setContent(html_d35e19a5d1d0d4b435a0f623d377519f);
+            
+        
+
+        marker_83851d3a0437b19f76eec13a333f1530.bindPopup(popup_bb5b3cb81da72cf24d49ffe0cd8109d4)
+        ;
+
+        
+    
+    
+            var marker_a9199d59aa141cbd4916d060f847e6d0 = L.marker(
+                [52.950316780689, -8.37248828652],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_b7aa630020013e9746194b16e9a3537d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a9199d59aa141cbd4916d060f847e6d0.setIcon(icon_b7aa630020013e9746194b16e9a3537d);
+        
+    
+        var popup_557fab826da22e3e1c749e5eaac7abbb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_05c00c9596362533fce3197f100d7320 = $(`<div id="html_05c00c9596362533fce3197f100d7320" style="width: 100.0%; height: 100.0%;"><b>St Flannan’s Catholic Church</b><br>Whitegate<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/whitegate-st-flannans-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_557fab826da22e3e1c749e5eaac7abbb.setContent(html_05c00c9596362533fce3197f100d7320);
+            
+        
+
+        marker_a9199d59aa141cbd4916d060f847e6d0.bindPopup(popup_557fab826da22e3e1c749e5eaac7abbb)
+        ;
+
+        
+    
+    
+            var marker_e470421913e6ed3a3ecec99e3439a2e1 = L.marker(
+                [51.95518629703292, -1.9632153495659261],
+                {}
+            ).addTo(marker_cluster_010a21838899e9e059e5544a3b88b687);
+        
+    
+            var icon_e1e85c53e5815b2e5e3a8c6f53fb2e85 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e470421913e6ed3a3ecec99e3439a2e1.setIcon(icon_e1e85c53e5815b2e5e3a8c6f53fb2e85);
+        
+    
+        var popup_329348c105b544f652f016fbca17235f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5199f3a54742fd95316f4f1c7f9aeff1 = $(`<div id="html_5199f3a54742fd95316f4f1c7f9aeff1" style="width: 100.0%; height: 100.0%;"><b>Gloucestershire, UK, St Nicholas’ Catholic Church</b><br>Winchombe<br><a href='https://heritage.clareheritage.org/places/clares-stained-glass/winchombe-gloucestershire-uk-st-nicholas-catholic-church' target='_blank' rel='noopener noreferrer'>View Details</a></div>`)[0];
+                popup_329348c105b544f652f016fbca17235f.setContent(html_5199f3a54742fd95316f4f1c7f9aeff1);
+            
+        
+
+        marker_e470421913e6ed3a3ecec99e3439a2e1.bindPopup(popup_329348c105b544f652f016fbca17235f)
+        ;
+
+        
+    
+    
+            marker_cluster_010a21838899e9e059e5544a3b88b687.addTo(map_bb24c84379f52481aa98143e01e08255);
+        
+</script>
+</html>

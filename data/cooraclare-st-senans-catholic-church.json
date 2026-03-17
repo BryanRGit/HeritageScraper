@@ -1,0 +1,65 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/cooraclare-st-senans-catholic-church",
+  "slug": "cooraclare-st-senans-catholic-church",
+  "title": "Cooraclare, St Senan's Catholic Church",
+  "metadata": {
+    "Church Name": "St Senan’s Catholic Church",
+    "Address": "Cooraclare",
+    "Eircode": "V15 E392",
+    "GPS Coordinates": "52.70288571318497, -9.42022500645132",
+    "Date Church Built": "1836",
+    "Parish": "Cooraclare Kilmacduane",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.70288571318497,
+    "longitude": -9.42022500645132
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Church interior nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-iinterior-nave-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-iinterior-nave-561x561.jpg"
+    },
+    {
+      "title": "Church interir sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-interir-sanctuary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-interir-sanctuary-561x561.jpg"
+    },
+    {
+      "title": "Cooraclare Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cooraclare-Church-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cooraclare-Church-exterior-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Church interior nave",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-iinterior-nave-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-iinterior-nave-561x561.jpg"
+  },
+  "sections": {
+    "Description": [
+      "The was built in 1836 by Rev T Kelly PP. The four classic columns of the reredos are the most striking feature of the interior and may have been installed when the church received its belfry in 1861. In 1972 the building was extensively renovated. [1]"
+    ],
+    "Protected Structure": [
+      "Reg No 20405703",
+      "Freestanding T-plan gable-fronted Roman Catholic church, built 1836, with three-bay side elevations having two-bay transepts. Pitched artificial slate roof with gable copings and cross finials. Lined-and-ruled roughcast rendered walls with render quoins, render plat band with cross at gable apex and inset font niches to transepts. Four-centred-arch door opening having moulded architrave and timber matchboard double leaf doors. Lancet openings with render surrounds and leaded coloured glass. Retaining interior features including plaster tetrastyle Ionic reredos with curved pediment and Gothic marble tabernacle. Rendered belfry, built 1861, with carved plaque at base. [2]"
+    ],
+    "Window Description": [
+      "There is no painted glass in these windows. The windows feature mostly plain glass set in a rectangular pattern in the Norman style with a border of blue coloured glass."
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/parish/cooraclare-kilmacduane/#collapse-church-1082",
+      "[2] https://www.buildingsofireland.ie/buildings-search/building/20405703/saint-senans-catholic-church-kilmacduane-west-cooraclare-clare"
+    ],
+    "Photo Gallery": [
+      "Cooraclare church nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cooraclare church nave and sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cooraclare Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Cooraclare (2) Kelly (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:53:42.176273+00:00"
+}

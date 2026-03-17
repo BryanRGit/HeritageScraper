@@ -1,0 +1,169 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/sixmilebridgest-finnachtas-catholic-church",
+  "slug": "sixmilebridgest-finnachtas-catholic-church",
+  "title": "Sixmilebridge, St Finnachta's Catholic Church",
+  "metadata": {
+    "Church Name": "St Finnachta’s Catholic Church",
+    "Address": "The Green, Sixmilebridge",
+    "Eircode": "V95 D564",
+    "GPS Coordinates": "52.74188092741049, -8.77587451018109",
+    "Date Church Built": "1812",
+    "Parish": "Sixmilebridge & Kilmurry",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Thomas McMahon of Limerick (1980 renovation)"
+  },
+  "gps": {
+    "latitude": 52.74188092741049,
+    "longitude": -8.77587451018109
+  },
+  "stainedGlassWindowTitles": [
+    "St Stanislaus Kostka",
+    "St Ignatius Loyola",
+    "Saint Finnachta, The Annunciation St Patrick",
+    "Symbols of the Eucharist: Chalice with grapes",
+    "Symbols of the Eucharist: Chalice with wheat"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Stanislaus Kostka",
+      "images": [
+        {
+          "title": "St Stanislaus Kostka, South Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Ignatius Loyola",
+      "images": [
+        {
+          "title": "St Ignatius Loyola, North Wing, St Finnachta's Catholic Church, Sixmilebridge Co Clare John Glynn 16 Feb 2023",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Ignatius-Loyola-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Ignatius-Loyola-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Saint Finnachta, The Annunciation St Patrick",
+      "images": [
+        {
+          "title": "Left to Right- St Finnachta, The Annunciation and St Patrick, West Wing, behind altar, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Left-to-Right-St-Finnachta-The-Annunciation-and-St-Patrick-West-Wing-behind-altar-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Left-to-Right-St-Finnachta-The-Annunciation-and-St-Patrick-West-Wing-behind-altar-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Symbols of the Eucharist: Chalice with grapes",
+      "images": []
+    },
+    {
+      "title": "Symbols of the Eucharist: Chalice with wheat",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Detail of St Finnachta, Sixmilebridge, Co Clare John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Detail-of-St-Finnachta-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Detail-of-St-Finnachta-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Altar on West wing hiding stained glass in choir, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Altar-on-West-wing-hiding-stained-glass-in-choir-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Altar-on-West-wing-hiding-stained-glass-in-choir-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Left to Right- St Finnachta, The Annunciation and St Patrick, West Wing, behind altar, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Left-to-Right-St-Finnachta-The-Annunciation-and-St-Patrick-West-Wing-behind-altar-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Left-to-Right-St-Finnachta-The-Annunciation-and-St-Patrick-West-Wing-behind-altar-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Modern window, grapes, North Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Modern-window-grapes-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Modern-window-grapes-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Modern window, wheat, South Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Modern-window-wheat-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Modern-window-wheat-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "North Wing L to R- St Ignatius Loyola, second entrance hidden by pillar, Modern window, grape. St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/North-Wing-L-to-R-St-Ignatius-Loyola-second-entrance-hidden-by-pillar-Modern-window-grape.-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/North-Wing-L-to-R-St-Ignatius-Loyola-second-entrance-hidden-by-pillar-Modern-window-grape.-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "St Ignatius Loyola, North Wing, St Finnachta's Catholic Church, Sixmilebridge Co Clare John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Ignatius-Loyola-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Ignatius-Loyola-North-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "St Stanislaus Kostka, South Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Three windows in Choir behind Altar, West Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Three-windows-in-Choir-behind-Altar-West-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Three-windows-in-Choir-behind-Altar-West-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Wooden Panel behind altar hiding the three window stained glass in the Choir in West Wing of St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Wooden-Panel-behind-altar-hiding-the-three-window-stained-glass-in-the-Choir-in-West-Wing-of-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Wooden-Panel-behind-altar-hiding-the-three-window-stained-glass-in-the-Choir-in-West-Wing-of-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+    },
+    {
+      "title": "Sixmilebridge church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Sixmilebridge-church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Sixmilebridge-church-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Stanislaus Kostka, South Wing, St Finnachta's Catholic Church, Sixmilebridge, Co Clare. John Glynn 16 Feb 2023",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Stanislaus-Kostka-South-Wing-St-Finnachtas-Catholic-Church-Sixmilebridge-Co-Clare.-John-Glynn-16-Feb-2023-1-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St. Finnachta’s Church in Sixmilebridge was constructed in 1812. Extensive renovations were carried out in 1980, including the removal of the rear wall and an expansion of the sanctuary and transept areas. Additionally, a new sacristy and meeting room were built. The Church was re-ordered in 2004, guided by liturgists and artists. A nearby felled tree was carved into the current altar, and bog oak was used for the Baptistry. [2]",
+      "A stained glass window was donated to the church by Waltons of Ballysheen during the tenure of Fr Robert Little (1884–1900). The building underwent reconstruction in 1980 under the direction of architect Thomas S. McMahon. Additional renovations were completed in 2004 by local contractors Pat Corbett and Syl O’Connor. [3]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20300908",
+      "Freestanding T-plan double-height Roman Catholic church, dated 1812, comprising gable-fronted entrance with four-bay side elevations and two-bay transepts. Single-bay single-storey lean-to chancel added to rear, 1979. Pitched artificial slate roof with cut-stone gable copings and bellcote. Single-pitched roof to extension. Roughcast rendered walls with inset plaque. Lancet openings with Y-tracery glazing. Cut-stone tracery to transept openings. Timber matchboard doors. Retaining interior features including exposed roof timbers on stone corbels, timber open balustrade to choir loft and timber panelled reredos. [4]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title St Stanislaus Kostka Artist Watsons of Youghal Date Window Installed 1923 Inscriptions Saint Stanislaus Kostka pray for us Location Nave, single light, epistle side, on west wall, south side Donor Miss Walton Order Details Order Number 2961 of 9 August 1923 from Miss Walton, C/0 Mr J.P. Lynch St Columbkille’s, Limerick To make two windows of St Ignatius and St Stanislaus fixed complete in the RC church Sixmilebridge county Clare, and two wire guards. Two windows £190 Wire guards £4-4-0 each Total cost £198-8-0 [5]",
+      "St Stanislaus Kostka , Watsons of Youghal, 1923, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Ignatius Loyola Artist Watsons of Youghal Date Window Installed 1923 Inscriptions Saint Ignatius Loyola pray for us Location Nave, single light, gospel side, on west wall, north side Donor Miss Walton Archive Cartoon 4032 [6] Order Details Order Number 2961 of 9 August 1923 from Miss Walton, C/0 Mr J.P. Lynch St Columbkille’s, Limerick To make two windows of St Ignatius and St Stanislaus fixed complete in the RC church Sixmilebridge county Clare, and two wire guards. St Ignatius Gospel side Two windows £190 Wire guards £4-4-0 each Total cost £198-8-0 [7]",
+      "St Ignatius Loyola , Watsons of Youghal, 1923, North Wing , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Saint Finnachta, The Annunciation St Patrick Artist Watsons of Youghal (attributed) Watsons of Youghal (attributed) Watsons of Youghal (attributed) Date Window Installed Circa 1915 Circa 1915 Circa 1915 Inscriptions ‘ Saint Finnachta pray for us’ ‘The gift of Major R.B. Walton J.P. of Ballysheen’ ‘ The Annunciation’ In affectionate memory of Rev Patrick Frawley C.C. for 25 years of Sixmilebridge and Kilmurry Saint Patrick pray for us The gift of (unseen) Location Left light of three, in the gallery, on west wall. Centre light of three, in the gallery, on west wall Right light of three, in the gallery, on west wall Notes Major Robert Barneswal Walton died on 5 March 1915 [8] Miss Walton ordered Watson of Youghal windows in 1923. She may have been related to Major R.B. Walton. Roman Catholic Curate Rev Patrick Frawley died on 6 June 1894. [9]",
+      "Left to Right- St Finnachta, The Annunciation and St Patric k, , Watsons of Youghal (attributed) West Wing, behind altar , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Eucharist: Chalice with grapes Artist Unknown Date Window Installed Unknown Inscriptions None Location North wall, Nave, large light of six columns",
+      "Modern window, grapes, North Wing , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Eucharist: Chalice with wheat Artist Unknown Date Window Installed Unknown Inscriptions None Location South wall, Nave, large light of six columns",
+      "Modern window, wheat, South Wing , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://sixmilebridgeparish.ie/",
+      "[2] https://sixmilebridgeparish.ie/church/st-finnachtas-church-sixmilebridge/",
+      "[3] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 211",
+      "[4] https://www.buildingsofireland.ie/buildings-search/building/20300908/saint-finachtas-catholic-church-lodge-road-the-green-six-mile-bridge-sixmilebridge-clare",
+      "[5] Order Books, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland, 2905-2983, 26 Jan 1923 to 14 Nov 1923",
+      "[6] Cartoons, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland, Cartoon 4032-JW",
+      "[7] Order Books, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland, 2905-2983, 26 Jan 1923 to 14 Nov 1923, Book number 31",
+      "[8] Death of Major Walton Sixmilebridge, Limerick Chronicle, 6 March 1915",
+      "[9] Fr Frawley Notice to Creditors, Clare Journal and Ennis Advertiser, 13 August 1894"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Detail of St Finnachta, Sixmilebridge, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary with wooden reredos Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Left to Right- St Finnachta, The Annunciation and St Patrick, West Wing, behind altar Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Modern window, grapes, North Wing Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Modern window, wheat, South Wing Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave, North wing with St Ignatius Loyola Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Ignatius Loyola, North Wing, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Stanislaus Kostka, South Wing, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4. Three light window in Choir behind Altar, West Wing, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary with wooden reredos behind altar Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sixmilebridge church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Sixmilebrige (4) Stained glass (128) Watsons of Youghal (10)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:21.396202+00:00"
+}

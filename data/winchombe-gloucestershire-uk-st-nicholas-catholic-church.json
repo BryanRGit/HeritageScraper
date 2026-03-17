@@ -1,0 +1,228 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/winchombe-gloucestershire-uk-st-nicholas-catholic-church",
+  "slug": "winchombe-gloucestershire-uk-st-nicholas-catholic-church",
+  "title": "Winchombe, Gloucestershire, UK, St Nicholas’ Catholic Church",
+  "metadata": {
+    "Church Name": "St Nicholas’ Catholic Church",
+    "Address": "Chandos Street, Winchcombe, Cheltenham, Gloucestershire, United Kingdom",
+    "GPS Coordinates": "51.95518629703292, -1.9632153495659261",
+    "Parish": "Winchombe, Tewkesbury and Cheltenham",
+    "Diocese": "Clifton",
+    "Religion": "Roman Catholic",
+    "Architect": "Thomas Collins of Tewkesbury (1875 school)"
+  },
+  "gps": {
+    "latitude": 51.95518629703292,
+    "longitude": -1.9632153495659261
+  },
+  "stainedGlassWindowTitles": [
+    "Our Lord, with Saints and Fr Kelly"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Our Lord, with Saints and Fr Kelly",
+      "images": [
+        {
+          "title": "Our Lord coming in Judgement",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "St Nicholas' Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2055-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2055-561x561.jpg"
+    },
+    {
+      "title": "Windows Kilrush",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Windows-Kilrush-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Windows-Kilrush-561x561.jpg"
+    },
+    {
+      "title": "King",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/King-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/King-561x561.jpg"
+    },
+    {
+      "title": "Our Lord coming in Judgement",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-561x561.jpg"
+    },
+    {
+      "title": "Saint Angela Merici Foundress of Ursulines",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Angela-Merici-Foundress-of-Ursulines-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Angela-Merici-Foundress-of-Ursulines-561x561.jpg"
+    },
+    {
+      "title": "Saint Francis Xavier",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Francis-Xavier-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Francis-Xavier-561x561.jpg"
+    },
+    {
+      "title": "Saint Michael the Archangel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Michael-the-Archangel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Michael-the-Archangel-561x561.jpg"
+    },
+    {
+      "title": "Saint Senan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Senan-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saint-Senan-561x561.jpg"
+    },
+    {
+      "title": "Saints Anne, John the Evangelist, Joachim and Blessed Virgin Mary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Anne-John-the-Evangelist-Joachim-and-Blessed-Virgin-Mary-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Anne-John-the-Evangelist-Joachim-and-Blessed-Virgin-Mary-2-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary windows 7 & 8",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1883-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1883-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1880-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1880-561x561.jpg"
+    },
+    {
+      "title": "St Lucy",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Lucy-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Lucy-561x561.jpg"
+    },
+    {
+      "title": "St Benedict, St Catherine Martyr, St Alphonsus, St Stanislaus and St Philomena",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Benedict-St-Catherine-Martyr-St-Alphonsus-St-Stanislaus-and-St-Philomena-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/St-Benedict-St-Catherine-Martyr-St-Alphonsus-St-Stanislaus-and-St-Philomena-561x561.jpg"
+    },
+    {
+      "title": "Saints Peter Nolasco, Clare and Joseph Calasanctius",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Teresa-Paul-Joseph-and-Peter-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Teresa-Paul-Joseph-and-Peter-561x561.jpg"
+    },
+    {
+      "title": "Saints Peter Nolasco, Clare aand Joseph Calasanctius",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Peter-Nolasco-Clare-aand-Joseph-Calasanctius-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Peter-Nolasco-Clare-aand-Joseph-Calasanctius-561x561.jpg"
+    },
+    {
+      "title": "Saints Monica, Agnes, Sebastian, Vincent and Catherine of Genoa",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Monica-Agnes-Sebastian-Vincent-and-Catherine-of-Genoa-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Monica-Agnes-Sebastian-Vincent-and-Catherine-of-Genoa-561x561.jpg"
+    },
+    {
+      "title": "Saints Frances de Chantal, Mary Magdalene, Francis de Sales and Ignatius",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Frances-de-Chantal-Mary-Magdalene-Francis-de-Sales-and-Ignatius-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Frances-de-Chantal-Mary-Magdalene-Francis-de-Sales-and-Ignatius-2-561x561.jpg"
+    },
+    {
+      "title": "Saints Dominic, Francis of Assisi, Augustine and Helena.",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Dominic-Francis-of-Assisi-Augustine-and-Helena-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Dominic-Francis-of-Assisi-Augustine-and-Helena-561x561.jpg"
+    },
+    {
+      "title": "Saints Catherine of Sienna, Brigid, Patrick and John the Baptist",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Catherine-of-Sienna-Brigid-Patrick-and-John-the-Baptist-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Saints-Catherine-of-Sienna-Brigid-Patrick-and-John-the-Baptist-561x561.jpg"
+    },
+    {
+      "title": "Gallery window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1884.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1884-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1886-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1886-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1897-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1897-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1901-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1901-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1998-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_1998-Pano-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary and Lady Chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2009-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2009-561x561.jpg"
+    },
+    {
+      "title": "St Monica, St Agnes, St Sebastian, St Vincent, and St Catherine Genoa",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2012-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2012-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2017-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2017-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Our Lord coming in Judgement",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Our-Lord-coming-in-Judgement-561x561.jpg"
+  },
+  "sections": {
+    "Explanation": [
+      "This church is located outside County Clare and Ireland. Its association with Kilrush in County Clare arises from the stained glass, which was transferred from Kilrush Convent, professionally restored, and installed here."
+    ],
+    "Linked Sites": [
+      "Kilrush, Former Convent of Mercy – County Clare Heritage Office",
+      "Kilrush, Convent of Mercy (new) – County Clare Heritage Office"
+    ],
+    "Building Description": [
+      "The Grammar School in Chandos Street Winchombe closed in 1907. In 1915 a local benefactor Mrs Foster bought the school buildings and arranged for them to be adapted for use as a Catholic church and presbytery. The first mass was celebrated on 4 th April 1915, two days after the untimely death of Mrs Foster. The formal opening mass of the church was held on 18 April 1915. Its centenary was celebrated in 2015 with a new altar, redecoration and the publication of a history of the church. [1]",
+      "This church is linked in the same parish with St Joseph’s in Tewkesbury and St Thomas More in Cheltenham. [2]",
+      "In 1915, Father Wilfred Palmer transformed the former Chandos Grammar School buildings into a church. In 1955, the church was expanded with a Lady Chapel, sacristy, stone roof, bellcote, and a new presbytery. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Earley and Powells’ Stained Glass",
+      "Window Title Our Lord, with Saints and Fr Kelly Artist Earley and Powells Date Window Installed First installed in May 1878 in Convent of Mercy, Kilrush, County Clare. Reinstallation of 14 of the 15 panels in St Nicholas’ Church in Winchombe in 2001 One panel of Fr Kelly was installed in the new Convent buildings in Kilrush County Clare Inscriptions None Location Kilrush Convent: Sanctuary of the chapel, 5- lancet lights and several tracery lights",
+      "The original stained glass window was installed in Kilrush Convent in May 1878. ’ [4]",
+      "The positions of 15 panels depicting Our Lord, the saints and Fr Kelly in the original window was as follows:",
+      "St Dominic, St Francis Assisi, St Augustine St Helena St Anne, St John the Evangelist, St Joachim, Blessed Virgin Mary Our Lord coming in Judgement St Teresa St Paul St Joseph St Peter St Catherine of Sienna St Brigid St Patrick St John the Baptist St Peter Nolasco St Clare St Joseph Calasanctius St Frances de Chantal St Francis de Sales St Mary Magdalene St Ignatius St Michael the Archangel St Monica St Agnes St Sebastian St Vincent St Catherine Genoa St Benedict St Catherine Martyr St Alphonsus St Stanislaus St Philomena St Lucy St Senan Rev T Kelly PPVG St Francis Xavier St Angela Merici",
+      "Here is a collage of the panels:",
+      "Collage of panels in their original arrangement in Kilrush Convent, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Re-installation of Stained Glass Windows": [
+      "In 1998 or 1999, the 15 panels and tracery lights from the sanctuary window were carefully removed from Kilrush Convent and subsequently restored by Abbey Stained Glass Studios.",
+      "Under the direction of Abbey Stained Glass Studios in Dublin and Fr. Pat O’Donovan in Winchcombe, fourteen panels from the Kilrush window were reinstalled here at St. Nicholas’ Catholic Church, Chandos Street, Winchcombe, Cheltenham, GL54 5HX, United Kingdom.",
+      "The stained glass windows originally from the Convent in Kilrush were installed in 2001 through a donation from the Mills family in memory of Aileen Mills. Additional windows were donated by Roger and Anne Sharpley, Ron and Laura Newman, Tom and Pam Morey, the Thomas family, other parishioners, and Abbey Stained Glass Studios. [5]",
+      "The final (fifteenth) panel, depicting Fr. Kelly, remains in Kilrush in County Clare and was reinstalled in the new Convent in Kilrush, featuring a newly added inscription at its base. More information on this panel is provided on the page on the New Convent in Kilrush on Fahy’s Road."
+    ],
+    "List of Windows in St Nicholas’ Church": [
+      "Windows #1 to#14 are by Earley and Powells and were originally installed in 1878 in Kilrush Convent and were restored and re-installed in this church in 2000.",
+      "Window#15 was installed in Winchombe in 1983. The artist is unknown and predates the windows from Kilrush Convent.",
+      "# Window Location Inscription 1 St Frances de Chantal, St Francis de Sales, St Mary Magdalene and St Ignatius Nave #1, 2-light window, East wall In memory of Sergio Falzoi A man for others 2 St Peter Nolasco, St Claire and St Joseph Calasanctius Nave #2, 2-light window, , East wall Donated by the Thomas family in memory of Tom & Vera Walker 3 Our Lord coming in Judgement Nave #3, 2-light window, East wall Donated by The Abbey Stained Glass Studios Dublin 4 St Benedict, St Catherine Martyr, St Alphonsus, St Stanislaus and St Philomena Nave #4, 2-light window, East wall In thanksgiving Tom and Pam Morey 28 October 2000 5 St Dominic, St Francis Assisi, St Augustine, and St Helena Altar #5, 2-light window, East wall Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 6 St Catherine of Sienna, St Brigid, St Patrick and St John the Baptist Altar #6, 2-light window, East wall Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 7 St Anne, St John the Evangelist, St Joachim, and Blessed Virgin Mary Altar #7, 2-light window, West wall Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 8 St Teresa, St Paul, St Joseph and St Peter Altar #8, 2-light window, West wall Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 9 St Monica, St Agnes, St Sebastian, St Vincent, and St Catherine Genoa Lady Chapel #9, single light window, West wall Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 10 St Michael the Archangel Lady Chapel #10, 3 light window, North wall of Lady Chapel Lady Chapel and Altar windows donated by the Mills family. In loving memory of Aileen Shelia Mills. 30.10.32-22.05.00 11 St Senan Nave #11, 2-light window, West wall In memory of Roger and Anne Sharpley Parishioners of St Nicholas 1966 to 2004 May they Rest in Peace 12 St Angela Merici Nave #12, 2-light window , West wall In memory of deceased relatives of Ron & Laura Newman 13 St Lucy Nave #13, 2-light window, West wall In memory of Stephen and Margaret 14 St Francis Xavier Nave #14, 2-light window, West wall, near Porch Donated by parishioners 15 King holding castle (artist unknown, not from Kilrush Convent) Gable #15, 3-light window, North wall, near Porch Presented by Mrs M Hayes in memory of her husband Jack. February 1983",
+      "Saint Senan , Earley & Powells, 1878, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Saint Michael the Archangel , Earley & Powells, 1878, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Our Lord coming in Judgement, Earley & Powells, 1878, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "St Benedict, St Catherine Martyr, St Alphonsus, St Stanislaus and St Philomena, Earley & Powells, 1878, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The story of the parish church of St Nicholas, Winchombe, Pat Wilkinson, 2015. https://threesaintsgloucs.org.uk/history-st-nicholas-winchcombe/",
+      "[2] https://threesaintsgloucs.org.uk/st-nicholas",
+      "[3] St Nicolas Winchombe, Stained Glass Windows, Pam Morey and sketches by Anne Blane, March 2001",
+      "[4] Convent of St Mary’s of the Holy Cross, Kilrush, Limerick Reporter, 14 May 1878",
+      "[5] The story of the parish church of St Nicholas, Winchombe, Pat Wilkinson, 2015. https://threesaintsgloucs.org.uk/history-st-nicholas-winchcombe/"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "St Nicholas' Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Collage of panels in their original arrangement in Kilrush Convent Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 King window, not from Kilrush Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lord coming in Judgement, Earley and Powells, 1878 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saint Angela Merici Foundress of Ursulines, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saint Francis Xavier, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saint Michael the Archangel, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saint Senan, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Anne, John the Evangelist, Joachim and Blessed Virgin Mary, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Lucy, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Benedict, St Catherine Martyr, St Alphonsus, St Stanislaus and St Philomena, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Peter Nolasco, Clare and Joseph Calasanctius, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Peter Nolasco, Clare aand Joseph Calasanctius, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Monica, Agnes, Sebastian, Vincent and Catherine of Genoa, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Frances de Chantal, Mary Magdalene, Francis de Sales and Ignatius, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Dominic, Francis of Assisi, Augustine and Helena. Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Saints Catherine of Sienna, Brigid, Patrick and John the Baptist, Earley and Powells Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Gallery window, 3 light, King, (not from Kilrush) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and North wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Lucy and St Francis Xavier windows in the nave, west wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Senan and St Angela Merici lights in the nave, west wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary and Lady Chapel, west wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Monica, St Agnes, St Sebastian, St Vincent, and St Catherine Genoa in the Lady Chapel, west wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave windows, east wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Earley and Powells (5) Earley Studios (18) Gloucestershire (1) Kilrush (12) Kilrush Convent (3) Stained glass (128) Winchombe (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:56.209359+00:00"
+}

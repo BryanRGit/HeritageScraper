@@ -1,0 +1,45 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/bodyke-catholic-church-of-our-lady-of-the-assumption",
+  "slug": "bodyke-catholic-church-of-our-lady-of-the-assumption",
+  "title": "Bodyke, Catholic Church of Our Lady of the Assumption",
+  "metadata": {
+    "Church Name": "Catholic Church of Our Lady of the Assumption",
+    "Address": "Coolready, Bodyke, Co Clare",
+    "Eircode": "V94 YW93",
+    "GPS Coordinates": "52.8841751046308, -8.596239668581138",
+    "Date Church Built": "1844",
+    "Parish": "Bodyke & Tuamgraney",
+    "Diocese": "Killaloe",
+    "Religion": "Catholic"
+  },
+  "gps": {
+    "latitude": 52.8841751046308,
+    "longitude": -8.596239668581138
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Bodyke windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9309-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9309-561x561.jpg"
+    },
+    {
+      "title": "Bodyke Church interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9292-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9292-561x561.jpg"
+    },
+    {
+      "title": "Bodyke wall plaque",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9290.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9290-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Bodyke windows",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9309-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9309-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:47.013837+00:00"
+}

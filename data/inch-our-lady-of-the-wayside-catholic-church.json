@@ -1,0 +1,79 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/inch-our-lady-of-the-wayside-catholic-church",
+  "slug": "inch-our-lady-of-the-wayside-catholic-church",
+  "title": "Inch, Our Lady of the Wayside Catholic Church",
+  "metadata": {
+    "Church Name": "Our Lady of the Wayside Catholic Church",
+    "Address": "Ennis Rd, Inch",
+    "Eircode": "V95 N271",
+    "GPS Coordinates": "52.823283732959005, -9.057481485898442",
+    "Date Church Built": "1833",
+    "Parish": "Kilmaley, Inch & Connolly",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Unknown"
+  },
+  "gps": {
+    "latitude": 52.823283732959005,
+    "longitude": -9.057481485898442
+  },
+  "stainedGlassWindowTitles": [
+    "Decorative"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Decorative",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Inch Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inch-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inch-Church-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-1-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-4-561x561.jpg"
+    },
+    {
+      "title": "Porch",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-7-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-7-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Inch Church",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inch-Church-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inch-Church-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Inch church is one of three churches in the parish of Inch, Kilmaley and Connolly. The other churches are St Michael the Archangel Church in Connolly and the Church of St John the Baptist in Kilmaley.",
+      "Our Lady of the Wayside Church at Inch was built by Fr. Lynch, in 1833. It contains a holy water font transferred from the previous ‘interim’ chapel, which is inscribed with the date 1813. The church was badly damaged in the great storm of 1903. [1]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Decorative Artist Unknown Date Window Installed Unknown Inscriptions None Location Nave Design Frosted coloured glass The top of the lancet windows in the nave feature religious icons"
+    ],
+    "References": [
+      "[1] https://www.kilmaleyparish.ie/church/our-lady-of-the-wayside-church-inch/"
+    ],
+    "Photo Gallery": [
+      "Inch Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lancet lights in the nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave of church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lancet light in entrance porch of Inch church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Inch (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:27.680578+00:00"
+}

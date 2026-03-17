@@ -1,0 +1,106 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/moymore-st-flannans-catholic-church",
+  "slug": "moymore-st-flannans-catholic-church",
+  "title": "Moymore, St Flannan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Flannan’s Catholic Church",
+    "Address": "Moymore South, Lahinch",
+    "Eircode": "V95 XE80",
+    "GPS Coordinates": "52.96524915415808, -9.34861368297418",
+    "Date Church Built": "1877",
+    "Parish": "Liscannor & Moymore",
+    "Diocese": "Galway, Kilmacduagh & Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "Michael Hillery of Dublin (1978 renovation)"
+  },
+  "gps": {
+    "latitude": 52.96524915415808,
+    "longitude": -9.34861368297418
+  },
+  "stainedGlassWindowTitles": [
+    "Sacred Heart with Mary and Joseph",
+    "Nave lights"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Sacred Heart with Mary and Joseph",
+      "images": []
+    },
+    {
+      "title": "Nave lights",
+      "images": [
+        {
+          "title": "Nave",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-4-561x561.jpg"
+    },
+    {
+      "title": "Detail of window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-of-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-of-window-561x561.jpg"
+    },
+    {
+      "title": "Nave windows Moymore",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-Moymore-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-Moymore-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-1-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary window 1901",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-window-1901-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-window-1901-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary Window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-Window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-Window-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Nave",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-3-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church was built in 1877 by Fr James Shannon, Parish Priest, as inscribed on the church wall.",
+      "A porch and sacristy were added in 1913. In 1978, Fr T Kelly, the Parish Priest, oversaw a complete renovation, updating the floor, roof, heating, and lighting. [2]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Sacred Heart with Mary and Joseph Artist Unknown Date Window Installed 1901 Inscriptions ‘Erected AD 1901’ Location 4-light, with traceries, sanctuary Donor Unknown",
+      "Sanctuary Window , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Sacred Heart of Jesus with St Joseph and Blessed Virgin Mary, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Nave lights Artist Unknown Date Window Installed Unknown Inscriptions None Location Nave Iconography Symbols (frosted glass) on each pane of clear glass include Bridgid’s Cross, Trinity, Shamrock, Keys and figures Donor Unknown",
+      "Composite of four nave windows , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://clonfertgalway.ie/parish/liscannor-moymore/",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 128"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart of Jesus with St Joseph and Blessed Virgin Mary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Composite of four nave windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and ceiling Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary window \"Erected 1901\" Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Moymore (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:29.686884+00:00"
+}

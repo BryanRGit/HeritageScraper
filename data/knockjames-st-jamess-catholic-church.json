@@ -1,0 +1,62 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/knockjames-st-jamess-catholic-church",
+  "slug": "knockjames-st-jamess-catholic-church",
+  "title": "Knockjames, St James's Catholic Church",
+  "metadata": {
+    "Church Name": "St James’s Catholic Church",
+    "Address": "Knockjames, Tulla",
+    "Eircode": "V95 D262",
+    "GPS Coordinates": "52.90813077343561, -8.77120984968612",
+    "Date Church Built": "1884",
+    "Parish": "Tulla",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.90813077343561,
+    "longitude": -8.77120984968612
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Entrance-561x561.jpg"
+    },
+    {
+      "title": "Knockjames Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Knockjames-church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Knockjames-church-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-windows-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Entrance",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Entrance-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Entrance-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church was constructed between 1882 and 1884 under Fr John Hayes, with a £500 bequest from his predecessor, Fr James Bowles. It was restored and rededicated by Bishop Michael Harty in May 1988. [2]"
+    ],
+    "Windows": [
+      "This church has only clear glass windows and was closed during my visit, so I could not enter."
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/church/knockjames/st-james-knockjames/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 224"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Main Entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Knockjames Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Knockjames (1) No stained glass (14) Tulla (22)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:48.391503+00:00"
+}

@@ -1,0 +1,89 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/fanore-st-patricks-catholic-church",
+  "slug": "fanore-st-patricks-catholic-church",
+  "title": "Fanore, St Patrick's Catholic Church",
+  "metadata": {
+    "Church Name": "St Patrick’s Catholic Church",
+    "Address": "Fanore More, Fanore",
+    "Eircode": "H91 E370",
+    "GPS Coordinates": "53.13231303130112, -9.269610047461759",
+    "Date Church Built": "1870",
+    "Parish": "Ballyvaughan and Fanore",
+    "Diocese": "Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "Unknown"
+  },
+  "gps": {
+    "latitude": 53.13231303130112,
+    "longitude": -9.269610047461759
+  },
+  "stainedGlassWindowTitles": [
+    "Spring Gentian"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Spring Gentian",
+      "images": [
+        {
+          "title": "Spring Gentian",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Fanore Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Fanore-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Fanore-Church-561x561.jpg"
+    },
+    {
+      "title": "Gallery 3-light window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Gallery-3-light-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Gallery-3-light-window-561x561.jpg"
+    },
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-window-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-window-1-561x561.jpg"
+    },
+    {
+      "title": "Spring Gentian",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian-561x561.jpg"
+    },
+    {
+      "title": "Spring Gentian-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian-2.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian-2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Spring Gentian",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Spring-Gentian-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The foundation stone was laid by Bishop Fallon in 1866. It was extended in 1947 and re-roofed in 1994. [2]",
+      "The church was dedicated in 1870. The roof of the church is heavily trussed. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Spring Gentian Artist Unknown Date Window Installed Unknown Inscriptions None Location 3-light window at gable end of the church. Central light in Regency style and the lights on the side are in the Tudor style. Iconography The Spring Gentian, an Arctic-alpine species, is an intense blue flower associated with the Burren in County Clare.",
+      "Entrance 3-light window at west end, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "The windows in the nave are clear plain glass."
+    ],
+    "References": [
+      "[1] https://ballyvaughanfanoreparish.com/",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 74",
+      "[3] The Diocese of Kilmacduagh and Kilfenora, An Illustrated History, Peadar O’Dowd, page 185"
+    ],
+    "Photo Gallery": [
+      "Fanore Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Entrance 3-light window at west end Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Spring Gentian Regency style Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Spring Gentian Tudor style Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Fanore (3) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:14.865403+00:00"
+}

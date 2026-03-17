@@ -1,0 +1,65 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/tubber-st-michaels-catholic-church",
+  "slug": "tubber-st-michaels-catholic-church",
+  "title": "Tubber, St Michael’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Michael’s Catholic Church",
+    "Address": "Creggauncahill, Tubber",
+    "Eircode": "H91 E033",
+    "GPS Coordinates": "52.99501410886587, -8.893719134552043",
+    "Date Church Built": "1865",
+    "Parish": "Tubber and Boston (Kilkeedy)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.99501410886587,
+    "longitude": -8.893719134552043
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8592-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8592-561x561.jpg"
+    },
+    {
+      "title": "Entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-561x561.jpg"
+    },
+    {
+      "title": "Tubber Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tubber-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tubber-Church-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Nave window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8592-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8592-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Tubber Church was constructed in 1865. In 1931, Fathers John and Christopher Roche contributed a new marble altar to the church. The building underwent reroofing between 1989 and 1991. [2]",
+      "The other church in the parish is All Saints in Boston. [3]"
+    ],
+    "Windows": [
+      "The church’s windows are frosted and clear and red coloured glass in the Norman style, featuring a red crucifix and thin red border, rather than painted stained glass.",
+      "The church was locked during my visit, so I couldn’t photograph the interior."
+    ],
+    "References": [
+      "[1] https://imeallboirne.ie/tubber-parish/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 220",
+      "[3] https://imeallboirne.ie/tubber-parish/"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave window, exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tubber Church Entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tubber Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Stained glass (128) Tubber (2)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:39.661122+00:00"
+}

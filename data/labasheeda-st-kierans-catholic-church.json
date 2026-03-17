@@ -1,0 +1,116 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/labasheeda-st-kierans-catholic-church",
+  "slug": "labasheeda-st-kierans-catholic-church",
+  "title": "Labasheeda, St Kieran’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Kieran’s Catholic Church or St Ciarán’s Catholic Church",
+    "Address": "Cullenagh, Labasheeda",
+    "Eircode": "V15 N993",
+    "GPS Coordinates": "52.622434136074375, -9.250496853855784",
+    "Date Church Built": "1976",
+    "Parish": "Kilmurry McMahon & Labasheeda",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "McMahon, McMahon and Hickey of Limerick"
+  },
+  "gps": {
+    "latitude": 52.622434136074375,
+    "longitude": -9.250496853855784
+  },
+  "stainedGlassWindowTitles": [
+    "Symbols of the Eucharist: Loaves and fish",
+    "Symbol of Peace: Dove with olive branch",
+    "Windows with screen-printed pattern"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Symbols of the Eucharist: Loaves and fish",
+      "images": [
+        {
+          "title": "Loaves and fishes",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Symbol of Peace: Dove with olive branch",
+      "images": [
+        {
+          "title": "Dove and olive branch",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Dove-and-olive-branch-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Dove-and-olive-branch-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Windows with screen-printed pattern",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Baptismal font",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptisimal-font-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptisimal-font-561x561.jpg"
+    },
+    {
+      "title": "Dove and olive branch",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Dove-and-olive-branch-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Dove-and-olive-branch-561x561.jpg"
+    },
+    {
+      "title": "Loaves and fishes",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-561x561.jpg"
+    },
+    {
+      "title": "Windows by Murphy Devitt Studios 1976 at main entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Main-entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Main-entrance-561x561.jpg"
+    },
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-windows-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Loaves and fishes",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Loaves-and-fishes-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The current St. Kieran’s Church in Labasheeda was constructed in 1976 through the efforts of volunteer labour. The original church now functions as a community centre. [1]",
+      "Bishop Harty dedicated the church in July 1977. The baptismal font, holy water font, seating, and bell were moved from the old church. [2]",
+      "The foundation stone was laid on 6 June 1976"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Symbols of the Eucharist: Loaves and fish Artist Unknown Date Window Installed Unknown Inscriptions None Location Sanctuary",
+      "Loaves and fishes , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbol of Peace: Dove with olive branch Artist Unknown Date Window Installed Unknown Inscriptions None Location Sanctuary",
+      "Dove and olive branch in front of Baptismal font , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Windows with screen-printed pattern Artist Murphy-Devitt Studios Ann FitzGibbon assisted Johnny Murphy on these windows. [3] Date Window Installed 1976 Inscriptions Alpha and Omega on large windows at entrance Location Nave Archive Sketch design NIVAL [4]",
+      "Windows by Murphy Devitt Studios 1976 at nave , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Windows by Murphy Devitt Studios 1976 at main entrance , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/church/labasheeda/st-ciarans/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 163",
+      "[3] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77",
+      "[4] NIVAL Special Collections, Murphy Devitt, https://www.nival.ie/collections/list-of-special-collections/"
+    ],
+    "Photo Gallery": [
+      "Baptismal font Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Dove and olive branch in front of Baptismal font Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Loaves and fishes Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Windows by Murphy Devitt Studios 1976 at main entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Windows by Murphy Devitt Studios 1976 at nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave with windows by Murphy Devitt Studios 1976 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Labasheeda (1) Murphy-Devitt Studios (10) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:50.939037+00:00"
+}

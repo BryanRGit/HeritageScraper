@@ -1,0 +1,42 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/broadford-st-peters-catholic-church",
+  "slug": "broadford-st-peters-catholic-church",
+  "title": "Broadford, St Peter's Catholic Church",
+  "metadata": {
+    "Church Name": "St Peter’s Catholic Church",
+    "Address": "Main Street,",
+    "Eircode": "V94 EOC8",
+    "GPS Coordinates": "52.80714 -8.63295",
+    "Date Church Built": "1835",
+    "Parish": "Broadford",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": null,
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Broadford Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-Church-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-Church-exterior-561x561.jpg"
+    },
+    {
+      "title": "Broadford windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-windows-561x561.jpg"
+    },
+    {
+      "title": "Windows in sanctuary Broadford",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Windows-in-sanctuary-Broadford-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Windows-in-sanctuary-Broadford-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Broadford Church exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-Church-exterior-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Broadford-Church-exterior-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:54.879732+00:00"
+}

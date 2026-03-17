@@ -1,0 +1,126 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/tulla-cnoc-na-gaoithe-cultural-centre-former-convent",
+  "slug": "tulla-cnoc-na-gaoithe-cultural-centre-former-convent",
+  "title": "Tulla, Cnoc na Gaoithe Cultural Centre, former Convent",
+  "metadata": {
+    "Address": "Chapel St, Tulla",
+    "Eircode": "V95 Y5N5",
+    "GPS Coordinates": "52.86637163527521, -8.756810264488216",
+    "Parish": "Tulla",
+    "Diocese": "Killaloe",
+    "Religion": "Deconsecrated"
+  },
+  "gps": {
+    "latitude": 52.86637163527521,
+    "longitude": -8.756810264488216
+  },
+  "stainedGlassWindowTitles": [
+    "Sacred Heart of Jesus and Virgin Mary",
+    "The Annunciation Iconography Archangel Gabriel’s visit to Mary with the Holy Spirit (depicted as a dove)",
+    "Holy Spirit Iconography Dove flying with light shining down"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Sacred Heart of Jesus and Virgin Mary",
+      "images": [
+        {
+          "title": "Sacred Heart of Jesus and Virgin Mary-Earley Studios (attributed)-",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "The Annunciation Iconography Archangel Gabriel’s visit to Mary with the Holy Spirit (depicted as a dove)",
+      "images": []
+    },
+    {
+      "title": "Holy Spirit Iconography Dove flying with light shining down",
+      "images": [
+        {
+          "title": "Holy Spirit",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Holy-Spirit-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Holy-Spirit-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church and former convent Tulla",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Church-and-former-convent-Tulla-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Church-and-former-convent-Tulla-561x561.jpg"
+    },
+    {
+      "title": "Exterior of Apse of former chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Exterior-of-Apse-of-former-chapel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Exterior-of-Apse-of-former-chapel-561x561.jpg"
+    },
+    {
+      "title": "Former chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Former-chapel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Former-chapel-561x561.jpg"
+    },
+    {
+      "title": "Holy Spirit",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Holy-Spirit-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Holy-Spirit-561x561.jpg"
+    },
+    {
+      "title": "Interior of Apse of former chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Interior-of-Apse-of-former-chapel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Interior-of-Apse-of-former-chapel-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart of Jesus and Virgin Mary-Earley Studios (attributed)-",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--561x561.jpg"
+    },
+    {
+      "title": "The Annunciation-Earley Studios (attributed)-",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/The-Annunciation-Earley-Studios-attributed--scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/The-Annunciation-Earley-Studios-attributed--561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Sacred Heart of Jesus and Virgin Mary-Earley Studios (attributed)-",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Sacred-Heart-of-Jesus-and-Virgin-Mary-Earley-Studios-attributed--561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "In 1883, the Sisters of Mercy were invited to Tulla by the Bishop of Killaloe to establish educational opportunities for young girls. The two-storey building, located adjacent to and slightly behind the Catholic Church, subsequently served as their convent. In October 2011, the Mercy Order formally donated both the convent and the former primary school buildings to Comhaltas Ceoltóirí Éireann. [1]",
+      "A plaque in the chapel of the former convent has the inscription: ‘Pray for the soul of the Very Revd. James Bowles PPVF, founder of this convent, died Christmas Day 1880’. Fr Bowles was appointed Parish Priest of Tulla in 1856 and he is buried within Tulla church.",
+      "The Sisters of Mercy have been part of Tulla since 1883, with the community constructing a convent for them. They established a small school there, opened a new Primary School in 1885, and added a Secondary School in 1957 that served East Clare. [2]",
+      "On October 16th, 2011, the Sisters of Mercy donated their derelict convent and primary school buildings in Tulla to Comhaltas Ceoltóirí Éireann. The development committee undertook a decade-long project to transform these structures into the Cnoc na Gaoithe Comhaltas Cultural Centre. The restoration began with philanthropic support, including the Jackson Foundation and LEADER grants, funding essential repairs and creating spaces for archives, teaching, and community use. Additional support from local organizations and government enabled further developments, such as accommodation, museum space, and a tea-room. In 2019, a grant converted the old school into a 200-seat auditorium. [3]",
+      "The multifunctional performance space and auditorium at Cnoc na Gaoithe, the Tulla Comhaltas Cultural Centre, was officially opened by Minister for Rural and Community Development Heather Humphreys TD on 24th September, 2022. [4]"
+    ],
+    "Protected Structure": [
+      "Reg No: 20300707",
+      "Detached seven-bay two-storey convent, built 1883, with canted bay window to ground floor left hand side. Pitched slate roof with red brick chimneystacks, paired timber eaves consoles and cast-iron rainwater goods. Rendered walls with plaque above. Segmental-arched door opening with timber pilaster doorcase, timber matchboard door, sidelights and fanlight. Segmental-arched openings with timber sliding sash windows. Moulded architraves and stained glass to bay window openings."
+    ],
+    "Stained Glass Windows": [
+      "Interior of Apse of former chapel, in current museum , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Sacred Heart of Jesus and Virgin Mary Artist Earley and Company [5] Date Window Installed 1920s or 1930s [5] Inscriptions None Location Apse of former chapel, left light of three Donor Unknown",
+      "Sacred Heart of Jesus and Virgin Mary, Earley and Company , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title The Annunciation Iconography Archangel Gabriel’s visit to Mary with the Holy Spirit (depicted as a dove) Artist Earley and Company [5] Date Window Installed 1920s or 1930s [5] Inscriptions ‘Ave Maria Gratia Plena’ (translation: Hail Mary full of grace) Location Apse of former chapel, left light of three Donor Unknown",
+      "The Annunciation, Earley and Company , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Holy Spirit Iconography Dove flying with light shining down Artist Earley and Company [5] Date Window Installed 1920s or 1930s Inscriptions None Location Apse of former chapel, central light of three Donor Unknown",
+      "Holy Spirit , Earley and Company, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://heritage.clareheritage.org/places/reading-your-local-landscape/scariff-our-local-landscape-reading-your-local-landscape-places/a-tour-of-historic-buildings-in-tulla-county-clare",
+      "[2] https://www.cnocnagaoithe.com/about-9",
+      "[3] https://comhaltas.ie/a-tulla-tale-of-triumph/",
+      "[4] https://www.clarecoco.ie/news/2022/new-performance-space-and-auditorium-cnoc-na-gaoithe-officially-opens",
+      "[5] Michael Earley email 5 February 2026"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church and Cnoc na Gaoithe Cultural Centre Tulla Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Exterior of Apse of former chapel Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Museum and former chapel Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Holy Spirit Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Interior of Apse of former chapel, in current museum Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart of Jesus and Virgin Mary, Earley Studios (attributed) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Annunciation, Earley Studios (attributed) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Cnoc na Gaoithe (1) Earley and Company (15) Earley Studios (18) Stained glass (128) Tulla (22)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:42.494047+00:00"
+}

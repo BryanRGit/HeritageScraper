@@ -1,0 +1,91 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/lisdeen-st-flannans-catholic-church",
+  "slug": "lisdeen-st-flannans-catholic-church",
+  "title": "Lisdeen, St Flannan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Flannan’s Catholic Church",
+    "Address": "Garraun, Lisdeen, Kilkee",
+    "Eircode": "52.676192810882476, -9.586970308627363",
+    "GPS Coordinates": "V15 XR22",
+    "Date Church Built": "1963",
+    "Parish": "Kilkee (Kilfearagh)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": null,
+  "stainedGlassWindowTitles": [
+    "St Flannan"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Flannan",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Lisdeen Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7181-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7181-2-561x561.jpg"
+    },
+    {
+      "title": "MDS light",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-561x561.jpg"
+    },
+    {
+      "title": "MDS light-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-2-561x561.jpg"
+    },
+    {
+      "title": "MDS light-3",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-3-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/MDS-light-3-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Lisdeen Sanctuary",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7181-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7181-2-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Lisdeen church, built between 1806 and 1810, was demolished in 1963 following the construction of St. Flannan’s Church at Garraun, the parish’s second church. St. Flannan’s, a simply designed building seating 240, received the altar, seating, and furnishings from the former Kilkee church. [1]",
+      "Bishop Rodgers dedicated and blessed Lisdeen church at 10 AM and Kilkee church at 12 noon on the same day on 21 July 1963. [2]",
+      "The new church was designed by architect John Thompson of Limerick."
+    ],
+    "Stained Glass Windows": [
+      "On 18 December 2011, Bishop Kieran O’Reilly dedicated a stained glass window of St. Flannan in the church sanctuary; originally, it was in Kilkee Church. [3]",
+      "The three light stained glass window in the sanctuary is a combination of the original Murphy-Devitt Studio two light window from 1963 with a new light added in 2011 by P.G. Leyden.",
+      "Window Title St Flannan Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions ‘Saint Flannan studies by the light of his hand while the mill works itself’ Location Sanctuary, 2-light window (in centre and right)",
+      "The 2-light widow of St Flannan by Murphy-Devitt was originally installed in Kilkee church in 1963. It was decided to transfer this window to Lisdeen church.",
+      "Murphy-Devitt Studios was established in 1955 by Johnny Murphy, his wife Roísín Dowd, and John A (Dessie) Devitt and operated for almost sixty years. John and Dessie had worked at Harry Clarke’s Stained Glass Studios in Dublin. John, Róisín and Dessie all died in 2006.",
+      "The National Irish Visual Arts Library (NIVAL) in Dublin has an extensive archive of Murphy-Devitt Studios, which was donated by Reiltín Murphy, daughter of Johnny and Róisín. [4]",
+      "St Flannan, Murphy Devitt Studio, 2 lights, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Third Light": [
+      "The Murphy-Devitt Studio window in the Kilkee church was blocked from view when a heating system was installed in the church in 1990. With the movement from Kilkee church some work and additional glass had to be designed in order to fit the sanctuary window size in Lisdeen church. The left panel shows a crown indicating St Flannan’s nobel birth as the son of Turlough, King of Thomond. The basket of bread and the two fish is a reference to the miracle of the “loaves and fishes”, feeding the multitudes. [5]",
+      "A third light was designed and made by P.G. Leyden in the style of the Murphy-Devitt Studio. The original Murphy-Devitt Studio window was therefore altered in 2011 when it was transferred from Kilkee Catholic Church to Lisdeen. [6]",
+      "Window Title St Flannan with symbols of crown, loaves and fish Artist P.G. Leyden Date Window Installed 2011 Inscriptions ‘ Saint Flannan, Patron of the Diocese of Killaloe’ Signature: ‘P.G. Leyden 2011’ Location Sanctuary, 1 light, on left",
+      "The panel on the left depicting the loaves and fish is by P.G. Leyden and the two other lights are by Murphy-Devitt Studios",
+      "St Flannan, P.G. Leyden, 2011, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "St Flannans window in the Sanctuary, light on left by P.G. Leyden (2011) and two lights in the centre and right are by Murphy Devitt Studios 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.kilkeeparish.com/church/st-flannans-church-lisdeen/",
+      "[2] Mass booklet, Clare County Library, Ref 282.94193, Ennis Library",
+      "[3] https://www.kilkeeparish.com/church/st-flannans-church-lisdeen/",
+      "[4] https://nival.contentdm.oclc.org/digital/collection/p21086coll68",
+      "[5] St Flannan in Lisdeen stained glass window, Clare Champion, 18 December 2011.",
+      "[6] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 78"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Lisdeen Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannans window in the Sanctuary, light on left by P.G. Leyden (2011) and two lights in the centre and right are by Murphy Devitt Studios 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannan, Murphy Devitt Studio, 2 lights, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannan, P.G. Leyden, 2011 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Lisdeen (3) Murphy-Devitt Studios (10) P.G. Leyden (1) Pat Leyden & Sons (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:58.371367+00:00"
+}

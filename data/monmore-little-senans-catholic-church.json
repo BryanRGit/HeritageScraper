@@ -1,0 +1,275 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/monmore-little-senans-catholic-church",
+  "slug": "monmore-little-senans-catholic-church",
+  "title": "Monmore, Little Senan’s Catholic Church",
+  "metadata": {
+    "Church Name": "Little Senan’s Catholic Church",
+    "Address": "Monmore, Kilrush",
+    "Eircode": "V15 CY56",
+    "GPS Coordinates": "52.678976147434234, -9.512827323447656",
+    "Date Church Built": "1895",
+    "Parish": "Kilrush",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.678976147434234,
+    "longitude": -9.512827323447656
+  },
+  "stainedGlassWindowTitles": [
+    "St Canara",
+    "St Imy",
+    "St Brigid",
+    "St Flannan",
+    "St Senan",
+    "St Lua",
+    "Old Matthias with Íosagán and children",
+    "Abstract lights",
+    "Twelve Apostles"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Canara",
+      "images": [
+        {
+          "title": "St Canara MDS 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Imy",
+      "images": [
+        {
+          "title": "St Imy MDS 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Imy-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Imy-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Brigid",
+      "images": [
+        {
+          "title": "St Brigid, MDS 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Flannan",
+      "images": [
+        {
+          "title": "St Flannan MDS 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Flannan-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Flannan-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Senan",
+      "images": [
+        {
+          "title": "St Senan, MDS, 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Lua",
+      "images": [
+        {
+          "title": "St Lua MDS 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Lua-MDS-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Lua-MDS-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Old Matthias with Íosagán and children",
+      "images": [
+        {
+          "title": "Old Matthias, Iosagan with Children, Murphy Devitt Studios, 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-Iosagan-with-Children-Murphy-Devitt-Studios-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-Iosagan-with-Children-Murphy-Devitt-Studios-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract lights",
+      "images": [
+        {
+          "title": "Abstract light, Murphy Devitt Studio c 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-light-Murphy-Devitt-Studio-c-1960-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-light-Murphy-Devitt-Studio-c-1960-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Twelve Apostles",
+      "images": [
+        {
+          "title": "Twelve Apostles, Murphy-Devitt Studios, 1960",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6045-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6045-2-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Abstract light, Murphy Devitt Studio c 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-light-Murphy-Devitt-Studio-c-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-light-Murphy-Devitt-Studio-c-1960-561x561.jpg"
+    },
+    {
+      "title": "Abstract window, top panel, Murphy Devitt Studio c 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-window-top-panel-Murphy-Devitt-Studio-c-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-window-top-panel-Murphy-Devitt-Studio-c-1960-561x561.jpg"
+    },
+    {
+      "title": "Children",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Children-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Children-561x561.jpg"
+    },
+    {
+      "title": "Twelve Apostles, Murphy-Devitt Studios, 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6045-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6045-2-561x561.jpg"
+    },
+    {
+      "title": "Entrance and Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-and-Gallery-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-and-Gallery-1-561x561.jpg"
+    },
+    {
+      "title": "Iosagan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Iosagan-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Iosagan-561x561.jpg"
+    },
+    {
+      "title": "Matthew",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Matthew-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Matthew-561x561.jpg"
+    },
+    {
+      "title": "Old Matthias, Iosagan with Children, Murphy Devitt Studios, 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-Iosagan-with-Children-Murphy-Devitt-Studios-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-Iosagan-with-Children-Murphy-Devitt-Studios-1960-561x561.jpg"
+    },
+    {
+      "title": "Old Matthias",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Old-Matthias-561x561.jpg"
+    },
+    {
+      "title": "St Brigid, MDS 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "St Canara MDS 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "St Flannan MDS 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Flannan-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Flannan-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "St Imy MDS 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Imy-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Imy-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "St James, Murphy Devitt Studio Circa 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-James-Murphy-Devitt-Studio-Circa-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-James-Murphy-Devitt-Studio-Circa-1960-561x561.jpg"
+    },
+    {
+      "title": "St John",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-561x561.jpg"
+    },
+    {
+      "title": "St Lua MDS 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Lua-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Lua-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "St Senan, MDS, 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-MDS-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-MDS-1960-561x561.jpg"
+    },
+    {
+      "title": "Twelve Apostles, Murphy Devitt Studios, c 1960",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Twelve-Aposles-Murphy-Devitt-Studios-c-1960-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Twelve-Aposles-Murphy-Devitt-Studios-c-1960-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSC_9745-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSC_9745-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Canara MDS 1960",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Canara-MDS-1960-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Monmore Church is one of two churches featured on the Kilrush Parish website. At present, it is not included in the weekend Mass rota. The church was constructed in 1894 during the tenure of Rev. Sylvester Malone as Parish Priest. [1]",
+      "Since church services have ended, a group called The Friends of Monmore Chapel has been established to preserve and maintain the chapel and its stained glass windows. [2]",
+      "The foundation stone for the church was laid on Penticost Sunday, 13 May 1894 by Bishop Mac Redmond. I quote the article: ‘ The chapel is to be most appropriately named Little St Senan’s and the erection of a church in this most remote district has become of absolute necessity’ [3]",
+      "The church was officially dedicated in October 1895 by Bishop M. Redmond and constructed under the supervision of the Very Reverend Dr. Sylvester Malone. The building was completed in under eighteen months. [4]",
+      "The church was built by John Ronan, Architect of Vandeleur Street in Kilrush. He also got the contact to build the new church at Quilty in 1909. [5]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title St Canara Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Canara Location Nave, single light",
+      "St Canara , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Imy Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Imy Location Nave, single light",
+      "St Imy , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Brigid Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Brigid Location Nave, single light",
+      "St Brigid , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Flannan Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Flannan Location Nave, single light",
+      "St Flannan , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Senan Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Senan Location Nave, single light",
+      "St Senan, Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Lua Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions St Lua Location Nave, single light",
+      "St Lua , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Old Matthias with Íosagán and children Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions None Location Gallery, 3 lights Iconography Inspired by Patrick (Pádraig) Pearse’s story Íosagán [6] [7] The characters in the story are Old Matthias, six boys, a priest and the Christ child Íosagán",
+      "Old Matthias with Íosagán and children , Murphy-Devitt Studios, 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract lights Artist Murphy-Devitt Studios Date Window Installed 1960 Inscriptions None Location Nave",
+      "Abstract window, top panel, Murphy Devitt Studio c 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract light, Murphy Devitt Studio c 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Twelve Apostles Artist Murphy-Devitt Studios Date Window Installed Circa 1960 Inscriptions Judas, Bartholomew, Simon, Thomas, Philip, John, James, Peter, James (son of Alphaeus), Matthew, Matthias, and Andrew Location Entrance porch Archive Cartoons at NIVAL [8]",
+      "Twelve Apostles, Murphy Devitt Studios, c 1960 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "The stained glass windows are by Murphy-Devitt Studios.",
+      "Murphy-Devitt Studios was established in 1955 by Johnny Murphy, his wife Roísín Dowd, and John A (Dessie) Devitt and operated for almost sixty years. John and Dessie had worked at Harry Clarke’s Stained Glass Studios in Dublin. John, Róisín and Dessie all died in 2006.",
+      "The National Irish Visual Arts Library (NIVAL) in Dublin has an extensive archive of Murphy-Devitt Studios, which was donated by Reiltín Murphy, daughter of Johnny and Róisín. [9]"
+    ],
+    "References": [
+      "[1] https://www.kilrushparish.com/church/monmore-church/",
+      "[2] History in the walls at Monmore, Clare Champion, 9 August 2025, https://clarechampion.ie/history-in-the-walls-at-monmore/",
+      "[3] Laying the Foundation stone of a RC Chapel at Monmore Near Kilrush, Limerick Chronicle, 15 May 1894",
+      "[4] Dedication of a new Roman Catholic Church near Kilrush, Limerick Chronicle, 29 October 1895",
+      "[5] A Successful Contractor, Kilrush Herald and Kilkee Gazette, 28 May 1909",
+      "[6] https://cartlann.org/authors/padraig-pearse/stories/iosagan/",
+      "[7] Iosogan and other stories by Padrauc Pearse, Translated by Joseph Campbell, Maunsel & Company, 1918",
+      "[8] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 78",
+      "[9] https://nival.contentdm.oclc.org/digital/collection/p21086coll68"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract light, Murphy Devitt Studio c 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Abstract window, top panel, Murphy Devitt Studio c 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Old Matthias with Íosagán and children, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Twelve Apostles, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Entrance and Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Íosagán, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Matthew, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Old Matthias with Íosagán and children, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Old Matthias. Murphy-Devitt Studios 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Canara, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannan, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Imy, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St James, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St John, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Lua, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Senan, Murphy-Devitt Studios, 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Twelve Apostles, Murphy Devitt Studios, c 1960 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Little Senan's Church Monmore Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Little Senan's Church (1) Monmore (2) Murphy-Devitt Studios (10) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:19.588185+00:00"
+}

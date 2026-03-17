@@ -1,0 +1,182 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/garraunboy-sacred-heart-and-st-luas-catholic-church",
+  "slug": "garraunboy-sacred-heart-and-st-luas-catholic-church",
+  "title": "Garraunboy, Sacred Heart and St Lua's Catholic Church",
+  "metadata": {
+    "Church Name": "Sacred Heart and St Lua’s Catholic Church",
+    "Address": "Lackenbaun, Killaloe",
+    "Eircode": "V94 V3F8",
+    "GPS Coordinates": "52.799044749675936, -8.47734922515071",
+    "Date Church Built": "1909",
+    "Parish": "Killaloe",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "O’Malley and O’Rourke of Limerick"
+  },
+  "gps": {
+    "latitude": 52.799044749675936,
+    "longitude": -8.47734922515071
+  },
+  "stainedGlassWindowTitles": [
+    "Immaculate Conception with St Joseph, St Patrick at Tara and the Sacred Heart",
+    "St Flannan",
+    "Rose window",
+    "Nave windows"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Immaculate Conception with St Joseph, St Patrick at Tara and the Sacred Heart",
+      "images": [
+        {
+          "title": "Sacred Heart",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-561x561.jpg"
+        },
+        {
+          "title": "St Patrick",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Flannan",
+      "images": [
+        {
+          "title": "St Flannan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Rose window",
+      "images": [
+        {
+          "title": "Rose Window",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8369-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8369-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Nave windows",
+      "images": [
+        {
+          "title": "Nave_",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave_-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave_-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Ward signature",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ward-signature-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ward-signature-561x561.jpg"
+    },
+    {
+      "title": "St Patrick",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick.jpg"
+    },
+    {
+      "title": "St Flannan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-1-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-5-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-561x561.jpg"
+    },
+    {
+      "title": "Nave_",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave_-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave_-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-3-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-3-561x561.jpg"
+    },
+    {
+      "title": "Lower panels",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Lower-panels-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Lower-panels-561x561.jpg"
+    },
+    {
+      "title": "Garraunboy Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Garraunboy-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Garraunboy-Church-561x561.jpg"
+    },
+    {
+      "title": "St Patrick",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8340-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8340-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-window-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-window-1-561x561.jpg"
+    },
+    {
+      "title": "Rose Window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8369-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF8369-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Sacred Heart",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sacred-Heart-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "This church was built in 1909 by William Davoren of Ogonelloe and designed by O’Malley and O’Rourke of Limerick. [1]",
+      "This church is one of three in the parish of Killaloe, the others are St Flannan’s church in Killaloe and St Thomas’ church in Bridgetown. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 2040516",
+      "Freestanding gable-fronted double-height Romanesque Revival Roman Catholic church, dated 1909, with five-bay side elevations having two-bay single-storey sacristy to left and single-bay chancel to rear. Pitched slate roof with cut-stone gable copings and bellcote. Pebbledashed walls with inscribed date plaque over entrance. Round-headed openings with render block-and-start surrounds, label mouldings and leaded glass windows. Round-headed door opening with columns and timber matchboard double leaf doors having strap hinges, flanked by round-headed windows with continuous label mouldings above. Round-headed openings above entrance with rose window flanked columns having stepped sill and label mouldings above and below. Retaining interior features including sheeted timber ceiling, braced timber trusses on cut stone corbels, round head chancel arch, marble columns to altar and plate tracery to chancel window. Channelled render gate piers with semi-cylindrical copings and wrought-iron gates set in rubble stone boundary walls. Graveyard to site. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Ward and Partners ran a business in Belfast at 12 Queen Street and were active from 1901. They ran a business in 35 Ridgeway Street Belfast from 1926 to 1936. [4]",
+      "To quote the Clare Champion report of 8 January 1910 on the blessing of the church on 18 th December 1909:",
+      "This chancel window is a master-piece of art in design and colour. We doubt if anything superior can be seen anywhere.",
+      "The dimensions of this splendid and commodious Church are 70 feet by 24 feet inside, with an apse of 12ft by 14 feet. It is calculated to seat about 400, more than required, which is an advantage. The windows, 16 in all are an attractive feature. Over the entrance is a large rose window, with eight lights, which show exquisite interlaced Celtic designs cast in the Cathedral glass. This chaste ornamentation is continued on the tops of the nave windows. But in one of these is a beautiful stained glass window representing St. Flannan in the prime of life, and erected by Rev P. Crowe, P.P., Bournea, in memory of his father and mother. The chancel window over the High Altar contains three lights, each of which is of stained glass. The first represents the Immaculate Conception, and was presented by Mrs Scanlan, of Killaloe, in Memory of her husband and father. The second represents St. Joseph with the Divine Infant and was presented by Mrs O’Brien, of Garranboy, in memory of her husband. The third represents St. Patrick, crozier in one hand and Shamrock in the other, addressing the kings of Tara, and was presented by Rev E. J. Scanlan, C.C., Mullough, in memory of the deceased members of his family at Gurtenagee. Over these lights, dominating all, is the bust of the Sacred Heart. This chancel window is a master-piece of art in design and colour. We doubt if anything superior can be seen anywhere.",
+      "Certainly the view, from the nave, taking in the rails, altar, and the gorgeous window, is one grander than which it would be hard to find. [5]",
+      "Window Title Immaculate Conception with St Joseph, St Patrick at Tara and the Sacred Heart Artist Ward and Partners of Belfast, Ireland (signature) Date Window Installed 1909 Inscriptions Mrs O’Brien to the memory of her husband Denis H O’Brien died 9 August 1892 RIP Mrs E Scanlan to the memory of her husband Peter Scanlan died 17 th July 1896 and her father John Crotty died 17 Nov 1898 RIP To the memory of Edmond Scanlan, Gurthmagee and deceased members of his family Location 3-light window with traceries in the sanctuary Donor O’Brien and Scanlan families",
+      "Immaculate Conception with St Joseph, St Patrick at Tara and the Sacred Heart , Ward and Partners Belfast, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Flannan Artist Ward and Partners of Belfast, Ireland (attributed) Date Window Installed 1909 Inscriptions Rev P Crowe PP to the memory of his father died 10 June 1901 and to his mother died 10 June 1907 RIP Location Single light in nave close to sanctuary Donor Fr Patrick Crowe PP",
+      "Mrs Anne Crowe of the Glen Killaloe, mother of Fr Patrick Crowe, PP Bournea, died 10 June 1907. [6]",
+      "Fr Pat Crowe was PP of Bournea in County Tipperary from 1902-1919. [7]",
+      "St Flannan , Crowe memorial window, Ward and Partners, Belfast 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Rose window Artist Ward and Partners of Belfast, Ireland (attributed) Date Window Installed 1909 Inscriptions None Location Over entrance",
+      "Rose Window, Ward and Partners, 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Nave windows Artist Ward and Partners of Belfast, Ireland (attributed) Date Window Installed 1909 Inscriptions None Location Nave",
+      "Nave windows, Ward and Partners, Belfast 1909, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 151",
+      "[2] https://www.killaloediocese.ie/parish/killaloe/",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20404516/catholic-church-of-the-sacred-heart-and-saint-lua-lackenbaun-garraunboy-clare",
+      "[4] https://www.sculpture.gla.ac.uk/mapping/public/view/organization.php?id=msib3_1212069466",
+      "[5] Garraunboy new church, Clare Champion, 8 January 1910",
+      "[6] Death of Mrs Anne Crowe Killaloe, Clare Champion, 22 June 1907",
+      "[7] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 70"
+    ],
+    "Photo Gallery": [
+      "Signature, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick at Tara, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannan, Crowe memorial window, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave windows, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Inscriptions on lower panels, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Garraunboy Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick at Tara, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Immaculate Conception with St Joseph, St Patrick at Tara and the Sacred Heart, Ward and Partners, Belfast, 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Rose Window, Ward and Partners, Belfast 1909 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Garraunboy (1) killaloe (8) Lackenbaun (1) Stained glass (128) Ward and Partners Belfast (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:22.547844+00:00"
+}

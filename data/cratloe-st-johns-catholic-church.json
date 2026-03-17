@@ -1,0 +1,64 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/cratloe-st-johns-catholic-church",
+  "slug": "cratloe-st-johns-catholic-church",
+  "title": "Cratloe, St John’s Catholic Church",
+  "metadata": {
+    "Church Name": "St John’s Catholic Church",
+    "Address": "Wood Road, Ballymorris, Cratloe",
+    "Eircode": "V95 CF44",
+    "GPS Coordinates": "52.698032990886496, -8.755415384086186",
+    "Date Church Built": "1791",
+    "Parish": "Cratloe & Sixmilebridge",
+    "Diocese": "Limerick",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.698032990886496,
+    "longitude": -8.755415384086186
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Cratloe Church Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-561x561.jpg"
+    },
+    {
+      "title": "Cratloe Church Exterior-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Cratloe Church Exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Cratloe-Church-Exterior-561x561.jpg"
+  },
+  "sections": {
+    "Church Description": [
+      "One of Cratloe’s most famous landmarks is St. John’s Church. Constructed in 1791, it is one of three remaining barn churches in Ireland. Extensive renovations were carried out in the 1950s and again in 1990. It is reported that Daniel O’Connell made a speech outside Cratloe Church in 1828. [1]",
+      "Please refer to Grainne Danaher’s description of St John’s Church on the County Clare Heritage website. [2]",
+      "The parish of St John the Baptist, Cratloe though situated in County Clare belongs to the Diocese of Limerick. [3]"
+    ],
+    "Protected Structure": [
+      "Reg No 20406205",
+      "Freestanding T-plan five-bay single-storey Roman Catholic church, dated 1791, with single-bay single-storey gabled projecting bay to centre. Pitched slate roof with cut-stone bellcote, cement gable copings and cross finials. pebble dashed walls. Carved limestone door architrave, c. 1650, to north transept with timber matchboard double leaf doors. Timber sash windows set in arched openings. Retaining interior features. Stone font and rendered piers with wrought-iron gates to site. [4]"
+    ],
+    "Windows Description": [
+      "The church does not have any stained glass. The timber frames contain clear and frosted plain glass, without colour or decoration."
+    ],
+    "References": [
+      "[1] https://cratloe.ie/todo/church-and-grotto/",
+      "[2] https://heritage.clareheritage.org/places/reading-your-local-landscape/kilkishen-our-local-landscape/st-johns-church-cratloe-county-clare",
+      "[3] The Diocese of Limerick, An Illustrated History, Liam Irwin, 2013, page 106",
+      "[4] https://www.buildingsofireland.ie/buildings-search/building/20406205/saint-johns-catholic-church-ballymorris-clare"
+    ],
+    "Photo Gallery": [
+      "Cratloe Church Exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cratloe Church Exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Barn Church (1) Cratloe (3) No stained glass (14) St John's (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:53:54.825040+00:00"
+}

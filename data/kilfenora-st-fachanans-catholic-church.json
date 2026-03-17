@@ -1,0 +1,105 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilfenora-st-fachanans-catholic-church",
+  "slug": "kilfenora-st-fachanans-catholic-church",
+  "title": "Kilfenora, St Fachanan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Fachanan’s Catholic Church",
+    "Address": "Main St., Kilfenora",
+    "Eircode": "V95 TD7V",
+    "GPS Coordinates": "52.99008093393784, -9.219229342642285",
+    "Date Church Built": "1845",
+    "Parish": "Kilfenora",
+    "Diocese": "Kilfenora",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.99008093393784,
+    "longitude": -9.219229342642285
+  },
+  "stainedGlassWindowTitles": [
+    "Rose window"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Rose window",
+      "images": [
+        {
+          "title": "Rose",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF6466-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF6466-561x561.jpg"
+    },
+    {
+      "title": "Fanlight",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Fanlight-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Fanlight-561x561.jpg"
+    },
+    {
+      "title": "Kilfenora Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-Church-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-5-561x561.jpg"
+    },
+    {
+      "title": "Porch",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-1-561x561.jpg"
+    },
+    {
+      "title": "Rose",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-8-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-8-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Rose",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Rose-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Built in 1845, the church underwent renovations in 1915. The Rose window, crafted in Salthill, was brought to Kilfenora by sidecar. During further renovations in 1988, the three galleries were taken out. [2]",
+      "The church was renovated in 1870 by Fr Newell. In 1915, Fr Cassidy added two large transepts, including a new entrance with a stained glass rose window and belfry. [3]",
+      "“The beautiful new church of Kilfenora was blessed by Fr Francis Cassidy” in 1917. [4]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20401601",
+      "Freestanding cruciform-plan Roman Catholic church, built c. 1865, comprising gable-fronted entrance with projecting porch, rose window and bellcote, three-bay side elevations, single-bay transepts and chancel to rear having two-bay single-storey sacristy. Pitched artificial slate roof with clay crestings, cross finials, concrete copings, cut-stone bellcote and cast-iron downpipe. Lined-and-ruled rendered walls with render quoins. Carved limestone rose window with hood moulding and stained glass. Round-headed door opening with raised render surround, timber matchboard door and fanlight. Lancet windows with leaded coloured glass. Retaining interior features. Rendered boundary walls with cast-iron double leaf gates. Wheel guards to corners."
+    ],
+    "Stained Glass Windows": [
+      "Stained glass windows are present in the nave, porch, sanctuary, and fanlights of the church. The creator or studio responsible for these windows remains unidentified. The sanctuary features a three-light window prominently displaying the letters “IHS.”",
+      "Window Title Rose window Artist Unknown Date Window Installed 1915 Inscriptions None Location Over main entrance Donor Unknown",
+      "The Rose window was made in Salthill according to Tom May.",
+      "Rose window 1917, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 98",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 98",
+      "[3] The Diocese of Kilmacduagh and Kilfenora, An Illustrated History, Peadar O’Dowd, page 196",
+      "[4] Kilfenora New Church, Clare Champion, 1 September 1917"
+    ],
+    "Photo Gallery": [
+      "Nave window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Fanlight with IHS Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilfenora Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Porch Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Rose window 1917 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary 3-light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Kilfenora (6) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:43.295751+00:00"
+}

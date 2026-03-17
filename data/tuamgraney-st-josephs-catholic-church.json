@@ -1,0 +1,120 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/tuamgraney-st-josephs-catholic-church",
+  "slug": "tuamgraney-st-josephs-catholic-church",
+  "title": "Tuamgraney, St Joseph's Catholic Church",
+  "metadata": {
+    "Church Name": "St Joseph’s Catholic Church",
+    "Address": "Tuamgraney (Tomgraney)",
+    "Eircode": "V94 PW40",
+    "GPS Coordinates": "52.89751026579676, -8.54241079477029",
+    "Date Church Built": "1893",
+    "Parish": "Bodyke and Tuamgraney",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Francis O’Connor of Ennis"
+  },
+  "gps": {
+    "latitude": 52.89751026579676,
+    "longitude": -8.54241079477029
+  },
+  "stainedGlassWindowTitles": [
+    "Our Lady",
+    "St Joseph and Infant Jesus"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Our Lady",
+      "images": [
+        {
+          "title": "Our Lady",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Joseph and Infant Jesus",
+      "images": [
+        {
+          "title": "St Joseph and infant Jesus",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-and-infant-Jesus-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-and-infant-Jesus-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Central light",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Central-light-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Central-light-561x561.jpg"
+    },
+    {
+      "title": "Two light window over main entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Gallery-window-over-entrance.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Gallery-window-over-entrance-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-9-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-9-561x561.jpg"
+    },
+    {
+      "title": "Our Lady",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-6-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-6-561x561.jpg"
+    },
+    {
+      "title": "St Joseph and infant Jesus",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-and-infant-Jesus-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Joseph-and-infant-Jesus-561x561.jpg"
+    },
+    {
+      "title": "Tuamgraney Catholic church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tuamgraney-Catholic-church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tuamgraney-Catholic-church-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Our Lady",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-1-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church was built in 1892 to 1893 when Fr Peter Murphy was Parish Priest. The tabernacle of the church was damaged in 1901 by vandals from Dublin. [3]",
+      "The church is in the parish of Bodyke and Tuamgraney, [4]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20402807",
+      "Freestanding gable-fronted double-height Roman Catholic church, built c. 1870, with advanced entrance porch, five-bay side elevations and chancel to rear. Four-bay single-storey projecting sacristy, added c. 1990. Pitched slate roof with fish scale pattern bands, cut-stone bellcote, copings and cross finials. Pitched artificial slate roof to sacristy. Snecked rusticated limestone walls with stepped buttresses and octagonal corner pinnacles to entrance front. Rendered walls to sacristy. Pointed arch openings with cut-stone block-and-start surrounds and leaded glass. Pointed arch door opening with timber matchboard double-leaf doors. Retaining interior features including carved altar and reredos. Cut-stone piers with pyramidal capping and cast-iron gate. [5]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Our Lady Artist Unknown Date Window Installed Unknown Inscriptions ‘Pray for the donors. Margaret O’Brien & family, Ballyvannon’ Location Single light of three, left side Donor O’Brien family",
+      "Our Lady, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Joseph and Infant Jesus Artist Unknown Date Window Installed Unknown Inscriptions In memory of Rev John A O’Brien P.P. and his parents Location Single light of three, right side Donor O’Brien family",
+      "Fr John O’Brien was Parish Priest of Feakle from1900 to 1905. [6]",
+      "St Joseph and infant Jesus, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 89",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 89",
+      "[3] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 89",
+      "[4] https://www.bodyketuamgraneyparish.ie/",
+      "[5] https://www.buildingsofireland.ie/buildings-search/building/20402807/saint-josephs-catholic-church-tomgraney-tomgraney-clare",
+      "[6] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 72"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Central light in sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Two light window over main entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Joseph and infant Jesus Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tuamgraney Catholic church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Stained glass (128) Tuamgraney (4)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:37.128220+00:00"
+}

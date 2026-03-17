@@ -1,0 +1,179 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/mullagh-st-marys-catholic-church",
+  "slug": "mullagh-st-marys-catholic-church",
+  "title": "Mullagh, St Mary's Catholic Church",
+  "metadata": {
+    "Church Name": "St Mary’s Catholic Church",
+    "Address": "Mullagh, Carhunagry",
+    "Eircode": "V95 D429",
+    "GPS Coordinates": "52.80184952233917, -9.413742123674126",
+    "Date Church Built": "1839",
+    "Parish": "Mullagh (Kilmurray – Ibrickane)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "McMahon, McMahon & Hickey of Limerick (1973 renovations)"
+  },
+  "gps": {
+    "latitude": 52.80184952233917,
+    "longitude": -9.413742123674126
+  },
+  "stainedGlassWindowTitles": [
+    "St Therese of Lisieux",
+    "The Nativity",
+    "Christ the King",
+    "Blessed Virgin Mary",
+    "St Therese kneeling before Christ",
+    "Christian symbols of the Holy Spirit, with five doves arranged around a cross. Iconography The cross symbolises Christ’s sacrifice, redemption, and salvation. The doves symbolise the Holy Spirit, peace, purity, divine presence, and God’s love."
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Therese of Lisieux",
+      "images": [
+        {
+          "title": "St Therese of Lisieux",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "The Nativity",
+      "images": [
+        {
+          "title": "The Nativity",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-Nativity-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-Nativity-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Christ the King",
+      "images": [
+        {
+          "title": "Christ the King",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6559-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6559-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Blessed Virgin Mary",
+      "images": [
+        {
+          "title": "Blesed Virgin Mary",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Blesed-Virgin-Mary-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Blesed-Virgin-Mary-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Therese kneeling before Christ",
+      "images": [
+        {
+          "title": "St Therese kneeling before Christ",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-kneeling-before-Christ-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-kneeling-before-Christ-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Christian symbols of the Holy Spirit, with five doves arranged around a cross. Iconography The cross symbolises Christ’s sacrifice, redemption, and salvation. The doves symbolise the Holy Spirit, peace, purity, divine presence, and God’s love.",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Blesed Virgin Mary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Blesed-Virgin-Mary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Blesed-Virgin-Mary-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-5-561x561.jpg"
+    },
+    {
+      "title": "Christ the King",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6559-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6559-2-561x561.jpg"
+    },
+    {
+      "title": "Holy Spirit and Christan symbols",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Holy-Spirit-and-Christan-symbols-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Holy-Spirit-and-Christan-symbols-561x561.jpg"
+    },
+    {
+      "title": "North transept windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-transept-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-transept-windows-561x561.jpg"
+    },
+    {
+      "title": "South transept windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/South-transept-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/South-transept-windows-561x561.jpg"
+    },
+    {
+      "title": "St Therese kneeling before Christ",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-kneeling-before-Christ-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-kneeling-before-Christ-561x561.jpg"
+    },
+    {
+      "title": "St Therese of Lisieux",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-561x561.jpg"
+    },
+    {
+      "title": "The Nativity",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-Nativity-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-Nativity-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Therese of Lisieux",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Therese-of-Lisieux-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Built in 1830s by Fr Patrick McGuane. The “Big Wind” of 6 January 1839 damaged the tower and spire during its construction. The church was completed without a tower or spire. The first marriage in the church was dated April 1839. [1]",
+      "The church was renovated in 1973 by Fr Thomas Murphy Parish Priest and rededicated by Bishop Harty on 7 December 1973. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20403801",
+      "Freestanding T-plan gable-fronted double-height Roman Catholic church, built 1844, with four-bay side elevations having two-bay transepts with gabled projecting porches. Pitched artificial slate roof. Rendered walls. Lancet openings with replacement uPVC windows. Retaining interior features. Concrete brick walls and piers added to site, c. 1970. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title St Therese of Lisieux Artist Unknown Date Window Installed Unknown Inscriptions ‘To the glory of God and in loving memory of Ray Greene, Mullagh and his son Michael Francis who died tragically aged 33 years. Donated by Johanna May Greene and their children .’ Location North transept, north wall, gable end Note Due to storm damage sustained in recent years, the central portion of the window was replaced with an image depicting St Therese of Lisieux. [4] Donor Greene family",
+      "St Therese of Lisieux, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "There are four stained glass windows in the church by A.W. Lyons & Sons. They operated a stained glass manufacturing company at 20 or 29 Westland Row in Dublin.",
+      "The main artists of A.W. Lyons and Company of Westland Row Dublin were Stanley and Charles Tomplin. [5]",
+      "Their artists included Stanley Tomlin (1916-1976) who trained at Harry Clarke Studios. [6]",
+      "Window Title The Nativity Artist A.W. Lyons Ltd Dublin Date Window Installed 1961 Inscriptions ‘In memory of John and Margaret (Egan)’ ‘MacNamara and their deceased children, R.I.P. Donated by Anne F MacNamara’ Location North transept, west wall Donor Anne F MacNamara",
+      "The Nativity , A.W. Lyons & Sons, 1961, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ the King Artist A.W. Lyons Ltd Dublin (signature) Date Window Installed 1961 Inscriptions ‘ Donated by Thomas and Teresa O’Connell, Cloonadrum. In memory of their deceased relatives. R.I.P.’ ‘A.W. Lyons Ltd Dublin’ Location North transept, west wall, near sanctuary Donor Thomas and Teresa O’Connell",
+      "Christ the King , A.W. Lyons of Dublin, 1961, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Blessed Virgin Mary Artist A.W. Lyons Ltd Dublin Date Window Installed 1961 [7] Inscriptions ‘Donated by Patrick and Margaret Meade, Annagh, in memory of their parents. R.I.P.’ Location South transept, west wall, near sanctuary Donor Patrick and Margaret Meade",
+      "Blessed Virgin Mary , A.W. Lyons of Dublin, 1961, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Therese kneeling before Christ Artist A.W. Lyons Ltd Dublin (signature) Date Window Installed 1961 Inscriptions ‘Erected by the Corry family in memory of John C. Corry, R.I.P.’ ‘A.W. Lyons Ltd Dublin’ Location South transept, west wall Donor Corry family",
+      "St Therese kneeling before Christ , A.W. Lyons, 1961, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christian symbols of the Holy Spirit, with five doves arranged around a cross. Iconography The cross symbolises Christ’s sacrifice, redemption, and salvation. The doves symbolise the Holy Spirit, peace, purity, divine presence, and God’s love. Artist Unknown Date Window Installed Circa 1984 Inscriptions ‘Christ yesterday, today, forever’ (Hebrews 13:8) ‘In loving memory of our father Martin McInerney born in Knocknahilla 24.7.1897, emigrated to Detroit Michigan, died 22.1.1984’ Location South transept, south wall, gable end Donor McInerney family",
+      "Holy Spirit and Christian Symbols, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 180 and 181",
+      "[2] Brass plaque inside church",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20403801/saint-marys-roman-catholic-church-finnor-more-mullagh-co-clare",
+      "[4] https://heritage.clareheritage.org/places/reading-your-local-landscape/scariff-our-local-landscape/st-marys-church-mullagh-co-clare",
+      "[5] Stained Glass exhibits, Irish Times, 7 November 1951",
+      "[6] Stanley Tomlin, An appreciation by William Dowling, Irish Times, 4 August 1976.",
+      "[7] https://heritage.clareheritage.org/places/reading-your-local-landscape/scariff-our-local-landscape/st-marys-church-mullagh-co-clare"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Blessed Virgin Mary, A.W. Lyons of Dublin, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ the King, A.W. Lyons of Dublin, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Holy Spirit and Christian Symbols Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 North transept windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South transept windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Therese kneeling before Christ, A.W. Lyons, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Therese of Lisieux Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Nativity, A.W. Lyons & Sons, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords A.W. Lyons and Sons (1) Mullagh (4) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:32.535152+00:00"
+}

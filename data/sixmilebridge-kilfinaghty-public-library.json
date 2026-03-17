@@ -1,0 +1,81 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/sixmilebridge-kilfinaghty-public-library",
+  "slug": "sixmilebridge-kilfinaghty-public-library",
+  "title": "Sixmilebridge, Kilfinaghty Public Library",
+  "metadata": {
+    "Address": "Church Street, Sixmilebridge",
+    "Eircode": "V95 PX03",
+    "GPS Coordinates": "52.742319930710764, -8.774605591445669",
+    "Date Church Built": "1736",
+    "Parish": "Kilfinaghty",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland, former",
+    "Architect": "James Pain (renovation 1837)"
+  },
+  "gps": {
+    "latitude": 52.742319930710764,
+    "longitude": -8.774605591445669
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Boart Longyear Memorial window, Danny Grace, 2001 full window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-full-window.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-full-window-561x561.jpg"
+    },
+    {
+      "title": "Boart Longyear Memorial window, Danny Grace, 2001",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-561x561.jpg"
+    },
+    {
+      "title": "Library exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Library-exterior-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Library-exterior-1-561x561.jpg"
+    },
+    {
+      "title": "Library interior from gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Library-interior-from-gallery-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Library-interior-from-gallery-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Boart Longyear Memorial window, Danny Grace, 2001 full window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-full-window.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Boart-Longyear-Memorial-window-Danny-Grace-2001-full-window-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Kilfinaghty Parish Church, located on Church Street in Sixmilebridge, served the Church of Ireland community for more than three centuries before closing in 1970. The church, named after St. Finaghta, was built on the site of an earlier place of worship. The present structure dates back to around 1736, with major updates around 1810 that included lowering the road, adding new steps, and installing a gate. In 1837, renovations led by architect James Pain introduced a tower, vestry, and gallery, most of which were likely finished during the 1840s. [2]",
+      "In 1906, a three-panel stained glass window, produced by the Dublin workshop An Tur Gloine and donated by the Ievers family, was installed in the East Gable. Upon the church’s closure in 1970, the window was removed for preservation, subsequently restored, and later installed at St. Cronan’s Church in Tuamgraney in 1990. [3]",
+      "The bell, bearing the inscription “The gift of Col. Augustine Fitzgerald to the parish of Sixmilebridge, 1771,” was transferred to the Saints John and Paul Catholic Church in Shannon. The stained glass windows were also removed, and both the windows and doors were sealed to prevent vandalism. The church remained in this state until 1996, when a conservation and conversion initiative began to repurpose the building as a library. [4]",
+      "The building opened as a library in 2001. [5]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20300291",
+      "Freestanding double-height Church of Ireland church, dated 1810, comprising four-bay nave and a later three-stage entrance tower. Design of tower by the Pain brothers. Derelict at time of survey but restored (2001) for use as public library. Pitched slate roof with cut-stone gable copings. Ashar pinnacles and crenellations to tower. Rubble stone walls with cut-stone eaves course, quoins and plinth. String courses to tower. Round-headed openings with cut-stone reveals, voussoirs, keystones and sills, now blocked. Graveyard to site with various cut-stone grave markers and mausolea. Cut-stone gateway with elliptical-headed opening having inscribed plaque, approached by flight of steps. [6]"
+    ],
+    "Stained Glass Window": [
+      "Window Title Boart Longyear Memorial window Artist Danny Grace, Dublin Iconography The window depicts the church’s history, restoration, and library, including symbols like the sun for hope, workers preserving it, a salmon for wisdom, a book for learning, and the sponsor’s logo shown twice. [7] Date Window Installed 2001 [8] Inscriptions Boart Longyear logo Location Gable end Donor Boart Longyear, Shannon Industrial Estate",
+      "Boart Longyear Memorial window, Danny Grace, 2001 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Clare Champion, Friday, 2nd February 2001",
+      "[2] https://www.clarelibrary.ie/eolas/library/developments/kilfinaghty.htm",
+      "[3] https://www.clarelibrary.ie/eolas/library/developments/kilfinaghty.htm",
+      "[4] https://www.clarelibrary.ie/eolas/library/developments/kilfinaghty.htm",
+      "[5] Clare Champion, Friday, 2nd February 2001",
+      "[6] https://www.buildingsofireland.ie/buildings-search/building/20300291/sixmilebridge-library-church-street-six-mile-bridge-sixmilebridge-clare",
+      "[7] https://www.clarelibrary.ie/eolas/library/developments/smblib_examiner_jan2001.htm",
+      "[8] https://www.clarelibrary.ie/eolas/library/developments/turning_leaf1.htm"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Boart Longyear Memorial window, Danny Grace, 2001 full window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Boart Longyear Memorial window, Danny Grace, 2001 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Library exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Library interior from gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Boart Longyear (1) Danny Grace (1) Library (1) Sixmilebrige (4) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:26.531616+00:00"
+}

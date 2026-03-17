@@ -1,0 +1,74 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ennis-catholic-church-of-our-lady-fahy-hall-roslevan",
+  "slug": "ennis-catholic-church-of-our-lady-fahy-hall-roslevan",
+  "title": "Ennis, Catholic Church of Our Lady, Fahy Hall, Roslevan",
+  "metadata": {
+    "Church Name": "Catholic Church of Our Lady, Fahy Hall, Roslevan",
+    "Address": "Millbank, Roslevan, Ennis",
+    "Eircode": "V95 A253",
+    "GPS Coordinates": "52.854130450780076, -8.950436527436963",
+    "Date Church Built": "Unknown",
+    "Parish": "Doora Barefield",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.854130450780076,
+    "longitude": -8.950436527436963
+  },
+  "stainedGlassWindowTitles": [
+    "Abstract decorative in the Regency style"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Abstract decorative in the Regency style",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-1-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-2-561x561.jpg"
+    },
+    {
+      "title": "DSC_0093",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_0093-scaled-e1764273997232.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_0093-scaled-e1764273997232-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Nave",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Church of Our Lady Roslevan is one of three churches in the parish of Doora Barefield. The other two are St Brecan’s, Doora and the Church of the Immaculate Conception, Barefield. [1]"
+    ],
+    "Stained Glass Windows": [
+      "The building has two functions, as a church and community hall. The sanctuary has stained glass windows in the regency style with coloured diamond shaped glass.",
+      "Window Title Abstract decorative in the Regency style Artist Unknown Date Window Installed Unknown Inscriptions None Location Sanctuary Donor Unknown",
+      "Nave window Roslevan, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.doorabarefieldparish.ie/our-parish/"
+    ],
+    "Photo Gallery": [
+      "Nave Roslevan Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Roslevan Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Roslevan Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave window Roslevan Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Fahy Hall (1) Roslevan (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:54:31.204978+00:00"
+}

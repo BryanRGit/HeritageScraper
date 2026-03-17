@@ -1,0 +1,52 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/cloonusker-clonusker-st-marys-catholic-church",
+  "slug": "cloonusker-clonusker-st-marys-catholic-church",
+  "title": "Cloonusker (Clonusker), St Mary’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Mary’s Catholic Church",
+    "Address": "Cloonusker, Scariff, Co Clare",
+    "Eircode": "V94 X6X7",
+    "GPS Coordinates": "52.943493100801994, -8.572503251402983",
+    "Date Church Built": "Unknown",
+    "Parish": "Scariff & Moynoe",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.943493100801994,
+    "longitude": -8.572503251402983
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Church Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Exterior-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Exterior-2-561x561.jpg"
+    },
+    {
+      "title": "Single lancet",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Single-lancet-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Single-lancet-561x561.jpg"
+    },
+    {
+      "title": "Triple lancet window over entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Triple-lancet-window-over-entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Triple-lancet-window-over-entrance-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Church Exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Exterior-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-Exterior-2-561x561.jpg"
+  },
+  "sections": {
+    "Windows Description": [
+      "The windows of this small chapel are coloured frosted glass arranged in in the shape of a cross. Unable to view or photograph the windows from the interior. Triple lancet window over entrance and single lancet windows in the nave.",
+      "Church Exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Single lancet Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Triple lancet window over entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Clonusker (2) Cloonusker (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:53:34.360320+00:00"
+}

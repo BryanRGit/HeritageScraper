@@ -1,0 +1,100 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/mountshannon-st-caimins-catholic-church",
+  "slug": "mountshannon-st-caimins-catholic-church",
+  "title": "Mountshannon, St Caimin’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Caimin’s Catholic Church",
+    "Address": "Cappaduff, Mountshannon",
+    "Eircode": "V94 C671",
+    "GPS Coordinates": "52.93516618642382, -8.441280279744436",
+    "Date Church Built": "1836",
+    "Parish": "Mountshannon (Clonrush) & Whitegate",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Fr Patrick O’Meally"
+  },
+  "gps": {
+    "latitude": 52.93516618642382,
+    "longitude": -8.441280279744436
+  },
+  "stainedGlassWindowTitles": [
+    "Sacred Heart",
+    "Abstract, decorative Celtic knotwork"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Sacred Heart",
+      "images": [
+        {
+          "title": "Sacred Heart window",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract, decorative Celtic knotwork",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-2-561x561.jpg"
+    },
+    {
+      "title": "DSCF8814",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8814.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8814-561x561.jpg"
+    },
+    {
+      "title": "DSCF8882-Pano",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8882-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8882-Pano-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary-5",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-5-561x561.jpg"
+    },
+    {
+      "title": "Bugler Window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Bugler-Window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/Bugler-Window-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Sacred Heart window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-window-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Constructed in 1836 on land provided by landlord Philip Reade, the church reflects the Gothic architectural style, inspired by Fr Patrick O’Meally, who studied Pugin’s designs and served as acting architect for the project. In 1845 the building was raised by five feet and the thatched roof was replaced with slates. Built using old red sandstone, the church also features stained glass windows donated by local families. [2]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Sacred Heart Artist Unknown Date Window Installed Unknown Inscriptions ‘Erected by Rev ..’ (hidden) Location Sanctuary, 3 light window Donor Unknown",
+      "Sacred Heart 3 light window, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract, decorative Celtic knotwork Artist Unknown Date Window Installed Unknown Inscriptions See below Location Nave and Gallery Donor John Bugler, McKenna, Geoghegan, Lynch, James Bugler, O’Halloran, Minogm, Allen and O’Brien families.",
+      "Lower panel of Bugler Memorial window, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Lights Inscription Location Single Lights Erected by John Bugler Kirateera in memory of his deceased relatives Erected by Timothy and Mrs McKenna in memory of his deceased relatives Erected by Thomas Geoghegan in memory of his father, mother and beloved wife. Erected by Michael and Mrs Lynch in memory of their deceased relatives Erected by James Bugler Bowrider in memory of his deceased relatives Erected by Mrs O’Halloran Clonamerrin in memory of her deceased relatives Erected by Denis Allen Derryoran in memory of his deceased relatives Erected by Patrick O’Brien Maghersigh in memory of his deceased relatives Nave 2-light window Erected by Michael Minogm Derrycon in memory of his deceased relatives Gallery over entrance"
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/parish/mountshannon-clonrush/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 178"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of the Sacred Heart Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave from Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heat 3 light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lower panel of Bugler Memorial window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords mountshannon (3) St Caimin (2)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:22.087602+00:00"
+}

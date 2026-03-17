@@ -1,0 +1,100 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kildysart-st-michaels-catholic-church",
+  "slug": "kildysart-st-michaels-catholic-church",
+  "title": "Kildysart, St Michael’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Michael’s Catholic Church",
+    "Address": "Main St., Kildysart",
+    "Eircode": "V95 D259",
+    "GPS Coordinates": "52.67277655430441, -9.10770080448347",
+    "Date Church Built": "1830",
+    "Parish": "Kildysart",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.67277655430441,
+    "longitude": -9.10770080448347
+  },
+  "stainedGlassWindowTitles": [
+    "Crucifixion"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Crucifixion",
+      "images": [
+        {
+          "title": "Crucifixion HC",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "BVM",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/BVM-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/BVM-561x561.jpg"
+    },
+    {
+      "title": "Christ",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-561x561.jpg"
+    },
+    {
+      "title": "Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-561x561.jpg"
+    },
+    {
+      "title": "Crucifixion HC",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-561x561.jpg"
+    },
+    {
+      "title": "St John",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-John-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-John-561x561.jpg"
+    },
+    {
+      "title": "Tracery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Tracery-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Tracery-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Crucifixion HC",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Crucifixion-HC-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St Michael’s Church is located on an elevated site in the centre of the village. It was constructed in 1828 – 1830 when Fr Patrick Sheedy was parish priest. Quoin stone from Canon Island was used for the building and is contains a holy water font taken from the Abbey on the island. [1]",
+      "Renovations were carried out in 1876, 1973 and in 1990 when the altar from the Presentation Convent in Tuam was installed. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20301107",
+      "Freestanding T-plan neo-Gothic Roman Catholic church, built 1829, comprising gable-fronted entrance, three-bay side elevation and two-bay transepts. Pitched slate roof with cut-stone bellcote having cross finial and corner pinnacles to gables. Cut-limestone walls to front elevation, rubble stone walls to remaining elevation, with cut-stone quoins and dressings to openings. Inscribed plaque over entrance door and recessed blind plaques over transept doors. Pointed arch openings with limestone sills and leaded coloured glass. Tripartite window with limestone tracery and hood moulding to front elevation. Four-centred arch door opening with moulded cut-stone doorcase, label moulding and timber double leaf doors. Retaining interior features, including reredos, galleries and pierced decorative frieze. Detached single-bay single-storey outbuilding and cut-stone piers to site. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Crucifixion Artist William Dowling, Created at Harry Clarke Studios [4] Date Window Installed December 1953 Inscriptions None Location Over entrance, 3 lights Donor Unknown",
+      "A brass plaque under the window states: “ The restoration work on this stained glass window was commissioned by the Very Rev Michael Hillery PP and the work was completed by Michael McInerney October 2002”",
+      "The Clare Champion reported on the installation before Christmas 1953 of “ a beautiful stained glass window ” which replaced an ordinary plain glass one. [5]",
+      "The Crucifixion, William Dowling at Harry Clarke Studios, 1953, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://kildysartparish.org/contacts-2/st-michaels-church/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 147",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20301107/saint-michaels-catholic-church-main-street-killadysert-killadysert-clare",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77",
+      "[5] New Church Widow, Clare Champion 2 January 1954"
+    ],
+    "Photo Gallery": [
+      "Blessed Virgin Mary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Crucified Christ Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kildysart Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Crucifixion, William Dowling at Harry Clarke Studios, 1953 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St John the Evangelist Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tracery of the Crucifixion window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Harry Clarke Studios (5) Kildysart (1) Stained glass (128) William Dowling (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:38.063060+00:00"
+}

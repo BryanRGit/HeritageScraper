@@ -1,0 +1,254 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilkee-immaculate-conception-and-st-senans-catholic-church",
+  "slug": "kilkee-immaculate-conception-and-st-senans-catholic-church",
+  "title": "Kilkee, Immaculate Conception and St Senan’s Catholic Church",
+  "metadata": {
+    "Church Name": "Immaculate Conception and St Senan’s Catholic Church",
+    "Address": "Circular Road, Kilkee",
+    "Eircode": "V15 PP80",
+    "GPS Coordinates": "52.678735910877315, -9.645343757121939",
+    "Date Church Built": "1963",
+    "Parish": "Kilkee (Kilfearagh)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "John Thompson of Limerick"
+  },
+  "gps": {
+    "latitude": 52.678735910877315,
+    "longitude": -9.645343757121939
+  },
+  "stainedGlassWindowTitles": [
+    "Crucifixion , Scenes from the life of Christ, Nativity, text of Nicene Creed, symbols of Alpha & Omega, Crossed Keys,",
+    "Woman why weepest thou",
+    "This is my beloved son",
+    "St Patrick",
+    "St Senan",
+    "St Brigid",
+    "St Dympna",
+    "Christ the King , St Mark (winged Lion), St Luke (winged ox), St John (winged eagle) and St Mathew (winged figure)",
+    "Star of the Sea. Christ crowned, Calming waters of the sea. Nets full of fish.",
+    "Abstracts lights throughout the church"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Crucifixion , Scenes from the life of Christ, Nativity, text of Nicene Creed, symbols of Alpha & Omega, Crossed Keys,",
+      "images": []
+    },
+    {
+      "title": "Woman why weepest thou",
+      "images": [
+        {
+          "title": "Why weepest",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "This is my beloved son",
+      "images": [
+        {
+          "title": "My son",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/My-son-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/My-son-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Patrick",
+      "images": [
+        {
+          "title": "St Patrick",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Senan",
+      "images": [
+        {
+          "title": "St Senan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Brigid",
+      "images": [
+        {
+          "title": "St Brigid",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Dympna",
+      "images": [
+        {
+          "title": "St Dympna",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Christ the King , St Mark (winged Lion), St Luke (winged ox), St John (winged eagle) and St Mathew (winged figure)",
+      "images": []
+    },
+    {
+      "title": "Star of the Sea. Christ crowned, Calming waters of the sea. Nets full of fish.",
+      "images": [
+        {
+          "title": "Star of the Sea",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Star-of-the-Sea-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Star-of-the-Sea-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstracts lights throughout the church",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Christ the King",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-the-King-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-the-King-561x561.jpg"
+    },
+    {
+      "title": "Crucifixion",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5989-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5989-561x561.jpg"
+    },
+    {
+      "title": "My son",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/My-son-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/My-son-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-6-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-6-561x561.jpg"
+    },
+    {
+      "title": "St Brigid",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-1-561x561.jpg"
+    },
+    {
+      "title": "St Dympna",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-561x561.jpg"
+    },
+    {
+      "title": "St Ita",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ita-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Ita-561x561.jpg"
+    },
+    {
+      "title": "St Patrick",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-1-561x561.jpg"
+    },
+    {
+      "title": "St Senan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-561x561.jpg"
+    },
+    {
+      "title": "Star of the Sea",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Star-of-the-Sea-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Star-of-the-Sea-561x561.jpg"
+    },
+    {
+      "title": "Why weep",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weep-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weep-561x561.jpg"
+    },
+    {
+      "title": "My son detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mon-son-detail-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mon-son-detail-561x561.jpg"
+    },
+    {
+      "title": "St Brigid detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-detail.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Brigid-detail-561x561.jpg"
+    },
+    {
+      "title": "St Dympna-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-2.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Dympna-2-561x561.jpg"
+    },
+    {
+      "title": "St Patrick detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-detail-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Patrick-detail-561x561.jpg"
+    },
+    {
+      "title": "St Senan detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-detail.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Senan-detail-455x561.jpg"
+    },
+    {
+      "title": "Why weepest",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Why weepest",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Why-weepest-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Church of the Immaculate Conception and St Senan, dedicated on July 21, 1963, is Kilkee’s second Roman Catholic church. The original church, built in 1831, was later demolished. Designed by architect John Thompson, the new church was inspired by plans for Coventry Cathedral, completed in 1962. Notable features include its “saw tooth” walls that direct light onto the altar, as well as stained glass windows throughout. [1]",
+      "The dedication and blessing ceremony for the Kilkee church, led by Bishop Rodgers, took place at 12 noon on 21 July 1963, following the earlier dedication and blessing of the Church of St Flannan in Lisdeen at 10 AM. [2]",
+      "The church was renovated in 2007. [3]"
+    ],
+    "Stained Glass Windows": [
+      "The stained glass windows are by Murphy-Devitt Studios.",
+      "Murphy-Devitt Studios was established in 1955 by Johnny Murphy, his wife Roísín Dowd, and John A (Dessie) Devitt and operated for almost sixty years. John and Dessie had worked at Harry Clarke’s Stained Glass Studios in Dublin. John, Róisín and Dessie all died in 2006.",
+      "Celia Harriss Crampton of Murphy-Devitt Studios also contributed her work to the Kilkee windows. [4]",
+      "The National Irish Visual Arts Library (NIVAL) in Dublin has an extensive archive of Murphy-Devitt Studios, which was donated by Reiltín Murphy, daughter of Johnny and Róisín. [5]",
+      "Window Title Crucifixion , Scenes from the life of Christ, Nativity, text of Nicene Creed, symbols of Alpha & Omega, Crossed Keys, Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Nicene Creed (full text) Location Gallery over main entrance Lights 14",
+      "Crucifixion , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Woman why weepest thou Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Woman why weepest thou Location Mortuary chapel Lights 3 lights, two on side are abstract",
+      "Woman why weepest thou , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title This is my beloved son Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions This is my beloved son Location Baptistry Lights 3 lights, two on side are abstract",
+      "This is my beloved son , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Patrick Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Saint Patrick lights the Paschal fire Location Nave Lights 2",
+      "St Patrick , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Senan Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Saint Senan banishes the monster from Scattery Location Nave Lights 2",
+      "St Senan , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Brigid Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Saint Brigid restores sight to Saint Dara to watch the sun rise Location Nave Lights 2",
+      "St Brigid , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Dympna Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions Saints Dympna and Gerebern fled to Gheel Location Nave Lights 2",
+      "St Dympna , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ the King , St Mark (winged Lion), St Luke (winged ox), St John (winged eagle) and St Mathew (winged figure) Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions None Location Sanctuary, Epistle side Lights 16",
+      "Christ the King , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Star of the Sea. Christ crowned, Calming waters of the sea. Nets full of fish. Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions None Location Sanctuary, Gospel side Lights 16",
+      "Star of the Sea , Murphy-Devitt Studios, 1963, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstracts lights throughout the church Artist Murphy-Devitt Studios Date Window Installed 1963 Inscriptions None Location Nave, at higher level Lights 14 single lights",
+      "Nave, Abstract lights at higher level, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] A History of Kilkee Church, Kilkee Parish Leadership, Paddy Nolan",
+      "[2] Mass booklet, Clare County Library, Ref 282.94193, Ennis Library",
+      "[3] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 149",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77",
+      "[5] https://nival.contentdm.oclc.org/digital/collection/p21086coll68"
+    ],
+    "Photo Gallery": [
+      "Christ the King, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Crucifixion, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 This is my beloved son, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Dympna, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Ita, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Senan, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Start of the Sea, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Woman why weepest thou, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 This is my beloved son, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid detail, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Dympna detail, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick detail, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Senan detail, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Woman why weepest thou, detail, Murphy-Devitt Studios, 1963 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Kilkee (4) Murphy-Devitt Studios (10) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:46.196308+00:00"
+}

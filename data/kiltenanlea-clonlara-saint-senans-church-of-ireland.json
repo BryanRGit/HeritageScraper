@@ -1,0 +1,138 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kiltenanlea-clonlara-saint-senans-church-of-ireland",
+  "slug": "kiltenanlea-clonlara-saint-senans-church-of-ireland",
+  "title": "Kiltenanlea, (Clonlara), Saint Senan’s Church of Ireland",
+  "metadata": {
+    "Church Name": "Kiltenanlea Saint Senan’s Church of Ireland",
+    "Address": "Church Road, Clonlara, Co Clare",
+    "Eircode": "V94 X4K2",
+    "GPS Coordinates": "52.723455906559614, -8.554423178085212",
+    "Date Church Built": "1782",
+    "Parish": "Kiltenanlea & Killokennedy",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland",
+    "Architect": "James Pain"
+  },
+  "gps": {
+    "latitude": 52.723455906559614,
+    "longitude": -8.554423178085212
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Base of Good Shepherd and Good Samaritan by Mayer",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Base-of-Good-Shepherd-and-Good-Samaritan-by-Mayer-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Base-of-Good-Shepherd-and-Good-Samaritan-by-Mayer-561x561.jpg"
+    },
+    {
+      "title": "Detail of Sir Hugh Massey window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Detail-of-Sir-Hugh-Massey-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Detail-of-Sir-Hugh-Massey-window-561x561.jpg"
+    },
+    {
+      "title": "Dorcas Good Works and Ascension for Randolph family",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Dorcas-Good-Works-and-Ascension-for-Randolph-family-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Dorcas-Good-Works-and-Ascension-for-Randolph-family-561x561.jpg"
+    },
+    {
+      "title": "Good Shepherd and Good Samaritan by Mayer",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Good-Shepherd-and-Good-Samaritan-by-Mayer-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Good-Shepherd-and-Good-Samaritan-by-Mayer-561x561.jpg"
+    },
+    {
+      "title": "Christ with Mary and Martha",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Good-Works-of-Dorcas-in-Randolph-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Good-Works-of-Dorcas-in-Randolph-window-561x561.jpg"
+    },
+    {
+      "title": "Kiltenanlea Church exterior-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kiltenanlea-Church-exterior-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kiltenanlea-Church-exterior-2-561x561.jpg"
+    },
+    {
+      "title": "Last Supper detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Last-Supper-detail-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Last-Supper-detail-561x561.jpg"
+    },
+    {
+      "title": "Massy Baronet Memorial window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Massy-Baronet-Memorial-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Massy-Baronet-Memorial-window-561x561.jpg"
+    },
+    {
+      "title": "Mayer signature",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mayer-signature.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mayer-signature-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary lancet",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-lancet-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-lancet-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary lancet-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-lancet-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-lancet-2-561x561.jpg"
+    },
+    {
+      "title": "The Last Supper",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Last-Supper-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Last-Supper-561x561.jpg"
+    },
+    {
+      "title": "Transept double lancet window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Transept-double-lancet-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Transept-double-lancet-window-561x561.jpg"
+    },
+    {
+      "title": "Transept single lancet",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Transept-single-lancet-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Transept-single-lancet-561x561.jpg"
+    },
+    {
+      "title": "Winfields signature",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Winfields-signature-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Winfields-signature-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Base of Good Shepherd and Good Samaritan by Mayer",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Base-of-Good-Shepherd-and-Good-Samaritan-by-Mayer-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Base-of-Good-Shepherd-and-Good-Samaritan-by-Mayer-561x561.jpg"
+  },
+  "sections": {
+    "Description": [
+      "The church was built in 1782 with Rev Charles Massey as Rector. The tower designed by James Pain was a later addition in 1830. The Chancel and two small transepts which were a gift from Lady Massey were erected in 1891. These were designed by William E Corbett, Limerick, who also designed St Senan’s Catholic Church Clonlara and the Catholic Church in Castleconnell. [1]",
+      "First Fruits by unknown architect; tower by James Pain, (c.1779-1877) 1830; chancel, organ chamber and vestry, 1892 by unknown architect; also elaborate memorial window (stonework and glass) to Lady Massy. [2]",
+      "The church is currently not in service."
+    ],
+    "Protected Structure": [
+      "Reg No 20405302",
+      "Freestanding double-height Church of Ireland church, built c. 1815, with two-bay side elevations, single-bay single-storey additions to left and right, and single-bay three-stage entrance tower, added c. 1830. Pitched slate roof with cut-stone gable copings. Castellations and pinnacles to tower. Rendered walls with cut-stone eaves, plinth and quoins to nave. Rubble stone walls to rear elevation with diagonal buttresses. Dressed limestone walls to tower with cut-stone string courses and hood mouldings to openings. Dressed limestone walls to vestry. Pointed arch opening with timber panelled double leaf doors. Lancet openings with cut-stone architraves and leaded coloured glass windows. Timber sliding sash windows and louvres to tower openings. Cut-stone piers with cast-iron gates and railings [3]"
+    ],
+    "Stained Glass Description": [
+      "Window Title The Last Supper , three lancets, two ornamental, one with scene Artist Unknown Location Chancel Date Window Installed 1892 Inscriptions None Donor Unknown",
+      "The Last Supper , three light, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Parable of the Good Shepherd and the parable of the Good Samaritan Artist Mayer of London and Munich Location Nave Date Window Installed 1881 Inscriptions In memory of John Lecky Phelps of Waterpark in this parish who died at Florence May 28 1881 aged 65. Base: The Son of man is come to seek and to save that which was lost. Go and do thou likewise. Tracery: Neither shall there be pain any more Donor Phelps",
+      "Good Shepherd and Good Samaritan by Mayer, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Dorcas’s Good Works (left) and the Ascension (right) Artist Watson of Youghal (attributed) Location Nave Date Window Installed 1892 Inscriptions Base: Acts Chapter IX Verses 36-40. Acts Chapter 1 Verse 9 Tracery: Holy Holy Holy Donor Plaque: In loving memory of for Captain Bernard Randolph and his wife Mary Frances (Phelps) who drowned on the “Roumania” on 28 May 1892,",
+      "Dorcas Good Works and Ascension for Randolph family, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Ornamental Artist Unknown Location Nave Date Window Installed Unknown Inscriptions Base: In Memory of Sir Hugh Dillon Massy Bar(one)t as a token of affection from his nephews and nieces 1871 Tracery: Pro Libertate Patriae (for freedom of my country) Donor Lady Mary Dillon Massy",
+      "Massy Baronet Memorial window, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ with Mary and Martha Artist Winfields Ltd of Birmingham, signature successors of Camm Brothers Location Nave Date Window Installed 1891 Inscriptions Base: In Memory of Sir Hugh Dillon Massy Bar(one)t as a token of affection from his nephews and nieces 1871 Tracery: Pro Libertate Patriae (for freedom of my country) Donor Lady Mary Dillon Massy",
+      "Christ with Mary and Martha, Winfields, 1891, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://clonlara.clareheritage.org/places/church-of-ireland-kiltenanlea-parish",
+      "[2] https://www.gloine.ie/search/building/3100/kiltinanlea",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20405302/cloonlara-church-kiltenanlea-cloonlara-cloonlara-co-clare"
+    ],
+    "Photo Gallery": [
+      "Base of Good Shepherd and Good Samaritan by Mayer Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of Sir Hugh Massey window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Dorcas Good Works and Ascension for Randolph family Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Good Shepherd and Good Samaritan by Mayer Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ with Mary and Martha, Massy window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kiltenanlea Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Last Supper detail Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Massy Baronet Memorial window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Mayer signature on Phelps window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lancet Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lancet Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Last Supper, three light Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Transept double lancet window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Transept single lancet Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Winfields signature on Massy window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Camm Brothers (1) Clonlara (7) Kiltenanlea (2) Mayer (10) Stained glass (128) Watsons of Youghal (10) Winfields Ltd of Birmingham (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:38.140060+00:00"
+}

@@ -1,0 +1,200 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/scariff-sacred-heart-catholic-church",
+  "slug": "scariff-sacred-heart-catholic-church",
+  "title": "Scariff, Sacred Heart Catholic Church",
+  "metadata": {
+    "Church Name": "Sacred Heart Catholic Church",
+    "Address": "Scariff, Fossa Beg",
+    "Eircode": "V94 R2K4",
+    "GPS Coordinates": "52.91573178232623, -8.53168544737443",
+    "Date Church Built": "1825",
+    "Parish": "Scariff & Moynoe",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "M.A. Hennessy, Limerick (1872 reconstruction)"
+  },
+  "gps": {
+    "latitude": 52.91573178232623,
+    "longitude": -8.53168544737443
+  },
+  "stainedGlassWindowTitles": [
+    "St Donatus of Fiesole and St Caimin",
+    "St Colman MacDuagh and St Flannan",
+    "St Brigid and St Clare",
+    "St Anthony of Padua and St Augustine"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Donatus of Fiesole and St Caimin",
+      "images": [
+        {
+          "title": "Tracery from St Donatus and St Caimin window",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-561x561.jpg"
+        },
+        {
+          "title": "St Donatus and St Caimin, Richard King, 1930-31",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Donatus-and-St-Caimin-Richard-King-1930-31-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Donatus-and-St-Caimin-Richard-King-1930-31-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Colman MacDuagh and St Flannan",
+      "images": [
+        {
+          "title": "St Colman MacDuagh and St Flannan, Richard King, 1930-1",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Colman-MacFuagh-and-St-Flannan-Richard-King-1930-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Colman-MacFuagh-and-St-Flannan-Richard-King-1930-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Brigid and St Clare",
+      "images": [
+        {
+          "title": "St Clare and St Brigid, Richard King, 1931-2",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Clare-and-St-Brigid-Richard-King-1931-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Clare-and-St-Brigid-Richard-King-1931-2-561x561.jpg"
+        },
+        {
+          "title": "Lower Panel St Clare and St Brigid, Richard King, 1931-2",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-St-Clare-and-St-Brigid-Richard-King-1931-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-St-Clare-and-St-Brigid-Richard-King-1931-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Anthony of Padua and St Augustine",
+      "images": [
+        {
+          "title": "Top of St Anthony of Padua and ST Augustine window",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Top-of-St-Anthony-of-Padua-and-ST-Augustine-window-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Top-of-St-Anthony-of-Padua-and-ST-Augustine-window-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Bottom panel of St Donatus and St Caimin, Richard King, 1930-31",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Bottom-panel-of-St-Donatus-and-St-Caimin-Richard-King-1930-31-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Bottom-panel-of-St-Donatus-and-St-Caimin-Richard-King-1930-31-561x561.jpg"
+    },
+    {
+      "title": "Church Exterior-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-2-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-2-1-561x561.jpg"
+    },
+    {
+      "title": "Detail from St Donatus window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-from-St-Donatus-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Detail-from-St-Donatus-window-561x561.jpg"
+    },
+    {
+      "title": "Lower Panel of St Athony of Padua and St Augustine, Richard King, 1931-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-of-St-Athony-of-Padua-and-St-Augustine-Richard-King-1931-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-of-St-Athony-of-Padua-and-St-Augustine-Richard-King-1931-2-561x561.jpg"
+    },
+    {
+      "title": "Lower Panel St Clare and St Brigid, Richard King, 1931-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-St-Clare-and-St-Brigid-Richard-King-1931-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Lower-Panel-St-Clare-and-St-Brigid-Richard-King-1931-2-561x561.jpg"
+    },
+    {
+      "title": "North wall and north transept",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-wall-and-north-transept-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-wall-and-north-transept-561x561.jpg"
+    },
+    {
+      "title": "South wall and south transept",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/South-wall-and-south-transept-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/South-wall-and-south-transept-561x561.jpg"
+    },
+    {
+      "title": "St Athony of Padua and St Augustine, Richard King, 1931-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Athony-of-Padua-and-St-Augustine-Richard-King-1931-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Athony-of-Padua-and-St-Augustine-Richard-King-1931-2-561x561.jpg"
+    },
+    {
+      "title": "St Clare and St Brigid, Richard King, 1931-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Clare-and-St-Brigid-Richard-King-1931-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Clare-and-St-Brigid-Richard-King-1931-2-561x561.jpg"
+    },
+    {
+      "title": "St Colman MacDuagh and St Flannan, Richard King, 1930-1",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Colman-MacFuagh-and-St-Flannan-Richard-King-1930-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Colman-MacFuagh-and-St-Flannan-Richard-King-1930-1-561x561.jpg"
+    },
+    {
+      "title": "St Donatus and St Caimin, Richard King, 1930-31",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Donatus-and-St-Caimin-Richard-King-1930-31-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Donatus-and-St-Caimin-Richard-King-1930-31-561x561.jpg"
+    },
+    {
+      "title": "The glowing Crucifix at bottom panel of St Colman and St Flannan, Richard King 1930-1",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-glowing-Crucifix-at-bottom-panel-of-St-Colman-and-St-Flannan-Richard-King-1930-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/The-glowing-Crucifix-at-bottom-panel-of-St-Colman-and-St-Flannan-Richard-King-1930-1-561x561.jpg"
+    },
+    {
+      "title": "Top of St Anthony of Padua and ST Augustine window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Top-of-St-Anthony-of-Padua-and-ST-Augustine-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Top-of-St-Anthony-of-Padua-and-ST-Augustine-window-561x561.jpg"
+    },
+    {
+      "title": "Tracery from St Donatus and St Caimin window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-561x561.jpg"
+    },
+    {
+      "title": "Tracery of St Colman and St Flannan window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-of-St-Colman-and-St-Flannan-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-of-St-Colman-and-St-Flannan-window-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Tracery from St Donatus and St Caimin window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Tracery-from-St-Donatus-and-St-Caimin-window-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church, originally built in 1825, was rebuilt in 1872 and dedicated in July 1875. Its stained glass windows, created by Richard King of Harry Clarke Studios after Clarke’s death in 1931, were restored in 2000. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20402804",
+      "Freestanding four-bay double-height Catholic church, dated 1890, on a cruciform plan with single-bay three-stage tower. Pitched slate roof with cross finials. Crenellated parapet and pyramidal copper roof to tower. Rendered walls. Rusticated snecked limestone walls with cut-stone string courses to tower. Pointed arch openings with leaded glass. Hood mouldings to ground and first floor tower openings. Oculi to transept gables. Pointed arch and Tudor arch door openings with timber matchboard doors. Retaining interior features including marble altar, reredos, altar railing, mosaic to chancel walls, raked galleries and cut-stone font. Rusticated stone piers with cast-iron gates and railings to site. [3]",
+      "South wall and south transept , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "North wall and north transept , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Stained Glass Windows": [
+      "This church has a fine collection of stained glass windows by Richard King of Harry Clarke Studios.",
+      "In her book about Richard King’s life and work, Ruth Sheehy notes that one of the major commissions for Harry Clarke Studios was creating four pairs of stained glass windows for this church of the Sacred Heart in Scariff. These windows were designed by Richard King and ordered during 1930-31 and 1931-32. James Reeves donated them in memory of his parents. [4]",
+      "Window Title St Donatus of Fiesole and St Caimin Artist Richard King, Harry Clarke Studios Date Window made 1930-31 Date installed June- July 1931 Inscriptions None Location 2 lights, nave, south wall, left side facing altar Donor James Reeves from Scariff living in New York Drawing and Colour Design Trinity College Dublin Digital Collections Shelf Mark/Reference Number: IE TCD MS 11182/1400/40 https://doi.org/10.48495/v405s953p Shelf Mark/Reference Number: IE TCD MS 11182/584 DOI: https://doi.org/10.48495/bv73c087z Order Details Order Number 1669 of 17 Sept 1930: “2X 2 light stained glass windows with circular tracery openings As Est 9 August 1930 Cost £290” [5] Iconography St Donatus of Fiesole (600-660) holds the infant Jesus. St Caimin (d 652) is associated with Inis Cealtra",
+      "St Donatus and St Caimin , Richard King, 1930-31 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Colman MacDuagh and St Flannan Artist Richard King, Harry Clarke Studios Date Windows made 1930-31 Date windows installed June-July 1931 Inscriptions Erected by James Reeves New York in memory of his father Location 2 lights, south transept, west wall, left side facing altar Donor James Reeves from Scariff living in New York Drawing and Colour Design Shelf Mark/Reference No, IE TCD MS 11182/585 https://doi.org/10.48495/gb19f6396 Order Details Order Number 1669 of 17 Sept 1930: “2X 2 light stained glass windows with circular tracery openings As Est 9 August 1930 Cost £290” Iconography The glowing crucifix which appears at the bottom of the St Colman window is a recurring motif regularly seen in Kings work of this period, according to Ruth Sheehy. [6] St Colman MacDuagh founder of Kilmacduagh on left. St Flannan (d 639) is on the right",
+      "St Colman MacDuagh and St Flannan , Richard King, 1930-1 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "The glowing Crucifix at bottom panel of St Colman and St Flannan , Richard King 1930-1 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Brigid and St Clare Artist Richard King, Harry Clarke Studios Date Window Installed 1931-32 Inscriptions None Location 2 lights, nave, north wall, right side facing altar Donor James Reeves from Scariff living in New York Order Details Order Number 1701, 5 October 1931: “ To make supply and fix 2 X 2 light stained glass windows and circular traceries St Anthony, St Clare, St Augustine St Brigid as Est 21 October 1931, Cost £320” [7]",
+      "St Clare and St Brigid , Richard King, 1931-2 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Anthony of Padua and St Augustine Artist Richard King, Harry Clarke Studios Date Window Installed 1931-32 Inscriptions Erected by James Reeves New York in memory of his mother Location 2 lights, north transept, west wall, right side facing altar Donor James Reeves from Scariff living in New York Order Details Order Number 1701, 5 October 1931: “ To make supply and fix 2 X 2 light stained glass windows and circular traceries St Anthony, St Clare, St Augustine St Brigid as Est 21 October 1931, Cost £320”",
+      "St Anthony of Padua and St Augustine , Richard King, 1931-2 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://scariffparish.ie/churches/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 203-204",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20402804/catholic-church-of-the-sacred-heart-of-jesus-fossa-beg-scarriff-co-clare",
+      "[4] The life and work of Richard King, Religion, Nationalism and modernism, Ruth Sheehy, 2020, pages 49-50",
+      "[5] Stained Glass orders, 1926-50, TCD MS 6060, Clarke MSS, page 63, Order Number 1669 https://doi.org/10.48495/h128nf057",
+      "[6] The life and work of Richard King, Religion, Nationalism and modernism, Ruth Sheehy, 2020, page 50",
+      "[7] Stained Glass orders, 1926-50, TCD MS 6060, Clarke MSS, page 63, Order Number 1701 https://doi.org/10.48495/h128nf057"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Bottom panel of St Donatus and St Caimin, Richard King, 1930-31 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church Exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail from St Donatus window, Richard King Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lower Panel of St Anthony of Padua and St Augustine, Richard King, 1931-2 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Lower Panel St Clare and St Brigid, Richard King, 1931-2 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 North wall and north transept Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South wall and south transept Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Anthony of Padua and St Augustine, Richard King, 1931-2 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Clare and St Brigid, Richard King, 1931-2 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Colman MacDuagh and St Flannan, Richard King, 1930-1 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Donatus and St Caimin, Richard King, 1930-31 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The glowing Crucifix at bottom panel of St Colman and St Flannan, Richard King 1930-1 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Top of St Anthony of Padua and St Augustine window, Richard King Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tracery from St Donatus and St Caimin window, Richard King, 1930-1 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tracery of St Colman and St Flannan window, Richard King, 1930-1 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Harry Clarke Studios (5) Richard King (1) Scariff (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:08.197675+00:00"
+}

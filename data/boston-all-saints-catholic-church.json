@@ -1,0 +1,45 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/boston-all-saints-catholic-church",
+  "slug": "boston-all-saints-catholic-church",
+  "title": "Boston, All Saints’ Catholic Church",
+  "metadata": {
+    "Church Name": "All Saints’ Catholic Church",
+    "Address": "Kylecreen, Boston, County Clare",
+    "Eircode": "H91 N263",
+    "GPS Coordinates": "53.03094891098952, -8.93245472140057",
+    "Date Church Built": "Circa 1850",
+    "Parish": "Parish of Kilkeedy (Tubber & Boston):",
+    "Diocese": "Killaloe",
+    "Religion": "Catholic"
+  },
+  "gps": {
+    "latitude": 53.03094891098952,
+    "longitude": -8.93245472140057
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Boston Church Interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8618-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8618-Pano-561x561.jpg"
+    },
+    {
+      "title": "Boston window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8609.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8609-561x561.jpg"
+    },
+    {
+      "title": "Boston Church Interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8603-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8603-Pano-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Boston Church Interior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8618-Pano-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8618-Pano-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:49.796767+00:00"
+}

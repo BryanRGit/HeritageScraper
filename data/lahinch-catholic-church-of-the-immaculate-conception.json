@@ -1,0 +1,124 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/lahinch-catholic-church-of-the-immaculate-conception",
+  "slug": "lahinch-catholic-church-of-the-immaculate-conception",
+  "title": "Lahinch, Catholic Church of the Immaculate Conception",
+  "metadata": {
+    "Church Name": "Catholic Church of the Immaculate Conception",
+    "Address": "Church St, Lahinch",
+    "Eircode": "V95 FT93",
+    "GPS Coordinates": "52.93112492384888, -9.345550951809004",
+    "Date Church Built": "1954",
+    "Parish": "Ennistymon & Lahinch",
+    "Diocese": "Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "Liam McCormick of Derry (1954 build)"
+  },
+  "gps": {
+    "latitude": 52.93112492384888,
+    "longitude": -9.345550951809004
+  },
+  "stainedGlassWindowTitles": [
+    "Annunciation, Nativity, Presentation in the Temple",
+    "Our Lady",
+    "Frosted windows"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Annunciation, Nativity, Presentation in the Temple",
+      "images": [
+        {
+          "title": "Annunciation, Nativity, Presentation in the Temple-George W Walsh -1995-",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Our Lady",
+      "images": [
+        {
+          "title": "Our Lady-George W Walsh-1995-",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-George-W-Walsh-1995--scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-George-W-Walsh-1995--561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Frosted windows",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Annunciation, Nativity, Presentation in the Temple-George W Walsh -1995-",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--561x561.jpg"
+    },
+    {
+      "title": "Entrance and Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-and-Gallery-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-and-Gallery-561x561.jpg"
+    },
+    {
+      "title": "Nave-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-2-561x561.jpg"
+    },
+    {
+      "title": "Our Lady-George W Walsh-1995-",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-George-W-Walsh-1995--scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-George-W-Walsh-1995--561x561.jpg"
+    },
+    {
+      "title": "Church Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Z9N_5952-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Z9N_5952-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Annunciation, Nativity, Presentation in the Temple-George W Walsh -1995-",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Annunciation-Nativity-Presentation-in-the-Temple-George-W-Walsh-1995--561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church, built in 1954 by Farmer Brothers of Dublin from a design by Liam McCormick of Derry, stands partly on the original 1831 site. In 1991, major alterations included removing the side altars and remodelling the sanctuary. [1]",
+      "The church was opened and dedicated by Bishop Michael Browne in 1954. [2]"
+    ],
+    "Stained Glass Windows": [
+      "George W Walsh installed a circular stained glass window and a 3-light window near the main entrance in 1995. [3]",
+      "Window Title Annunciation, Nativity, Presentation in the Temple Artist George W Walsh [4] Date Window Installed 1995 Inscriptions (on stone plaque) ‘Annunciation, Nativity, Presentation in the Temple’ ‘In Memory of the deceased members of the Dixon family, Lisieux House, Station Road, Lahinch, Co. Clare’ Location 3 lights, at entrance lobby Donor Dixon family",
+      "Annunciation, Nativity, Presentation in the Temple, George W Walsh,1995, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Our Lady Artist George W Walsh Date Window Installed 1995 Inscriptions None Location Circular, Gallery Donor Dixon family",
+      "Our Lady, George W Walsh, 1995, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Frosted windows Artist Unknown Date Window Installed Unknown Inscriptions See below Location Nave Donors In memory of Terence and Mary Ann O’Loughlin, Ennis Presented by Clement O’Looney and family Lahinch In memory of James and Bridget Howard and family In memory of Patrick Frawley, Lahinch In memory of Bridget Conway, Lahinch Presented by Terence and M Daly, Moy House Lahinch Presented by John Garrahy, Hegarty and Chambers families In memory of the Morris family Lahinch In memory of Thomas and Catherine O’Loughlin In memory of Martin and Honor Malone In memory of Daniel Garrahy In memory of Mortimer and Mary Rushe Lahinch",
+      "Entrance and Gallery, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "George W Walsh": [
+      "George Walsh (born 1939) is recognised as one of Ireland’s leading contemporary stained glass artists.",
+      "He has more than a hundred windows listed in the Gazetteer of Irish Stained Glass from the 1960s onward. [5] County Clare has his stained glass windows in Kilshanny, New Quay, Ennis (Lifford) and here in Lahinch.",
+      "His father, George Stephen Walsh (1911-1988), trained under Harry Clarke and later moved to Northern Ireland where he designed for Clokey’s of Belfast. During this period, George learned the trade from his father and also studied at Belfast College of Art. After spending some time working in America, he eventually returned to Ireland to serve as chief designer at Abbey Stained Glass Studio. In the late 1970s, he established his own studio. [6]",
+      "Finola Finlay reviews George W Walsh’s work in both an Irish Arts Review article [7] and a celebratory post [8] .",
+      "To quote George W Walsh [9] in his own words:",
+      "I would say that glass is such an underrated material in our society. Stained glass can transport us back to the Middle Ages. It can give an atmosphere to a space both spiritual and contemplative."
+    ],
+    "References": [
+      "[1] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 114",
+      "[2] The Diocese of Galway, Kilmacduagh and Kilfenora, An Illustrated History, Peadar O’Dowd, page 193",
+      "[3] https://georgewwalsh.wordpress.com/church-of-the-immaculate-conception-lahinch-co-clare/",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 78",
+      "[5] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition",
+      "[6] https://www.glasssocietyofireland.ie/event/stained-glass-nearby-lecture-series-the-sacred-and-the-secular-the-work-of-george-walsh-presented-by-finola-finlay/",
+      "[7] Sacred lights and secular ground, Finola Finlay, Irish Arts Review, March 2019.",
+      "[8] https://roaringwaterjournal.com/2019/03/09/celebrating-george-walsh/",
+      "[9] https://georgewwalsh.wordpress.com/203-2/"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Annunciation, Nativity, Presentation in the Temple, George W Walsh,1995 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Entrance and Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady, George W Walsh, 1995 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords George W Walsh (5) Lahinch (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:53.489002+00:00"
+}

@@ -1,0 +1,207 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/lisdoonvarna-catholic-church-of-corpus-christi",
+  "slug": "lisdoonvarna-catholic-church-of-corpus-christi",
+  "title": "Lisdoonvarna, Catholic Church of Corpus Christi",
+  "metadata": {
+    "Church Name": "Catholic Church of Corpus Christi",
+    "Address": "Main St, Lisdoonvarna",
+    "Eircode": "V95 P585",
+    "GPS Coordinates": "53.032290435613206, -9.28921445579891",
+    "Date Church Built": "1868",
+    "Parish": "Lisdoonvarna & Kilshanny",
+    "Diocese": "Galway, Kilmacduagh & Kilfenora",
+    "Religion": "Roman Catholic",
+    "Architect": "John Reidy (1868 build)"
+  },
+  "gps": {
+    "latitude": 53.032290435613206,
+    "longitude": -9.28921445579891
+  },
+  "stainedGlassWindowTitles": [
+    "St Colman and St Eanna",
+    "St Patrick and St Brigid",
+    "Our Lady",
+    "Symbols of the Passion"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Colman and St Eanna",
+      "images": [
+        {
+          "title": "St Colman and St Eanna",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Patrick and St Brigid",
+      "images": [
+        {
+          "title": "St Patrick and St Brigid",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8519-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8519-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Our Lady",
+      "images": [
+        {
+          "title": "Our Lady",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Symbols of the Passion",
+      "images": [
+        {
+          "title": "Symbols of the Passion",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8535-HDR-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8535-HDR-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Nave 3-light window with tracery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6615-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6615-561x561.jpg"
+    },
+    {
+      "title": "St Patrick",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6671-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6671-561x561.jpg"
+    },
+    {
+      "title": "St Brigid",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6676-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6676-561x561.jpg"
+    },
+    {
+      "title": "St Eanna",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6716-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6716-561x561.jpg"
+    },
+    {
+      "title": "St Colman",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-561x561.jpg"
+    },
+    {
+      "title": "Baptistry",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6744-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6744-561x561.jpg"
+    },
+    {
+      "title": "Nave 2 light",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6755-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6755-561x561.jpg"
+    },
+    {
+      "title": "Nave 2 light window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6759-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6759-561x561.jpg"
+    },
+    {
+      "title": "Nave with stained glass windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6770-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6770-561x561.jpg"
+    },
+    {
+      "title": "St Colman and St Eanna",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-561x561.jpg"
+    },
+    {
+      "title": "St Patrick and St Brigid",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8519-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8519-561x561.jpg"
+    },
+    {
+      "title": "Symbols of the Passion",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8535-HDR-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8535-HDR-561x561.jpg"
+    },
+    {
+      "title": "Top panel of light in choir",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8568-HDR.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8568-HDR-561x561.jpg"
+    },
+    {
+      "title": "Nave single lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-single-lights-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-single-lights-561x561.jpg"
+    },
+    {
+      "title": "Our Lady",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Our-Lady-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Colman and St Eanna",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF8508-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Lisdoonvarna church was built in 1868 by Rev E Power PP. It was built in the Gothic style with a long nave and seven altars for the priests on holiday. [2]",
+      "The architect was John Reidy and the original design had the main altar where the entrance is now and two main side aisles, a third one being added later on the left side. [3]",
+      "The extension to the church took place between 1895 and 1897.",
+      "Renovations were carried out in 1958 with architect Simon J. Kelly. The church was extended on the west side to take the new sanctuary which was originally where the present door and porch are located. The church was formally reopened on 23 August 1959. [4]",
+      "According to Simon J Kelly, the new reconstruction scheme “included the circulation from back to front, raising the bell tower, extending the nave to form a new Sanctuary, rearranging side altars and sacristry and inserting a choir gallery over the new entrance”. Significantly the new entrance led directly onto the main street which was a welcome change. [5]"
+    ],
+    "Protected Structure": [
+      "Reg number 20300105",
+      "Freestanding gable-fronted single-bay double-height Gothic Revival Roman Catholic church, built c. 1865, with single-bay four-stage tower and spire to left, single-bay single-storey chapel and sacristy to left and eight-bay side elevations. Six-bay single-storey flat-roofed side aisle added, c. 1900. Remodelled and polygonal former apse altered, c. 1940, to accommodate use as entrance porch. Pitched slate roofs with vents to main ridge, cut-stone copings and corbels and cast-iron downpipes. Pyramidal copper sheeting to spire. Snecked stone walls with cut-stone dressings and buttresses to side aisle. Pointed arch openings with leaded coloured and stained glass windows, having cut-stone Y-tracery to aisle. Pointed arch opening to tower with timber matchboard door, coloured glass fanlight and having carved hood moulding above. Cut-stone doorcase to remodelled entrance. Retaining interior features including exposed roof beams, stone corbels, cast-iron spiral staircase to porch, fluted chancel arch, marble altar and altar railings with brass gates. Cut-stone gate piers with chamfered corners and cast-iron gates to site. Parochial house to site. [6]"
+    ],
+    "Stained Glass Windows": [
+      "The creators of the stained glass windows for St Colman, St Eanna, St Patrick, and St Brigid are currently unknown.",
+      "Window Title St Colman and St Eanna Artist Unknown, possibly An Túr Gloine, Joshua Clarke and sons or Earley and Company Date Window Installed Unknown (after 1908 and before 1944) Inscriptions Naoimh Colman, Naoimh Eanna Dil cuimhne Máiréad ní Dhubhlainn Location Nave Donor Margaret Dowling",
+      "St Colman and St Eanna , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Patrick and St Brigid Artist Unknown, possibly An Túr Gloine, or Joshua Clarke and Sons Date Window Installed Unknown (after 1908 and before 1944) Inscriptions Naoimh Pádraig, Naoimh Brigid Dil cuimhne Máiréad ní Dhubhlainn Location Nave Donor Margaret Dowling",
+      "St Patrick and St Brigid, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Margaret Dowling",
+      "We extend our gratitude to John Hehir of the Lisdoonvarna Historical Society for his research regarding Margaret Dowling, the donor of the window.",
+      "Margaret Dowling, aged 65, passed away from bronchitis on April 20, 1908, at Ravine House in Lisdoonvarna. She was unmarried and worked as a hostel keeper. [7]",
+      "Margaret Dowling was buried at Toovaraha Parish Church, according to the Clare Champion. [8]",
+      "Margaret Dowling and Kate Duff managed the Ravine Hotel next to the church for 36 years. A photograph of the hotel and church shows a later addition to the south, where stained glass windows were installed. [9]",
+      "Margaret Dowling left funds to purchase the stained glass windows. The remaining balance, amounting to £26, 2 shillings, and 4 pence, was allocated to the purchase of a chalice. [10]",
+      "Window Title Our Lady Artist Unknown Date Window Installed Unknown Inscriptions None Location Choir gallery (formerly sanctuary) Donor Unknown",
+      "The current choir was the former location of the sanctuary. The Our Lady stained glass window is visible in photographs of the church taken by photographer Robert French (1841-1917). [11]",
+      "Our Lady , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Passion Artist Abbey Stained Glass Studios Date Window Installed 1958 Inscriptions None Location Choir gallery, over main door,",
+      "Symbols of the Passion , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Nave lights": [
+      "Abbey Stained Glass Studios provided the nave lights (Job 329 of 7 June 1957, Job 263 of 16 September 1957 and Job 436 of 2 June 1958).",
+      "Inscription Location and lights In memory of John Lennane, Ballydonoghue Nave, 1 In memory of Terence Garrahie, Lisdoonvarna Nave, 1 In memory of Mrs Ellen Kirk, Lisdoonvarna Nave, 2 In memory of Jack and Mary McGrath from their children Nave, 2 In memory of Patrick and Brigid Guthrie, Lisdoonvarna Nave, 2 In memory of Daniel and Helena O’Loghlen Nave, 1 In memory of Nora Browne O’Leary given by her son Thomas F. O’Leary Nave, 1 In memory of Nora Browne O’Leary given by her son Rt. Rev. Msgr. Timothy F. O’Leary Nave, 1",
+      "Collection of nave single lights , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave 2 light window, Mrs Kirk Memorial Window ,, Abbey Stained Glass Studio, 1958, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://clonfertgalway.ie/parish/lisdoonvarna-kilshanny/",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 120",
+      "[3] Guide to Lisdoonvarna",
+      "[4] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 120",
+      "[5] The Diocese of Galway, Kilmacduagh and Kilfenora, An Illustrated History, Peadar O’Dowd, page 205",
+      "[6] https://www.buildingsofireland.ie/buildings-search/building/20300105/corpus-christi-catholic-church-main-street-rathbaun-lisdoonvarna-co-clare",
+      "[7] Margaret Dowling Death Certificate, Lisdoonvarna, 1908, No 345, Ref 04538213",
+      "[8] Death and funeral of the late Miss Margaret Dowling, Lisdoonvarna, Clare Champion 2 May 1908",
+      "[9] John Hehir, Lisdoonvarna, text, 7 February 2024",
+      "[10] John Hehir from Inventory Book of Lisdoonvarna Parish, PP’s House, Date of entry 18 May 1944",
+      "[11] https://catalogue.nli.ie/Record/vtls000318366"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave 3-light window with tracery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Eanna Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Colman Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Baptistry Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave 2 light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave 2 light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave with stained glass windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Colman and St Eanna Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Patrick and St Brigid Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Symbols of the Passion Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Top panel of light in choir Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Collection of nave single lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Lisdoonvarna (3) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:00.971102+00:00"
+}

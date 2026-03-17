@@ -1,0 +1,93 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilmurry-st-marys-catholic-church",
+  "slug": "kilmurry-st-marys-catholic-church",
+  "title": "Kilmurry, St Mary’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Mary’s Catholic Church",
+    "Address": "Kilmurry, Sixmilebridge",
+    "Eircode": "V95 TN59",
+    "GPS Coordinates": "52.77569674461121, -8.783528491768072",
+    "Date Church Built": "1833",
+    "Parish": "Sixmilebridge and Kilmurry",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.77569674461121,
+    "longitude": -8.783528491768072
+  },
+  "stainedGlassWindowTitles": [
+    "The Nativity",
+    "The Home at Nazareth"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "The Nativity",
+      "images": [
+        {
+          "title": "The Nativity, Watsons of Youghal, 1925-25",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "The Home at Nazareth",
+      "images": [
+        {
+          "title": "The Home at Nazareth, Watsons of Youghal 1924-25",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Home-at-Nazareth-Peter-Ann-Lych-Fitzjames-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Home-at-Nazareth-Peter-Ann-Lych-Fitzjames-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "The Home at Nazareth, Watsons of Youghal 1924-25",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Home-at-Nazareth-Peter-Ann-Lych-Fitzjames-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Home-at-Nazareth-Peter-Ann-Lych-Fitzjames-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+    },
+    {
+      "title": "The Nativity, Watsons of Youghal, 1925-25",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+    },
+    {
+      "title": "Two stained glass windows behind Altar at St Mary's Catholic Church, Kilmurry, Co Clare",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Two-stained-glass-windows-behind-Altar-at-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Two-stained-glass-windows-behind-Altar-at-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "The Nativity, Watsons of Youghal, 1925-25",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Nativity-Nicholas-Ann-Lynch-St-Marys-Catholic-Church-Kilmurry-Co-Clare.-John-Glynn-16-Feb-2023-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St Mary’s Church in Kilmurry is one of two churches in the parish of Sixmilebrige and Kilmurry. [1]",
+      "Fr Clune built the church in 1833. It was decorated in 1918, received new flooring and seating in 1924, and had its roof re-slated in 1980. [2]"
+    ],
+    "Stained Glass Windows": [
+      "This church has two stained glass windows from Watsons of Youghal. The James Watson & Co Archives are currently located at the Centre for the Study of Irish Art, National Gallery of Ireland and are available for consultation.",
+      "Window Title The Nativity Artist Watsons of Youghal Date Window Installed 1924-25 Inscriptions ‘The Nativity’ ‘The gift of Joseph P. Lynch in memory of his father Nicholas Lynch, born 1821, died 1893 and his wife died 1914. R.I.P .’ Location Sanctuary Order date 20 November 1924 Ordered by Joseph P Lynch, Walton Lodge, Ballyshan, Sixmilebridge, Co Clare ‘Erect in Kilmurry church a two light window £60 total. £30 payable on completion and balance in six months’ [3]",
+      "The Nativity , Watsons of Youghal, 1925-25, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title The Home at Nazareth Artist Watsons of Youghal Date Window Installed 1924-25 Inscriptions ‘ The Home at Nazareth’ ‘The gift of Joseph P. Lynch in memory of his Grandfather Peter Lynch Fitzjames, born 1762, died 1830 and his wife Catherine R.I.P .’ [4] Location Sanctuary Order date 20 November 1924 Ordered by Joseph P Lynch, Walton Lodge, Ballyshan, Sixmilebridge, Co Clare ‘Erect in Kilmurry church a two light window’ £60 total. £30 payable on completion and balance in six months’ [5]",
+      "The Home at Nazareth , Watsons of Youghal 1924-25, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://sixmilebridgeparish.ie/",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 212",
+      "[3] Order Books, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland",
+      "[4] Ibid",
+      "[5] Order Books, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland"
+    ],
+    "Photo Gallery": [
+      "The Home at Nazareth, Watsons of Youghal 1924-25 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 The Nativity, Watsons of Youghal, 1925-25 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary featuring two stained glass windows by Watsons of Youghal Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Kilmurry (6) Stained glass (128) Watsons of Youghal (10)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:11.393079+00:00"
+}

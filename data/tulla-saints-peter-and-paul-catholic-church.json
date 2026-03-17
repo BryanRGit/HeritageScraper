@@ -1,0 +1,168 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/tulla-saints-peter-and-paul-catholic-church",
+  "slug": "tulla-saints-peter-and-paul-catholic-church",
+  "title": "Tulla, Saints Peter and Paul Catholic Church",
+  "metadata": {
+    "Church Name": "Saints Peter & Paul Catholic Church",
+    "Address": "Tulla Chapel St",
+    "Eircode": "V95 NN53",
+    "GPS Coordinates": "52.86637743231045, -8.756361931727266",
+    "Date Church Built": "1837",
+    "Parish": "Tulla",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Patrick J Sheahan (1971 renovation)"
+  },
+  "gps": {
+    "latitude": 52.86637743231045,
+    "longitude": -8.756361931727266
+  },
+  "stainedGlassWindowTitles": [
+    "Sacred Heart",
+    "Mother Mary and Child Jesus",
+    "Jesus, Mary and Joseph at home",
+    "Sacred Heart, Our Lady and Angel",
+    "Abstract (six)"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Sacred Heart",
+      "images": [
+        {
+          "title": "Sacred Heart",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Mother Mary and Child Jesus",
+      "images": [
+        {
+          "title": "Mother Mary and Baby Jesus",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Mother-Mary-and-Baby-Jesus-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Mother-Mary-and-Baby-Jesus-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Jesus, Mary and Joseph at home",
+      "images": [
+        {
+          "title": "Jesus Mary and Joseph at home",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Jesus-Mary-and-Joseph-at-home-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Jesus-Mary-and-Joseph-at-home-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Sacred Heart, Our Lady and Angel",
+      "images": [
+        {
+          "title": "Sacred Heart and Our Lady",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-and-Our-Lady-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-and-Our-Lady-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract (six)",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-10-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-Exterior-10-561x561.jpg"
+    },
+    {
+      "title": "Jesus Mary and Joseph at home",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Jesus-Mary-and-Joseph-at-home-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Jesus-Mary-and-Joseph-at-home-561x561.jpg"
+    },
+    {
+      "title": "Mother Mary and Baby Jesus",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Mother-Mary-and-Baby-Jesus-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Mother-Mary-and-Baby-Jesus-561x561.jpg"
+    },
+    {
+      "title": "Nave, east wall",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-east-wall-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-east-wall-561x561.jpg"
+    },
+    {
+      "title": "Nave, west wall",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-west-wall-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-west-wall-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart and Our Lady",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-and-Our-Lady-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-and-Our-Lady-561x561.jpg"
+    },
+    {
+      "title": "Sacred Heart",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary with two light boxes over doors",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-with-two-light-boxes-over-doors-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-with-two-light-boxes-over-doors-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-4-561x561.jpg"
+    },
+    {
+      "title": "Tulla Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSC_3563-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSC_3563-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Sacred Heart",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sacred-Heart-Sanctuary-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Brady Browne family, who were local landlords, donated the land for the church. Building began in 1832 under Fr Charles Fahy, and was finished in 1837 by Fr Patrick Sheehy, who served as Parish Priest. The church was renovated in 1971, which included replacing the roof and adding porches. In 1972, Bishop Harty dedicated it to Saints Peter and Paul. [1]",
+      "During the 1971 renovations, the figurative stained glass panels from the original window above the main entrance were removed and subsequently integrated into newly designed settings and surrounds within the transepts.",
+      "Tulla Church before renovation (image from Cnoc na Gaoithe museum)",
+      "A plaque on the wall of the church states that the church was rededicated on 26 March 1972 by Bishop Harty and Rev Patrick Canon O’Reilly Parish Priest.",
+      "This is one of three churches in the Tulla Parish. The other two are St James Church, Knockjames and The Immaculate Conception, Drumcharley. [2]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Sacred Heart Artist Earley and Company Date Window Installed Unknown Inscriptions ‘Pray for Michael and Margaret Maher, Nenagh, R.I.P.’ Location Sanctuary, light box, Gospel side, over sacristy door. Relocated from convent next door. Donor Maher family",
+      "Sacred Heart, Earley and Company, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Mother Mary and Child Jesus Artist Earley and Company Date Window Installed Unknown Inscriptions ‘Pray for Mary Josephine Maher, Nenagh, R.I.P.’ Location Sanctuary, light box, Epistle side, over sacristy door. Relocated from convent net door Donor Maher family",
+      "Mother Mary and Baby Jesus, Earley and Company, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Jesus, Mary and Joseph at home Artist Decorative sections by Abbey Stained Glass Studios Figurative sections by Earley and Company. Date Window Installed 1972 Inscriptions None Commissioned Abbey Stained Glass Studio Job 2190 of 24 March 1972, twenty windows, leaded lights. Location West Transept, Gospel side, three light window",
+      "During the 1971 renovations, the figurative stained glass panels crafted by Earley and Company from the original window above the main entrance were removed and subsequently integrated into newly designed settings and surrounds by Abbey Stained Glass within the transepts.",
+      "Jesus Mary and Joseph at home , Earley and Company, Abbey Stained Glass Studios, 1972, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Sacred Heart, Our Lady and Angel Artist Decorative sections by Abbey Stained Glass Studios Figurative sections by Earley and Company. Date Window Installed 1972 Inscriptions ‘Behold this Heart which hat loved men so much’ Location East Transept, Epistle side, three light window",
+      "During the 1971 renovations, the figurative stained glass panels crafted by Earley and Company from the original window above the main entrance were removed and subsequently integrated into newly designed settings and surrounds by Abbey Stained Glass within the transepts.",
+      "Sacred Heart, Our Lady and Angel , Earley and Company and The Abbey Stained Glass Studios, 1972, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract (six) Artist Abbey Stained Glass Studios Date Window Installed 1972 Inscriptions None Location Nave, three light, central light of coloured stained glass, clear frosted lights to left and right",
+      "Nave, East Wall, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Ken Ryan of The Abbey Stained Glass Studios has supplied comprehensive information regarding the order for Tulla Church, including the measurements of the twenty leaded lights.",
+      "The Abbey Stained Glass Studios, Job 2190 of 24 March 1972 [3]",
+      "Number of lights Height (Inches) Width (inches) 4 83.00 15.75 2 84.75 15.75 2 66.88 15.75 4 13.00 12.00 3 86.00 15.38 2 85.00 15.50 1 85.00 15.00"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 222",
+      "[2] https://www.killaloediocese.ie/parish/tulla/",
+      "[3] Ken Ryan of the Abbey Stained Glass Studios, email of 7 January 2026, Work Book, Job 2190 of 24 March 1972"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Tulla Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Jesus Mary and Joseph at home, Abbey Stained Glass Studios, 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Mother Mary and Baby Jesus Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave, East Wall Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave, West wall, Stained glass by the Abbey Stained Glass Studios, 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart, Our Lady and Angel, The Abbey Stained Glass Studios, 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sacred Heart Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary with light boxes over two doors Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tulla Church before renovation (image from Gort na Gaoithe museum) Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Earley and Company (15) Earley Studios (18) Stained glass (128) Tulla (22)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:45.143658+00:00"
+}

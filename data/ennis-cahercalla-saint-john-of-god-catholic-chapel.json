@@ -1,0 +1,107 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ennis-cahercalla-saint-john-of-god-catholic-chapel",
+  "slug": "ennis-cahercalla-saint-john-of-god-catholic-chapel",
+  "title": "Ennis, Cahercalla, Saint John of God Catholic Chapel",
+  "metadata": {
+    "Church Name": "Saint John of God Catholic Chapel",
+    "Address": "Cahercalla road, Ennis, Co Clare",
+    "Eircode": "V95 NR59",
+    "GPS Coordinates": "52.83273934700125, -9.003734206366513",
+    "Date Church Built": "1969",
+    "Parish": "Ennis",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "John C Thompson, Limerick"
+  },
+  "gps": {
+    "latitude": 52.83273934700125,
+    "longitude": -9.003734206366513
+  },
+  "stainedGlassWindowTitles": [
+    "Abstract decorative"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Abstract decorative",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Detail of nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2103-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2103-561x561.jpg"
+    },
+    {
+      "title": "Detail of sanctuary window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2110-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2110-561x561.jpg"
+    },
+    {
+      "title": "Clerestory nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2124-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2124-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2147-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2147-561x561.jpg"
+    },
+    {
+      "title": "Chapel interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2158-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2158-Pano-561x561.jpg"
+    },
+    {
+      "title": "Exterior of Cahercalla House and hospital",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2167-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2167-561x561.jpg"
+    },
+    {
+      "title": "Exterior of St John of God Chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2173-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2173-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Detail of nave window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2103-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/01/DSC_2103-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Bishop Fogarty of Killaloe invited the St John of God Sisters to establish a private nursing home at Cahercalla House in 1950. After significant renovations, the nursing home began operating in 1951. In 1967, a second extension was built to provide living quarters for the nuns and a chapel. Maternity facilities were introduced in 1982. [1]",
+      "A three-storey addition at Cahercalla Hospital was completed in 1960, offering 50 new beds. Built with reinforced concrete and featuring a copper roof, the project cost £90,000 and was overseen by builder Thomas Hayes and architect John Thompson. [2]",
+      "Today Cahercalla provides short-term, long-term, and respite care, along with a fully-equipped 3-bed Palliative Care facility. Recently modernised, the home accommodates 112 residents in private and double rooms and is staffed by a dedicated team of 150 professionals and support staff. [3]",
+      "Cahercalla Community Care is under the control of the Health Information and Quality Authority (HIQA) for ‘Older Persons’ as Centre ID 444. [4]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20403310",
+      "House called Cahircalla House",
+      "Detached five-bay two-storey former house, built c. 1810, with pedimented central breakfront having flat-roofed projecting porch. Now in use as hospital. Fourteen-bay three-storey flat-roofed wing added to left hand side and six-bay two-storey wing added to right hand side, 1953. Hipped artificial slate roof with eaves consoles and cast-iron rainwater goods. Rendered walls with render quoins, render architraves, consoled entablatures over ground floor opening and moulded eaves course. Moulded cornice and label mouldings over round-headed openings to porch. Timber sliding sash windows and timber panelled door. Detached three-bay single-storey outbuilding to site. [5]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Abstract decorative Artist The Abbey Stained Glass Studio George W Walsh Date Window Installed 1969 Inscriptions None Location Nave and sanctuary Order Details The Abbey Stained Glass Studios, Job Number 1713 of 11 December 1968 for sixteen lights [6]",
+      "The windows are designed and installed by the Abbey Stained Glass Studios in Dublin.",
+      "Detail of sanctuary window, George W Walsh and Abbey Stained Glass Studios, 1969, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Detail of nave window, Abbey Stained Glass Studios, 1969, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Chapel interior, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Exterior of St John of God Chapel, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.cahercalla.ie/about/",
+      "[2] New Wing for St John of God Hospital Ennis, The Standard, 30 September 1960, page 6",
+      "[3] https://www.cahercalla.ie/about/",
+      "[4] https://www.hiqa.ie/areas-we-work/find-a-centre/cahercalla-community-care",
+      "[5] https://www.buildingsofireland.ie/buildings-search/building/20403310/cahircalla-house-cahircalla-road-cahircalla-more-ennis-co-clare",
+      "[6] Ken Ryan of the Abbey Stained Glass Studios, email of 7 January 2026"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Detail of nave window, Abbey Stained Glass Studios Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of sanctuary window, Abbey Stained Glass Studios Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Clerestory nave window, Abbey Stained Glass Studios Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Lights, Abbey Stained Glass Studios Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Chapel interior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Exterior of Cahercalla House and hospital Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Exterior of St John of God Chapel Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Cahercalla (4) Ennis (7) George W Walsh (5) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:54:23.703170+00:00"
+}

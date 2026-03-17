@@ -1,0 +1,61 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ennis-general-hospital-chapel",
+  "slug": "ennis-general-hospital-chapel",
+  "title": "Ennis, General Hospital Chapel",
+  "metadata": {
+    "Address": "Gort Road, Ennis",
+    "Eircode": "V95 KF97",
+    "GPS Coordinates": "52.85110208340839, -8.98332074781411",
+    "Date Church Built": "1940",
+    "Parish": "Ennis",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.85110208340839,
+    "longitude": -8.98332074781411
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9182-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9182-561x561.jpg"
+    },
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9185-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9185-561x561.jpg"
+    },
+    {
+      "title": "Chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9197-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9197-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Nave windows",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9182-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9182-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Irish Hospitals’ Sweepstakes provided funds for the construction of a new county hospital in Ennis, which officially opened on the 4th of October 1940. [1] The Accident and Emergency service ended in April 2009. [2]"
+    ],
+    "Stained Glass Windows": [
+      "The stained glass windows in the chapel are constructed from frosted and coloured glass featuring a blue crucifix and orange border."
+    ],
+    "References": [
+      "[1] https://www.nationalarchives.ie/wp-content/uploads/2019/03/PRF_106780_SURVEY_OF_HOSPITAL_BOOK_V7.pdf",
+      "[2] https://www.irishtimes.com/news/closure-of-24-hour-a-es-goes-ahead-1.739378"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Chapel Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Ennis (7) Ennis Hospital (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:54:46.051701+00:00"
+}

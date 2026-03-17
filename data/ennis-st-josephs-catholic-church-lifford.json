@@ -1,0 +1,108 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-josephs-catholic-church-lifford",
+  "slug": "ennis-st-josephs-catholic-church-lifford",
+  "title": "Ennis, St Joseph’s Catholic Church, Lifford",
+  "metadata": {
+    "Church Name": "St Joseph’s Catholic Church",
+    "Address": "Lifford Rd, Lifford, Ennis, Co. Clare",
+    "Eircode": "V95 FE43",
+    "GPS Coordinates": "52.8531773182326, -8.977814538113414",
+    "Date Church Built": "1972",
+    "Parish": "Ennis",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.8531773182326,
+    "longitude": -8.977814538113414
+  },
+  "stainedGlassWindowTitles": [
+    "Abstract",
+    "St Joseph"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Abstract",
+      "images": []
+    },
+    {
+      "title": "St Joseph",
+      "images": [
+        {
+          "title": "St Joseph",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Abbey Stained Glass Nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Abbey-Stained-Glass-Nave-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Abbey-Stained-Glass-Nave-windows-561x561.jpg"
+    },
+    {
+      "title": "Interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Interior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Interior-561x561.jpg"
+    },
+    {
+      "title": "Nave Abbey Stained Glass 1972",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-Abbey-Stained-Glass-1972-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-Abbey-Stained-Glass-1972-561x561.jpg"
+    },
+    {
+      "title": "Nave windows Abbey Stained Glass",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-Abbey-Stained-Glass-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-windows-Abbey-Stained-Glass-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary Windows Abbey Stained Glass",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-Windows-Abbey-Stained-Glass-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-Windows-Abbey-Stained-Glass-561x561.jpg"
+    },
+    {
+      "title": "St Joseph",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Joseph",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Joseph-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St Joseph’s Church is located on the grounds of St. Joseph’s Community Hospital in Ennis. It was designed by Patrick J Sheehan and Associates of Limerick and dedicated in 1972. [1]",
+      "St Joseph’s is one of four churches in the Ennis Parish and has a capacity of 500 people. [2] It was built the same year as Christ the King in Cloughleigh Ennis",
+      "The church was opened and blessed by Bishop Michael Harty on 16 December 1972.",
+      "St. Joseph’s Hospital, Ennis is a healthcare centre under the control of the Health Information and Quality Authority ( HIQA). [3]",
+      "Constructed in 1972 for the patients of St Joseph’s Hospital, the oratory soon transformed into a neighbourhood church serving residents of the eastern suburbs. [4]",
+      "The church was opened on 16 December 1972 by Bishop Michael Harty. The Architects were PJ Sheahan and Partners and the builder was McCarthy Brothers."
+    ],
+    "Stained Glass Windows": [
+      "Window Title Abstract Artist Abbey Stained Glass Studio Date window Commissioned Jobs 2170 dated 2 February 1971 and Job 1713 Date Window Installed 1972 Inscriptions None Location Nave and Sanctuary",
+      "At the time of my visit in December 2013 one of the transepts was closed off for maintenance.",
+      "Nave of St Joseph’s featuring windows by George W Walsh of Abbey Stained Glass Studios 1972, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Five light window by George W Walsh of Abbey Stained Glass Studio 1972, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Joseph Artist Kevin Kelly of Abbey Stained Glass Studio. [5] Date Window Installed From 1966 to 1972 Inscriptions None Location Was initially installed in reception area of hospital but now in storage",
+      "St. Joseph’s Hospital was constructed in Lifford in 1966 on the former site of a Workhouse that had been demolished. A stained glass window depicting St. Joseph was installed in the hospital; however, several years later, this window was removed and placed into safe storage.",
+      "St Joseph , Kevin Kelly, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/church/ennis/st-josephs-ennis-parish/",
+      "[2] https://www.ennisparish.com/church/st-josephs/",
+      "[3] https://www.hiqa.ie/areas-we-work/find-a-centre/st-josephs-hospital-ennis",
+      "[4] The Diocese of Killaloe, an Illustrated History, Ciaran O Murchadha, 2008, page 133",
+      "[5] Finola Finlay email dated 15 December 2025"
+    ],
+    "Photo Gallery": [
+      "Five light window by Abbey Stained Glass Studio 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church interior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tall light by Abbey Stained Glass Studio 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave of St Joseph's featuring windows by Abbey Stained Glass Studios 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lights by Abbey Stained Glass Studios Dublin 1972 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Joseph, artist unknown Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) George W Walsh (5) Kevin Kelly (3) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:01.600194+00:00"
+}

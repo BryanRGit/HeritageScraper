@@ -1,0 +1,152 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/quilty-our-lady-star-of-the-sea-catholic-church",
+  "slug": "quilty-our-lady-star-of-the-sea-catholic-church",
+  "title": "Quilty, Our Lady Star of the Sea Catholic Church",
+  "metadata": {
+    "Church Name": "Our Lady Star of the Sea Catholic Church",
+    "Address": "Quilty",
+    "Eircode": "V95 NY74",
+    "GPS Coordinates": "52.81646872494994, -9.460996171429127",
+    "Date Church Built": "1910",
+    "Parish": "Mullagh (Kilmurray – Ibrickane)",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "Joseph O’Malley (1867-1933), Limerick, (1909-1910 build)"
+  },
+  "gps": {
+    "latitude": 52.81646872494994,
+    "longitude": -9.460996171429127
+  },
+  "stainedGlassWindowTitles": [
+    "O’Dwyer Memorial window ‘Angels in Heaven ’",
+    "Rescue of Leon XIII",
+    "Our Lady, Star of the Sea",
+    "Various religious symbols including Alpha, Omega, Peace, Commandments, Eucharist, Marriage, Light."
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "O’Dwyer Memorial window ‘Angels in Heaven ’",
+      "images": [
+        {
+          "title": "O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Rescue of Leon XIII",
+      "images": [
+        {
+          "title": "Rescue of Leon XIII",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2828-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2828-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Our Lady, Star of the Sea",
+      "images": [
+        {
+          "title": "Our Lady, Star of the Sea, Peter McGuire of McGuire Glass (attributed), 2022",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2855-2-Pano-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2855-2-Pano-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Various religious symbols including Alpha, Omega, Peace, Commandments, Eucharist, Marriage, Light.",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Quilty nave windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Quilty-nave-windows.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Quilty-nave-windows-561x561.jpg"
+    },
+    {
+      "title": "Rescue of Leon XIII",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2828-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2828-2-561x561.jpg"
+    },
+    {
+      "title": "O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-561x561.jpg"
+    },
+    {
+      "title": "Our Lady, Star of the Sea, Peter McGuire of McGuire Glass (attributed), 2022",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2855-2-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2855-2-Pano-561x561.jpg"
+    },
+    {
+      "title": "Nave lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2865-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2865-2-561x561.jpg"
+    },
+    {
+      "title": "O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022, 3 lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2867-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2867-561x561.jpg"
+    },
+    {
+      "title": "Rescue of Leon XIII, Peter McGuire of McGuire Glass (attributed), 2022, 2 lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2873-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2873-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9784-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9784-2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF2843-2-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Our Lady Star of the Sea Church in Quilty was built after the 1907 wreck of the French freighter Leon XIII off the Clare coast. Local fishermen rescued the crew, and international attention led to fundraising for both the fishermen’s needs and a new chapel. Mr. Richard Haren donated land, and architect Joseph O’Malley designed the church in Hiberno-Romanesque style, with construction led by John Ronan. Local people contributed materials and labour, and the round tower belfry was intended as a landmark for fishermen at sea. The church was dedicated on October 9, 1911, by Bishop Michael Fogarty and named “Stella Maris” (“Star of the Sea” ). [1]",
+      "John Ronan, architect of Vandeleur Street Kilrush won the contact to build the Leon XIII Memorial church in Quilty and had commenced work in May 1909. The foundation stone was to be laid in July 1909 by Bishop Fogarty. [2]",
+      "The Church of Our Lady, Start of the Sea, Quilty was erected in 1910.",
+      "In 1949 the bell of Leon XIII was presented to the church. [3]",
+      "The Church was refurbished in 1975/6 by Limerick architect Thomas McMahon and local builder J.J. Morrissey, Quilty. The refurbishment included a new roof, new flooring, new sanctuary, new plastering and painting of internal walls and provision of central heating and new electrical installation. [4]",
+      "It was blessed and re-dedicated by Bishop Harty on 7 April 1976 under the direction of Fr Thomas Murphy, Parish Priest."
+    ],
+    "Protected Structure": [
+      "Reg Number 20403802",
+      "Freestanding T-plan Hiberno-Romanesque style Roman Catholic church, dated 1909, with two-bay transepts, round tower, porch and semi-circular-plan apse to right hand side. Recessed single-bay added to left. Pitched slate roof with carved eaves brackets and cast-iron rainwater goods. Conical cut-stone stone roof to tower. Half conical roof to apse. Dressed stone walls with canted buttresses. String course and plaque to tower. Round-headed window openings. Oculi to gables. Pedimented round-headed doorcase to base of tower, with painted columns and timber matchboard door. Retaining interior features. Rubble stone boundary walls. Church built in 1909 to commemorate wreck of French vessel Leon XIII in 1907 and the rescue of its crew by local men. Bell of ship in altar. [5]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title O’Dwyer Memorial window ‘Angels in Heaven ’ Artist Peter McGuire of McGuire Glass Date Window Installed 2010 Inscriptions ‘Angel voices soft and sweet cast a prayer at our Saviour’s feet’ ‘Willie O’Dwyer 12 June 1935 to 8 May 2006 Kathleen O’Dwyer 15 June 1928 to 28 May 1998 Rachel O’Dwyer 10 January 1989 to 12 November 1999’ ‘Dedicated will love to Willie, Kathleen and Rachel from Quilty, who are missed and loved very much, looked after by the angels in heaven until we meet again.’ Location South transept, south wall, 3 lights, 2 lancets one circle Donor O’Dwyer family",
+      "O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022, 3 lights , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Rescue of Leon XIII Artist Peter McGuire of McGuire Glass Date Window Installed 2010 Inscriptions None Location Porch, west wall, at main entrance, 2 lights",
+      "Rescue of Leon XIII, Peter McGuire of McGuire Glass (attributed), 2022, 2 lights , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Our Lady, Star of the Sea Artist Peter McGuire of McGuire Glass Date Window Installed 2010 Inscriptions ‘Our Lady, Star of the Sea Star of the sea, come follow me’ Location North transept, north wall, 3 lights, 2 lancets one circle",
+      "Our Lady, Star of the Sea , Peter McGuire of McGuire Glass (attributed), 2022 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Various religious symbols including Alpha, Omega, Peace, Commandments, Eucharist, Marriage, Light. Artist Peter McGuire of McGuire Glass Date Window Installed 2010 Inscriptions None Location Ten single lights, nave",
+      "A collage of the ten nave lights is given below.",
+      "Various religious symbols including Alpha, Omega, Peace, Commandments, Eucharist, Marriage, Light by Peter McGuire of McGuire Glass (attributed), 2010, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Peter McGuire": [
+      "A note on the church wall states that “17 new stained glass windows installed in 2022 to commemorate the centenary of the Star of the Sea Church, completed in 1911, Artist: Peter McGuire, mcguireglass”. Peter McGuire has confirmed the windows were installed in 2010.",
+      "Peter McGuire, born in 1971, studied architecture at Dublin’s Bolton St DIT and glassmaking at the National College of Art and Design. After earning a B.Des in 1994, he worked in an Italian sculpture studio before returning to Ireland to work for Irish Stained Glass. He later founded McGuire Glass, which has produced stained glass and kiln-formed cast glass for architecture, art features, lighting, and window screens for over 25 years. [6]"
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/church/quilty/our-lady-star-of-the-sea/",
+      "[2] A Successful contractor, The Kilrush Herald and Kilkee Gazette, 28 May 1909",
+      "[3] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 182",
+      "[4] https://www.killaloediocese.ie/church/quilty/our-lady-star-of-the-sea/",
+      "[5] https://www.buildingsofireland.ie/buildings-search/building/20403802/catholic-church-of-our-lady-star-of-the-sea-quilty-west-quilty-co-clare",
+      "[6] https://www.mcguireglass.ie/#home"
+    ],
+    "Photo Gallery": [
+      "Various religious symbols including Alpha, Omega, Peace, Commandments, Eucharist, Marriage, Light by Peter McGuire of McGuire Glass (attributed), 2022 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of rescue, Rescue of Leon XIII, Peter McGuire of McGuire Glass (attributed), 2022 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Our Lady, Star of the Sea, Peter McGuire of McGuire Glass (attributed), 2022 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 O’Dwyer Memorial window ‘Angels in Heaven’, Peter McGuire of McGuire Glass (attributed), 2022, 3 lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Rescue of Leon XIII, Peter McGuire of McGuire Glass (attributed), 2022, 2 lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords McGuire Glass (2) Peter McGuire (2) Quilty (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:56.982290+00:00"
+}

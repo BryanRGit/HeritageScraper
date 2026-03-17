@@ -1,0 +1,261 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/killaloe-st-flannans-church-of-ireland-cathedral",
+  "slug": "killaloe-st-flannans-church-of-ireland-cathedral",
+  "title": "Killaloe, St Flannan’s Church of Ireland Cathedral",
+  "metadata": {
+    "Church Name": "St Flannan’s Church of Ireland Cathedral",
+    "Address": "Royal Parade, Killaloe",
+    "Eircode": "V94 FD36",
+    "GPS Coordinates": "52.806250740161666, -8.439413965584853",
+    "Date Church Built": "1195 to 1225",
+    "Parish": "Killaloe",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland",
+    "Architect": "James Franklin Fuller (1887 restoration)"
+  },
+  "gps": {
+    "latitude": 52.806250740161666,
+    "longitude": -8.439413965584853
+  },
+  "stainedGlassWindowTitles": [
+    "Christ surrounded by Apostles The Great East Window St Simon, St Matthew, St Philip, St Andrew, St Thaddeus, St Thomas, Christ (centre), St James the Greater, St Peter, St Matthias, St James the Less, St Bartholomew and St John the Evangelist. The figure of St Paul was moved in 1934 to south transept and replaced by figure of Christ. [4]",
+    "St Paul",
+    "St Flannan",
+    "St Peter",
+    "Parable of The Good Samaritan",
+    "Christ as a Good Shepherd",
+    "Kilfenora, Kilmacduagh, Killaloe and Clonfert",
+    "Faith, Hope and Charity West window"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Christ surrounded by Apostles The Great East Window St Simon, St Matthew, St Philip, St Andrew, St Thaddeus, St Thomas, Christ (centre), St James the Greater, St Peter, St Matthias, St James the Less, St Bartholomew and St John the Evangelist. The figure of St Paul was moved in 1934 to south transept and replaced by figure of Christ. [4]",
+      "images": []
+    },
+    {
+      "title": "St Paul",
+      "images": [
+        {
+          "title": "St Paul detail",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Flannan",
+      "images": [
+        {
+          "title": "St Flannan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-2-452x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Peter",
+      "images": [
+        {
+          "title": "Saint Peter",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Saint-Peter-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Saint-Peter-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Parable of The Good Samaritan",
+      "images": [
+        {
+          "title": "The Good Samaritan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Samaritan-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Samaritan-425x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Christ as a Good Shepherd",
+      "images": [
+        {
+          "title": "The Good Shepherd",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Shepherd-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Shepherd-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Kilfenora, Kilmacduagh, Killaloe and Clonfert",
+      "images": [
+        {
+          "title": "Kilmacduagh",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilmacduagh-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilmacduagh-302x561.jpg"
+        },
+        {
+          "title": "Kilfenora",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-302x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Faith, Hope and Charity West window",
+      "images": [
+        {
+          "title": "Faith Hope and Charity",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Faith-Hope-and-Charity-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Faith-Hope-and-Charity-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Christ and the saints",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-and-the-saints-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Christ-and-the-saints-561x561.jpg"
+    },
+    {
+      "title": "Clonfert",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Clonfert-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Clonfert-356x561.jpg"
+    },
+    {
+      "title": "Door",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Door-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Door-561x561.jpg"
+    },
+    {
+      "title": "Exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Exterior-561x561.jpg"
+    },
+    {
+      "title": "Exterior-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Exterior-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Exterior-2-561x561.jpg"
+    },
+    {
+      "title": "Faith Hope and Charity",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Faith-Hope-and-Charity-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Faith-Hope-and-Charity-561x561.jpg"
+    },
+    {
+      "title": "Font",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Font-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Font-561x561.jpg"
+    },
+    {
+      "title": "High Cross",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/High-Cross-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/High-Cross-561x561.jpg"
+    },
+    {
+      "title": "Kilfenora",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilfenora-302x561.jpg"
+    },
+    {
+      "title": "Killaloe",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Killaloe-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Killaloe-561x561.jpg"
+    },
+    {
+      "title": "Kilmacduagh",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilmacduagh-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilmacduagh-302x561.jpg"
+    },
+    {
+      "title": "Organ",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Organ-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Organ-561x561.jpg"
+    },
+    {
+      "title": "Saint Peter",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Saint-Peter-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Saint-Peter-561x561.jpg"
+    },
+    {
+      "title": "St Flannan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Flannan-2-452x561.jpg"
+    },
+    {
+      "title": "St Paul detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-561x561.jpg"
+    },
+    {
+      "title": "Stone",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stone-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stone-561x561.jpg"
+    },
+    {
+      "title": "The Good Samaritan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Samaritan-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Samaritan-425x561.jpg"
+    },
+    {
+      "title": "The Good Shepherd",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Shepherd-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/The-Good-Shepherd-561x561.jpg"
+    },
+    {
+      "title": "Killaloe St Flans COI 4",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Killaloe-St-Flans-COI-4-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Killaloe-St-Flans-COI-4-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Paul detail",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/St-Paul-detail-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Built in the early 1200s, the Cathedral features a cruciform layout and a nave with a rebuilt Romanesque doorway. The tower was added by James Franklin Fuller in 1899. [1]",
+      "In the early 12th century, Donal Mor O’Brien built a church in Killaloe, later replaced by the current St Flannan’s Cathedral between 1195 and 1225. The cathedral has undergone rebuilding in the 19th century, major restoration in the 1960s, and further work in the 1990s. [2]",
+      "Other things to see in the Cathedral:",
+      "Romanesque Portal, red sandstone Thorgrim’s Cross fragment High cross 12 th centrury from Kilfenora Medieval Font 13 th century Organ Oak Screen (erected 1855)"
+    ],
+    "Protected Structure": [
+      "Reg No 20300803",
+      "Freestanding cruciform-plan double-height Church of Ireland cathedral, built c. 1200 comprising gable-fronted nave with four-bay side elevations, single-bay transepts, single-bay chancel and square-plan single-bay three-stage crenellated tower to crossing. Renovated, c. 1780, with additional stage added to tower. Pitched slate roof with cut-stone gable copings. Rubble stone walls with relieving arch over entrance and buttresses having cut-stone skews and pyramidal copings. String course to tower. Lancet windows with cast-iron quarries and cut-stone dressings. Tripartite lancet opening with colonnette mullions and stained glass to chancel. Pointed arch opening with moulded cut-stone surround and timber matchboard double leaf doors. Retaining interior features including rib vaulting under tower, full-height oak screen and exposed timber roof. Bells installed in 1892. Cut-stone piers, c. 1780, with moulded capping having acorn-cup finials to site. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Christ surrounded by Apostles The Great East Window St Simon, St Matthew, St Philip, St Andrew, St Thaddeus, St Thomas, Christ (centre), St James the Greater, St Peter, St Matthias, St James the Less, St Bartholomew and St John the Evangelist. The figure of St Paul was moved in 1934 to south transept and replaced by figure of Christ. [4] Artist Saints by William Warrington & Sons London (Signature) (1865) Figure of Christ is by Watsons of Youghal (1934) Order details Watsons of Youghal Order number 3916 (19-25) January 1934 from Bishop of Killaloe, Clarisford, Killaloe Our Lord window 6 ft by 1 ft 8 inches. Remove panel of St Paul to studios and erect new panel. Cost £47-10-0. [5] Date Window Installed 1865 Inscriptions St Simon, St Matthew, St Philip, St Andrew, St Thaddeus, St Thomas, Christ, St James the Greater, St Peter, St Matthias, St James the Less, St Bartholomew and St John the Evangelist. Location Sanctuary Donor In memory of the Hon. Ludlow Tonson, Baron Riversdale, (Bishop from 1839-62) [6] [7]",
+      "Christ surrounded by 11 apostles, Warrington and Sons, 1885, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Paul Artist William Warrington & Son, London Date Window Installed 1865 Inscriptions St Paul Location South Transept Donor Unknown",
+      "St Paul, Warrington and Sons, 1865, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Flannan Artist Watsons of Youghal Date Window Installed 1934 Inscriptions St Flannan ‘In affectionate memory of Henry John Gillespie (1851-1936) for 19 years Dean of this cathedral’ Location Nave Donor Friends of Dean Henry John Gillespie",
+      "St Flannan, Watsons of Youghal, 1934, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Peter Artist Watsons of Youghal Date Window Installed 1934 Inscriptions ‘Saint Peter’ ‘To the glory of God and the affectionate memory of Frederick Richards Wynne, Lord Bishop of Killaloe, Kilfenora, Clonfert and Kilmacduagh (1893-1897)’ Location Nave Donor Friends of Bishop Frederick Richards Wynne.",
+      "St Peter, Watsons of Youghal, 1934, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Parable of The Good Samaritan Artist Watsons of Youghal Date Window Installed 1936 Inscriptions ‘Blessed are the merciful’ ‘He that showed mercy on him’ ‘In affectionate memory of Thomas Sterling Berry, D.D,, Bishop of Killaloe (1913-’24) and of Fridzweeda his wife’ Order details Order number 3945 of 26 March 1933 from Bishop of Killaloe, Clariford, Killaloe Co Clare: Erect in the Cathedral church a stained glass window 14 ft 6 inches high by 13 inches wide, with a two subject “Good Samaritan”. The best materials to be used, cost £60. [8] Location Chancel, one light",
+      "Parable of The Good Samaritan, Watsons of Youghal, 1936, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ as a Good Shepherd Artist Watsons of Youghal (attributed) [9] Date Window Installed 1897 Inscriptions ‘I am the Good Shepherd’ ‘To the glory of God and the affectionate memory of Frederick Richards Wynne, D.D,, Lord Bishop of Killaloe, Kilfenora, Clonfert and Kilmacduagh’ Location Nave",
+      "Christ as a Good Shepherd, Watsons of Youghal (attributed), 1897, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Kilfenora, Kilmacduagh, Killaloe and Clonfert Artist Unknown Date Window Installed Unknown Inscriptions Kilfenora, Kilmacduagh, Killaloe and Clonfert Location Nave, 4 lights",
+      "Composite image Kilfenora, Kilmacduagh, Killaloe and Clonfert lights, 4 lights, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Faith, Hope and Charity West window Artist Unknown Date Window Installed Unknown Inscriptions None Location Nave Donor Captain Gilbert [10]",
+      "Faith Hope and Charity, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://stflannanscathedral.ie/history/",
+      "[2] https://st-flannans.weebly.com/history.html",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20300803/saint-flannans-cathedral-killaloe-royal-parade-shantraud-killaloe-co-clare",
+      "[4] https://www.gloine.ie/search/window/14732/w01?i=1",
+      "[5] Order Book 3900-4037, 1933 to 1936 box 40, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland",
+      "[6] https://st-flannans.weebly.com/features.html",
+      "[7] The Other Clare, St Flannan’s Cathedral Killaloe, Very Rev F.R. Bourke, Dean of Killaloe and Kilfenora, Volume 4, April 1980, pages 16-18",
+      "[8] Order Book 3849-3989, Dec 1931 to Oct 1933, box 39, James Watson & Co Archives at Centre for the Study of Irish Art, National Gallery of Ireland",
+      "[9] https://www.gloine.ie/search/window/14737/W14",
+      "[10] https://stflannanscathedral.ie/history/"
+    ],
+    "Photo Gallery": [
+      "Christ surrounded by 11 apostles, Warrington and Sons, 1885 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Clonfert Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Romanesque Portal Doorway Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cathedral exterior from town Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cathedral exterior from river Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Faith Hope and Charity Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Medieval 13th century font Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 High Cross 12th century and Oak Screen Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilfenora Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Killaloe Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilmacduagh Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Organ Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Peter, Watsons of Youghal, 1934 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Flannan, Watsons of Youghal, 1934 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Paul, Warrington and Sons, 1865 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ogham Stone Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Parable of the The Good Samaritan, Watsons of Youghal, 1936 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ as a Good Shepherd, Watsons of Youghal (attributed), 1897 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilfenora, Kilmacduagh, Killaloe and Clonfert, 4 lights Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords killaloe (8) Stained glass (128) Watsons of Youghal (10) William Warrington and Sons London (3)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:57.093691+00:00"
+}

@@ -1,0 +1,94 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/miltown-malbay-st-josephs-catholic-church",
+  "slug": "miltown-malbay-st-josephs-catholic-church",
+  "title": "Miltown Malbay, St Joseph’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Joseph’s Catholic Church",
+    "Address": "Church St., Miltown Malbay",
+    "Eircode": "V95 WR98",
+    "GPS Coordinates": "52.858654860510995, -9.400022044400462",
+    "Date Church Built": "1839",
+    "Parish": "Miltown Malbay & Kilfarboy",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "McMahon, McMahon & Hickey, Limerick (1980 renovations)"
+  },
+  "gps": {
+    "latitude": 52.858654860510995,
+    "longitude": -9.400022044400462
+  },
+  "stainedGlassWindowTitles": [
+    "Baptism of Our Lord (with angel and Holy Spirit)",
+    "Abstract"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Baptism of Our Lord (with angel and Holy Spirit)",
+      "images": [
+        {
+          "title": "Baptism of Our Lord, Watsons of Youghal, 1920",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Baptism of Our Lord, Watsons of Youghal, 1920",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-561x561.jpg"
+    },
+    {
+      "title": "Entrance Door",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-Door-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Entrance-Door-561x561.jpg"
+    },
+    {
+      "title": "Nave and Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-Gallery-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-Gallery-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Baptism of Our Lord, Watsons of Youghal, 1920",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Baptism-of-Our-Lord-Watson-1920-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church in Miltown Malbay was built in 1839 by Rev Patrick McGuane Parish Priest. The spire and tower were added between 1859 and 1863. [2]",
+      "The church was reconstructed from 1978 to 1980 and was re-dedicated by Bishop Michael Harty on 16 March 1960. [3]",
+      "There are two active churches in the parish, Miltown Malbay and Moy. [4]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20300601",
+      "Freestanding cruciform-plan double-height Roman Catholic church, built 1839, comprising three-bay side elevations and single-bay transepts with three-stage entrance tower added in 1861, and broach spire added in 1863. Porches added to transepts. Pitched artificial slate roof. Pinnacles and cut-stone spire with lucarnes to tower. Concrete eaves banding, c. 1985. Rubble stone walls with cut-stone quoins and inset plaque. Diagonal buttresses, cut-stone string course and dentillated cornice to tower. Four-centred arch door opening. Lancet windows with cut-stone architraves and replacement timber window. Leaded stained glass windows to porch. Retaining interior features including cast-iron spiral staircase, gallery to rear, clustered columns, Tuscan timber columns to galleried transepts, tiled central aisle and coffered ceiling. Pair of freestanding cut-stone stoups and cut-stone piers with moulded pyramidal capping to site. [5]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Baptism of Our Lord (with angel and Holy Spirit) Artist John Bishop Earley and William Earley, Earley and Company [6] Date Window Installed 1920 Inscriptions ‘Erected to the Glory of God by the members of the Sacred Heart Sodality, Miltown Malbay 1920’ ‘Ecce Donos BG’ Location Single light, Entrance porch Donor Sacred Heart Sodality, Miltown Malbay",
+      "This window is very similar to the stained glass window of the Crucifixion (1924) in Arbor Hill in Dublin by Earley and Company. The peacock feathers and stars in the clouds are typical of Earley and Company and the work of brothers John Bishop Earley and William Earley. [6]",
+      "Baptism of Our Lord , Watsons of Youghal, 1920, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract Artist Unknown Date Window Installed Unknown Inscriptions None Location 3 light window in choir gallery over main door. Side lights with coloured glass in Tudor style Donor Unknown"
+    ],
+    "References": [
+      "[1] Re-dedication booklet, Church of St Joseph, 16 March 1980, Clare County Library",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 175",
+      "[3] Plaque on wall at entrance of church",
+      "[4] https://miltownmalbayparish.ie/churches/st-josephs-miltown-malbay/",
+      "[5] https://www.buildingsofireland.ie/buildings-search/building/20300601/saint-josephs-catholic-church-church-street-cloonbony-milltown-malbay-co-clare",
+      "[6] Michael Earley email 5 February 2026"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Baptism of Our Lord, Watsons of Youghal, 1920 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Entrance Door Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Earley and Company (15) Earley Studios (18) John Bishop Earley (4) Miltown Malbay (3) Stained glass (128) William Earley (5)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:16.954678+00:00"
+}

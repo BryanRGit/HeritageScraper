@@ -1,0 +1,93 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilshanny-st-augustines-catholic-church",
+  "slug": "kilshanny-st-augustines-catholic-church",
+  "title": "Kilshanny, St Augustine’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Augustine’s Catholic Church",
+    "Address": "Carroweragh, Kilshanny",
+    "Eircode": "V95 Y020",
+    "GPS Coordinates": "52.98075225675079, -9.300358987544902",
+    "Date Church Built": "1893",
+    "Parish": "Lisdoonvarna & Kilshanny",
+    "Diocese": "Kilfenora",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.98075225675079,
+    "longitude": -9.300358987544902
+  },
+  "stainedGlassWindowTitles": [
+    "Risen Christ and celebration of vocations [4]"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Risen Christ and celebration of vocations [4]",
+      "images": [
+        {
+          "title": "Risen Christ and celebration of Vocations George W Walsh 1996",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Inscription",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inscription-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Inscription-561x561.jpg"
+    },
+    {
+      "title": "Kilshanny church detail",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilshanny-church-detail-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilshanny-church-detail-561x561.jpg"
+    },
+    {
+      "title": "Kilshanny Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilshanny-Church-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilshanny-Church-561x561.jpg"
+    },
+    {
+      "title": "Risen Christ and celebration of Vocations George W Walsh 1996",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-561x561.jpg"
+    },
+    {
+      "title": "Signature George Walsh for Canon Vaughan 96",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Signature-George-Walsh-for-Canon-Vaughan-96-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Signature-George-Walsh-for-Canon-Vaughan-96-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Risen Christ and celebration of Vocations George W Walsh 1996",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Risen-Christ-and-celebration-of-Vocations-George-W-Walsh-1996-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The Church of St Augustine in Kilshanny is one of four churches in the parish grouping of Lisdoonvarna and Kilshanny. [1]",
+      "The church was built by Fr Martin Mc Gurran who was parish priest from 1888 to 1919 and he is buried in the church grounds. It was blessed by Bishop McCormack on 11 November 1894. It was renovated in 1950. In 1986 the slated roof was replaced by concrete tiles. In 1995 a three light stained glass window by George Walsh was endowed by Archdeacon Vaughan. [2]",
+      "Fr P.J. Canon Vaughan was Parish Priest of Kilrush from 1959 to 1961, who died on 2 March 1961 and is buried in the grounds of St Senan’s church Kilrush. [3]"
+    ],
+    "Protected Structure": [
+      "Reg Number: 20401501",
+      "Freestanding T-plan double-height Roman Catholic church, built 1893, with two-bay gable front having projecting entrance porch, four-bay nave elevations, transept to right and sacristy to left. Pitched artificial slate roof with cut-stone bellcote, finials and gable copings. Rendered walls with buttresses, string courses and plat bands. Lancet openings with timber sliding sash windows. Pointed arch door openings with timber double leaf doors. Retaining interior features. Rubble stone boundary walls to site with cut-stone gate piers and cast-iron gates."
+    ],
+    "Stained Glass Windows": [
+      "Window Title Risen Christ and celebration of vocations [4] Artist George W Walsh Date Window Installed 1996 Inscriptions “In memory of Martin McGurran Beloved Pastor and Patriot 1889 – 1919” Signature: “George Walsh for Canon Vaughan ‘96” Location Sanctuary, 3-light window, behind altar Donor Archdeacon Vaughan Endowment",
+      "Risen Christ and celebration of vocations, George W Walsh, 1996, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://clonfertgalway.ie/parish/lisdoonvarna-kilshanny/",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 102",
+      "[3] A Short history of the Catholic Church in Kilrush and of its pastors by James T McGuane, page 30.",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77"
+    ],
+    "Photo Gallery": [
+      "Inscription on 'Risen Christ and celebration of vocations', George W Walsh, 1996 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilshanny church detail from 'Risen Christ and celebration of vocations', George W Walsh, 1996 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Kilshanny Church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Risen Christ and celebration of vocations, George W Walsh, 1996 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Signature on 'Risen Christ and celebration of vocations', George W Walsh, 1996 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords George W Walsh (5) Kilshanny (5) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:35.390605+00:00"
+}

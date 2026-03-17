@@ -1,0 +1,58 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kiltoraght-st-attractas-catholic-church",
+  "slug": "kiltoraght-st-attractas-catholic-church",
+  "title": "Kiltoraght, St Attracta’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Attracta’s Catholic Church",
+    "Address": "Toormore, Kiltoraght",
+    "Eircode": "V95 WC67",
+    "GPS Coordinates": "52.9624457685408, -9.16705548879604",
+    "Date Church Built": "1831",
+    "Parish": "Kilfenora",
+    "Diocese": "Galway, Kilmacduagh & Kilfenora",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.9624457685408,
+    "longitude": -9.16705548879604
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "St Attracta's church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9168-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9168-561x561.jpg"
+    },
+    {
+      "title": "St Attracta's church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9172-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9172-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Attracta's church",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9168-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/DSCF9168-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "This church was constructed in 1831 during the tenure of Fr Daniel O’Brien as Parish Priest of Kilfenora. It features an octagonal apse at the rear of the sanctuary and a belfry atop the north gable. [2]"
+    ],
+    "Windows": [
+      "There are no stained glass windows in this church; instead, every window is made of either clear or frosted plain glass.",
+      "The church was closed for my visit and was unable to take any internal photographs."
+    ],
+    "References": [
+      "[1] https://clonfertgalway.ie/church/kilfenora/st-attracta-kiltoraght/",
+      "[2] Churches of Galway, Kilmacduagh and Kilfenora, Tom May, 2000, page 106"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "St Attracta's church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Attracta's church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Kiltoraght (1) No stained glass (14) Toormore (1)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:40.606558+00:00"
+}

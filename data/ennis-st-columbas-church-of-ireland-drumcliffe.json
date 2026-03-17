@@ -1,0 +1,158 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ennis-st-columbas-church-of-ireland-drumcliffe",
+  "slug": "ennis-st-columbas-church-of-ireland-drumcliffe",
+  "title": "Ennis, St Columba’s Church of Ireland, Drumcliffe",
+  "metadata": {
+    "Church Name": "Ennis St Columba’s Church of Ireland, Drumcliffe",
+    "Address": "Bindon Street",
+    "Eircode": "V95 W827",
+    "GPS Coordinates": "52.846083568519134, -8.986283756988314",
+    "Date Church Built": "1871",
+    "Parish": "Drumcliffe",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland"
+  },
+  "gps": {
+    "latitude": 52.846083568519134,
+    "longitude": -8.986283756988314
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-6-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-6-561x561.jpg"
+    },
+    {
+      "title": "Eleazar and Miriam",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Eleazar-and-Miriam-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Eleazar-and-Miriam-561x561.jpg"
+    },
+    {
+      "title": "ennis",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/ennis-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/ennis-1-561x561.jpg"
+    },
+    {
+      "title": "Martha",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Martha-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Martha-561x561.jpg"
+    },
+    {
+      "title": "Mary_",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary_-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Mary_-561x561.jpg"
+    },
+    {
+      "title": "mural",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/mural-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/mural-561x561.jpg"
+    },
+    {
+      "title": "Reredos-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Reredos-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Reredos-2-561x561.jpg"
+    },
+    {
+      "title": "Tracery from Bindon Window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Tracery-from-Bindon-Window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Tracery-from-Bindon-Window-561x561.jpg"
+    },
+    {
+      "title": "W2 Christ Blessing Children and Raising Jairuss Daughter Mayer",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W2-Christ-Blessing-Children-and-Raising-Jairuss-Daughter-Mayer-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W2-Christ-Blessing-Children-and-Raising-Jairuss-Daughter-Mayer-561x561.jpg"
+    },
+    {
+      "title": "W6 Annunciation Mary Lowndes",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W6-Annunciation-Mary-Lowndes-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W6-Annunciation-Mary-Lowndes-561x561.jpg"
+    },
+    {
+      "title": "W9 Keane window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W9-Keane-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W9-Keane-window-561x561.jpg"
+    },
+    {
+      "title": "W10 Bindon window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W10-Bindon-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W10-Bindon-window-561x561.jpg"
+    },
+    {
+      "title": "W12 Drink to Thirsty, Good Samaritan, Earley",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W12-Drink-to-Thirsty-Good-Samaritan-Earley-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/W12-Drink-to-Thirsty-Good-Samaritan-Earley-561x561.jpg"
+    },
+    {
+      "title": "Wi Moses and Aaron, Jones and Willis",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Wi-Moses-and-Aaron-Jones-and-Willis-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Wi-Moses-and-Aaron-Jones-and-Willis-561x561.jpg"
+    },
+    {
+      "title": "Window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Window-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Church exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-6-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Church-exterior-6-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St. Columba’s church was built, at the behest of Canon Philip Dwyer (1822-1905), between 1868 and 1871 on a site donated by Bindon Blood (1775-1855). The architect was William Henry Lynn (1829-1915). The foundation stone was laid on 24 June 1869 and it was consecrated on 30 November 1871. It was the last Anglican Church to be built in Ireland before the Disestablishment of the Church of Ireland by the Irish Church Act 1869."
+    ],
+    "Protected Structure": [
+      "Reg No 20000019",
+      "Freestanding asymmetrical-plan French-Gothic style Church of Ireland church, dated 1871. Architect W.H.Lynn. Comprising wide nave with polygonal apse, equally wide north aisle, bell tower on north side and entrance porch on north side. Pitched roof roofs with finials on gables. Chimneystack for heating system shaped as round tower. Saddleback roof to tower. Rusticated limestone walls. Paired lancet windows set in block-and-start dressed stone surrounds. Lancet door opening to porch with short colonnettes having foliated stone capitals resting on plinths. Open king post roof and lancet arches with foliate capitals to interior. Retaining interior features including organ, added 1873, low arcaded reredos painted by Brigid Ganley and ceramic figures of saints by C. O’Brien, c. 1925. Built on site donated by the Bindon Blood Family. [1]"
+    ],
+    "Church of Ireland Stained Glass": [
+      "The Church of Ireland’s website, www.gloine.ie , offers a comprehensive record of stained glass in its churches. The late Dr. David Lawrence documented and photographed the stained glass from 1991 to 2017. The Representative Church Body has a library and archives in Dublin of some of its churches [2]",
+      "For County Clare the website lists this church and five other buildings: Kilfarboy in Milltown Malbay, Killaloe Cathedral, Kilnasoolagh in Newmarket-on-Fergus, Kiltinanlea in Clonlara and Tuamgraney. [3]"
+    ],
+    "Stained Glass Description": [
+      "No Iconography Year Studio W 01 Moses and Aaron 1909 Jones & Willis, London W 02 Christ Blessing Children and Raising of Jairus’s Daughter 1895 Mayer and Co, Munich W 03 Eleazar and Miriam 1909 Jones & Willis, London W 06 Annunciation 1898 Mary Lowndes, Lowndes & Drury, London W 09 Christ before Pilate washing his hands, Words of Life given by the Angel at the Tomb, Taken in Adultery, Pardon by Our Lord, 1871 Earley & Powell, Dublin W 10 Bindon Blood Memorial Window 1878 Unknown W 12 Giving Drink to the Thirsty and Parable of the Good Samaritan 1882 Earley & Co, Dublin W 14 Martha 1958 Catherine Amelia O’Brien, An Túr Gloine W 15 Mary 1958 Catherine Amelia O’Brien, An Túr Gloine Reredos Saints Apostles and angels, 24 panels of opus sectile mosaics 1938-1947 Catherine Amelia O’Brien, An Túr Gloine",
+      "Window Title Moses and Aaron Artist Jones & Willis London, signature Date Window Installed 1909 Inscriptions Moses, Aaron. To the Glory of God in loving memory of Rev John Henry Griffith DD, 23 years Rector of Ennis and Clare Abbey, born 1827, died April 1907. Erected by his wife and family Location Two lancet windows in the chancel with Moses on left and Aaron on right by erected in. Donor Erected by his wife and family. His grave is in Drumcliffe Cemetery.",
+      "Moses and Aaron, 1909, Jones & Willis London, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ Blessing Children and Raising of Jairus’s Daughter Artist Mayer and Co Munich, signature Date Window Installed 1895 Inscriptions ‘In memory of John Gregg, D.D., Bishop of Cork, Cloyne & Ross. Born at Cappa, 1798. Died at Cork, 1878. Presented by his son Robert Samuel, Archbishop of Armagh.’ ‘In Memory of Patrick Maxwell Cullinan M.B. of Ennis who died 4 th November 1895 aged 89 years. Presented by his son Frederic Fitz James Cullinan C.F. ‘ Location Two lancets in the centre of the chancel Donor On the left in memory of John Gregg (1798-1878), Bishop of Cork, Cloyne and Ross. Presented by his son Robert Samuel Gregg (1834-1896) who was appointed Archbishop of Armagh in 1893. On the right in memory of Dr Patrick Maxwell Cullinan (1806-1885), presented by his son Frederick FitzJames Cullinan (1845-1915) who was knighted in 1897.",
+      "Christ Blessing Children and Raising of Jairus’s Daughter , 1895, Mayer and Co Munich, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Eleazar and Miriam Artist Jones & Willis London, signature Date Window Installed 1909. Inscriptions Eleazar and Miriam To the Glory of God in loving memory of Christopher, May, Gideon and Gerald, the dearly beloved children of Rev Julius Griffith DD. Erected by their mother, brothers and sisters. Location Two lancet windows in the chancel Donor Wife of Rev Julius Griffith (1827-1907) Notes Griffith Family Papers document the lives of the family of Rev. Julius Henry Griffith, who served as Rector of Drumcliffe Union (Killaloe) from 1884. The family lived in the Rectory at 1 Bindon street in Ennis, County Clare. [4]",
+      "Eleazar and Miriam , 1909, Jones & Willis London, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Annunciation Artist Mary Lowndes (1857-1929) of Lowndes & Drury London Date Window Installed 1898. Inscriptions ‘ Behold the handmaid of the Lord‘ ‘To the Glory of God and in loving memory of Annie Milicent Crowe who died on April 19 1898 this window was erected by her children’. Location Two lancets in the nave on the east wall. Donor Erected by her children. This is in memory of Annie Millicent Crowe (1835-1898) who lived in Cahercalla House in Ennis. [5] Notes Similar window by Mary Lowndes in the chancel of the Holy Innocents Church, Lamarsh, Essex [6]",
+      "Annunciation , 1898, Mary Lowndes of Lowndes & Drury London, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ before Pilate, Words of Life, Taken in Adultery & Pardon by Our Lord Artist Earley & Powell of Dublin Date Window Installed 1871 Inscriptions Tracery: ‘Filis Demulcta mitis’ translates to “Gentle in peace, fearless in war” Brass plaque: ‘ This window was erected in token of abiding brotherly love & respect for Thomas Keane J.P. of this town who departed this life on the 29th of April 1870 aged 65 years.’ ‘St Matthew WXXVII.24 XXVII 3.4 St John VIII.3 IX.9.10’ Location Two lancets and one circle on the west wall. In the tracery are the arms, crest and motto of the donor, Thomas Keane J.P. (1805-1870) Donor Thomas Keane J.P.",
+      "Michael Earley says that the acanthus vines and leaves are very typical of Earley and Powells and similar to a window in Killarney Cathedral. [8]",
+      "Christ before Pilate, Words of Life, Taken in Adultery & Pardon by Our Lord, 1871, Earley & Powell of Dublin, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Bindon Blood Memorial Window Artist Unknown Date Window Installed 1878 Inscriptions In memory of Bindon Blood DL, born 17 March 1775, died 27 th January 1885. Erected by his son Bagot Blood J.P. (1817-1894). Location Three lancets and a circle on the west wall. Donor Bagot Blood J.P. (1817-1894) son of Bindon Blood (1775-1855)",
+      "Bindon Blood Memorial Window, 1878, artist unknown, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Giving Drink to the Thirsty & Parable of the Good Samaritan Artist Earley and Powells Date Window Installed 1882 Inscriptions ‘ The deeds of the blessed of my father’ ‘The Good Samaritans work of love’ Brass plaque: ‘In memory of James Menzies Esq., for 50 years manager of the Provincial Bank Ennis, born Perth 1801, died at Ennis 1880, interred in Templemaley churchyard. Erected by his friends in the County of Clare in testimony of their esteem and respect’ Location Two lancets in the nave Donor Donated by friends. The windows are in memory of James Menzies (1801-1880) who was Manager of the Provincial Bank for 50 years. Archive The original colour design of the Good Samaritan window is in the archives of the RCB Church of Ireland library, Dublin. [7]",
+      "Giving Drink to the Thirsty & Parable of the Good Samaritan , 1882, Earley and Powells, Dublin, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Martha & Mary Artist Catherine Amelia O’Brien (1881-1963) Date Window Installed 1958. Inscriptions To the Glory of God and in loving memory of my three dear sisters Henrietta, Norah and Beatrice O’Brien sometime of Durra House. They were baptised, confirmed and received their first Holy Communion in this church. These porch windows of Martha and Mary are symbols of work and worship. Designed and executed by Catherine O’Brien, 1958 Location Two lancets by, installed in the north porch Donor The windows are in memory of the artist’s three sisters Henrietta, Norah and Beatrice O’Brien. Catherine, or Kitty, the stained glass and mosaic artist was born at Durra House, near Ennis. She studied at the Dublin Metropolitan School of Art. In 1904 she started working with An Túr Gloine and took over the studio in 1943 as director after Sarah Purser died. Archive 1958 (doc), National Gallery of Ireland, Illustrated Summary Catalogue of Drawings, etc., 1983, p.585, no. 19070",
+      "Mary , 1958, Catherine Amelia O’Brien, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Martha, 1958, Catherine Amelia O’Brien, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Title Mural of Abraham, Isaiah & Micah Artist Brigid Ganley (1909-2002) Brigid Ganly was a daughter of the artist Dermod O’Brien (1865-1945) who was President of the RHA from 1909 to 1944. Date Installed 1964 Location Mural in the chancel Donor The mural is in memory of philanthropist and craftswoman Florence Mary O’Brien (1854–1936) of Ballyalla Ennis from members of her family.",
+      "Mural of Abraham, Isaiah & Micah, 1964, Brigid Ganley, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Title Reredos with opus sectile mosaics. The memorial depicts Archangel Gabriel, Blessed Virgin Mary, Dorcas, St Andrew, St Bartholomew, St Brendan, St Brigid, St Columba, St Dymphna, St Gobnet, St Ita, St James, St John, St Kevin, St Luke, St Mark, St Matthew, St Nicho-las, St Patrick, St Paul. St Peter, St Philip, St Stephen, and St Thomas. Artist Catherine Amelia “Kitty” O’Brien (1881-1963). Date Window Installed 1938 to 1947 Inscriptions ‘ These porch windows of Martha and Mary are symbols of work and worship. Designed and executed by Catherine O’Brien, 1958’ ‘To the Glory of God and in loving memory of my three dear sisters Henrietta, Norah, and Beatrice O’Brien sometime of Durra House. They were baptised, confirmed and received their first Holy Communion in this church ’ Location Porch Donor Catherine Amelia “Kitty” O’Brien executed this memorial to her parents Pierce O’Brien and Sophia Angel St John O’Brien. Archive 1938 (doc), National Gallery of Ireland, Illustrated Summary Catalogue of Drawings, etc., 1983, p.592, nos.19122-19125",
+      "Reredos with opus sectile mosaics, 1938-1947, Catherine O’Brien, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Sanctuary of church with Reredos, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.buildingsofireland.ie/buildings-search/building/20000019/saint-columbas-church-drumcliff-bindon-street-lifford-ennis-clare",
+      "[2] https://www.churchofireland.org/about/rcb-library",
+      "[3] www.gloine.ie",
+      "[4] https://www.clarelibrary.ie/eolas/archives/griffith_family_papers.htm",
+      "[5] https://landedestates.ie/estate/1836",
+      "[6] https://www.explorestourvalley.co.uk/public/uploads/stained-glass-lamarsh.jpg",
+      "[7] https://www.churchofireland.org/about/rcb-library",
+      "[8] Michael Earley email 5 February 2026"
+    ],
+    "Photo Gallery": [
+      "St Columba's Church of Ireland, Bindon Street Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Eleazar and Miriam, 1909, Jones & Willis London Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Reredos with opus sectile mosaics, 1938-1947, Catherine O'Brien Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Martha, 1958, Catherine Amelia O’Brien Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Mary, 1958, Catherine Amelia O’Brien Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Mural of Abraham, Isaiah & Micah, 1964, Brigid Ganley. Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary of church with Reredos Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Tracery from Bindon Window, 1878 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ Blessing Children and Raising of Jairus’s Daughter, 1895, Mayer and Co Munich Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Annunciation, 1898, Mary Lowndes of Lowndes & Drury London Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ before Pilate, Words of Life, Taken in Adultery & Pardon by Our Lord, 1871, Earley & Powell of Dublin Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Bindon Blood Memorial Window, 1878, artist unknown Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Giving Drink to the Thirsty & Parable of the Good Samaritan, 1882, Earley and Powells, Dublin Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Moses and Aaron, 1909, Jones & Willis London Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Star window with twelve circular windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords An Túr Gloine (3) Bindon (1) Brigid Ganley (1) Catherine O'Brien (1) Drumcliffe (2) Earley and Powells (5) Earley Studios (18) Jones and Willis London (1) Lowndes & Drury London (1) Mary Lowndes (1) Mayer (10) St Columba's Church (1) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:54:55.234321+00:00"
+}

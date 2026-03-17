@@ -1,0 +1,62 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilclaren-st-josephs-catholic-church",
+  "slug": "kilclaren-st-josephs-catholic-church",
+  "title": "Kilclaren, St Josephs Catholic Church",
+  "metadata": {
+    "Church Name": "St Josephs Catholic Church",
+    "Address": "Kilclaren, Gortalassa, Caher, Feakle",
+    "Eircode": "V94 FK22",
+    "GPS Coordinates": "52.951770485840456, -8.649064454164998",
+    "Date Church Built": "1863",
+    "Parish": "Feakle",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "McMahon, McMahon & Hickey, Limerick (1984)"
+  },
+  "gps": {
+    "latitude": 52.951770485840456,
+    "longitude": -8.649064454164998
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Kilclaren Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilclaren-Church-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilclaren-Church-exterior-561x561.jpg"
+    },
+    {
+      "title": "Nave-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-2-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-2-1-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary-3",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-3-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-3-1-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Kilclaren Church exterior",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilclaren-Church-exterior-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Kilclaren-Church-exterior-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church in Gortalassa, Moy was built in 1863 by Rev. A Connellan on land donated by the Tuohy family. It underwent major renovations in 1984, with new roofing, windows, doors, a concrete floor, and the removal of the suspended ceiling. Bishop Harty blessed the church on 8 December 1984. [2]"
+    ],
+    "Windows": [
+      "The church has clear and frosted glass windows, not stained glass."
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/church/kilclaren/st-josephs-feakle/",
+      "[2] Blessing of St Joseph’s Church Kilclaren, 8 December 1984, Clare County Library, Ennis"
+    ],
+    "Photo Gallery": [
+      "Kilclaren Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave of church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary of St Joseph's Church Kilclaren Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Kilclaren (1) Kilclarin (1) No stained glass (14)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:55:35.229991+00:00"
+}

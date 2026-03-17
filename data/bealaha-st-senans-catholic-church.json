@@ -1,0 +1,55 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/bealaha-st-senans-catholic-church",
+  "slug": "bealaha-st-senans-catholic-church",
+  "title": "Bealaha, St Senan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Senan’s Catholic Church",
+    "Address": "Carrowblough Beg, Bealaha, Co Clare",
+    "Eircode": "V15 RR04",
+    "GPS Coordinates": "52.71809952401791, -9.587869048617842",
+    "Date Church Built": "1870",
+    "Parish": "Doonbeg (Killard)",
+    "Diocese": "Killaloe",
+    "Religion": "Catholic Church"
+  },
+  "gps": {
+    "latitude": 52.71809952401791,
+    "longitude": -9.587869048617842
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Bealaha windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7149-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7149-2-561x561.jpg"
+    },
+    {
+      "title": "Bealaha interior gallery and hall",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7150-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7150-2-561x561.jpg"
+    },
+    {
+      "title": "Bealaha Church interior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9035-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9035-561x561.jpg"
+    },
+    {
+      "title": "Bealaha windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9041-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9041-561x561.jpg"
+    },
+    {
+      "title": "Bealaha Church wall plaques",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9046-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF9046-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Bealaha windows",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7149-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF7149-2-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:41.849358+00:00"
+}

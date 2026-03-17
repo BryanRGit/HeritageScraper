@@ -1,0 +1,200 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/knockerra-st-senans-catholic-church",
+  "slug": "knockerra-st-senans-catholic-church",
+  "title": "Knockerra, St Senan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Senan’s Catholic Church",
+    "Address": "Knockerra",
+    "Eircode": "V15 VF8",
+    "GPS Coordinates": "52.661050119124305, -9.397462573535766",
+    "Date Church Built": "1961",
+    "Parish": "Killimer & Knockerra",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "John C. Thompson of Limerick"
+  },
+  "gps": {
+    "latitude": 52.661050119124305,
+    "longitude": -9.397462573535766
+  },
+  "stainedGlassWindowTitles": [
+    "St Senan and St Imy",
+    "Baptism of Christ",
+    "Resurrection",
+    "Symbols of the Eucharist: Grapes, Lamb of God and Wheat",
+    "Abstract lights"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St Senan and St Imy",
+      "images": [
+        {
+          "title": "St Imy and St Senan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-561x561.jpg"
+        },
+        {
+          "title": "Top panel St Imy and St Senan",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Top-panel-St-Imy-and-St-Senan-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Top-panel-St-Imy-and-St-Senan-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Baptism of Christ",
+      "images": [
+        {
+          "title": "Baptism",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Resurrection",
+      "images": [
+        {
+          "title": "Resurrection",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Resurrection-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Resurrection-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Symbols of the Eucharist: Grapes, Lamb of God and Wheat",
+      "images": [
+        {
+          "title": "Symbols of the Eucharist",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-1-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-1-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract lights",
+      "images": [
+        {
+          "title": "Nave lights",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-lights-1.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-lights-1-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Baptism",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Baptism-561x561.jpg"
+    },
+    {
+      "title": "Knockerra Church",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9549-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9549-2-561x561.jpg"
+    },
+    {
+      "title": "St Imy and St Senan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-561x561.jpg"
+    },
+    {
+      "title": "Nave and Gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-and-Gallery-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-and-Gallery-1-561x561.jpg"
+    },
+    {
+      "title": "Nave lights",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-lights-1.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Nave-lights-1-561x561.jpg"
+    },
+    {
+      "title": "Porch windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Porch-windows-561x561.jpg"
+    },
+    {
+      "title": "Resurrection",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Resurrection-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Resurrection-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary and nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-and-nave-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-and-nave-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary window short",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-window-short-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Sanctuary-window-short-561x561.jpg"
+    },
+    {
+      "title": "Santuary window tall with symbols of Eucharist",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Santuary-window-tall-with-symbols-of-Eucharist-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Santuary-window-tall-with-symbols-of-Eucharist-561x561.jpg"
+    },
+    {
+      "title": "Symbols of the Eucharist",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Symbols-of-the-Eucharist-1-561x561.jpg"
+    },
+    {
+      "title": "Top panel St Imy and St Senan",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Top-panel-St-Imy-and-St-Senan-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Top-panel-St-Imy-and-St-Senan-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Imy and St Senan",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSCF9573-2-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Knockerra Old Church, constructed in cruciform design in 1832 by Father John Kenny, then Parish Priest of Kilrush, served the community until 1959. Father Kenny also oversaw the construction of another church in Killimer in 1840. Following its demolition, the original Knockerra church was replaced with the current structure, completed in 1961. [1]",
+      "Bishop Joseph Rodgers celebrated mass in the newly built church on Sunday, 30th April 1961, dedicating it to St. Senan. The church, which seats up to 550 people, features a rectangular layout. Its architectural style draws from the Gothic tradition, highlighted by tall lancet windows. [2]",
+      "St Senan’s is one of two churches in the parish of Killimer and Knockerra."
+    ],
+    "Stained Glass Windows": [
+      "The stained glass windows by Gillian Deeny and Abbey Stained Glass Studios were installed in 1961 when the church was built. These are the first windows that Gillian Deeny designed. [3]",
+      "These windows were originally designated as Murphy Devitt Studios but have been correctly attributed to Gillian Deeny following research by Reiltin Murphy. [4]",
+      "Window Title St Senan and St Imy Artist Geraldine Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions St Imy, St Senan Location Window in choir gallery over main entrance, 2 lights Archive Sketch designs at NIVAL [5]",
+      "St Imy and St Senan , Gillian Deeny, 1961 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Baptism of Christ Artist Geraldine Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions None Location 3 light window, at rear of church, near main entrance, Gospel side",
+      "Resurrection , Gillian Deeny, 1961 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Resurrection Artist Gillian Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions None Location 3 light window, at rear of church, near main entrance, Epistle side",
+      "Baptism of Christ, Gillian Deeny and Abbey Stained Glass Studios, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Symbols of the Eucharist: Grapes, Lamb of God and Wheat Artist Gillian Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions None Location Sanctuary, 3 lights, tall, Gospel side",
+      "Sanctuary lights, Symbols of the Eucharist; Grapes, Lamb of God, and Wheat . Gillian Deeny, 1961 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract lights Artist Gillian Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions None Location Sanctuary, 3 lights, short, clerestory, high level, Epistle side",
+      "Sanctuary lights, clerestory, abstract, Unknown, 1961 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract lights Artist Gillian Deeny and Abbey Stained Glass Studios Date Window Installed 1961 Inscriptions None Location Nave",
+      "Nave lights, abstract with crucifix, Unknown, 1961 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "Gillian Deeny": [
+      "Gillian Deeny was born in Belfast in 1936 and studied as a painter at the National College of Art and Design and graduated in 1950. In 1958 she completed her postgraduate studies in stained glass at the Centre d’Art Sacre, St Germain Paris. [6]",
+      "She was engaged to Mr Stephen Quirke in 1962. She designed 50 stained glass window for the new church in Silvermines County Tipperary which opened before Christmas 1961. On her return to Dublin the first windows she designed were those for a new church in Knockerra County Clare. [7]",
+      "In 1961 she completed her Virgin and Child window for a church in Betws-y-coed which was later transferred to the Church of the Good Shepherd, Llanwest, Conwy.",
+      "Gillian Deeny must have worked with Tipperary Glass as they stated they installed the windows in The Our Lady Of Lourdes, Catholic Church, Silvermines, County Tipperary. [8]",
+      "She carried out a commission with Abbey Stained Glass Studios (c 1967-70) to complete four windows in Galway Cathedral , The Adoration of the Magi, Jesus Teaching by the Sea of Galilee, St Peter receives the keys, and The curing of the paralytic. [9]",
+      "Other works include Clonard Road, Wexford town (1998 and 2009), She also designed windows with Abbey Stained Glass Studios for the Church of Saint Frances of Rome, 761 East 236th Street, Bronx, New York 10466."
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 137",
+      "[2] Living on the Wild Atlantic Way, The History of Killimer Parish, Killimer Local History Group",
+      "[3] Double Engagement, Irishwomans Diary, The Irish Times 5 January 1961.",
+      "[4] Email from Reiltin Murphy and David Caron, 9 March 2026",
+      "[5] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77",
+      "[6] https://wexfordcountycouncilartcollection.com/gillian-deeny/",
+      "[7] Double Engagement, Irishwomans Diary, The Irish Times 5 January 1961.",
+      "[8] Our Lady of Lourdes Church Silvermines, Catholic Standard – Friday 15 December 1961",
+      "[9] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Baptism of Christ, Gillian Deeny, 1961, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Knockerra church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Imy and St Senan, Gillian Deeny, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and Gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave lights, abstract with crucifix, Unknown, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Porch lights, abstract with crucifix, Unknown, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Resurrection, Gillian Deeny, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary and nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lights, clerestory, abstract, Unknown, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary lights, Symbols of the Eucharist; Grapes, Lamb of God, and Wheat. Gillian Deeny, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of Symbols of the Eucharist; Grapes, Lamb of God, and Wheat. Gillian Deeny, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Top panels of St Imy and St Senan, Gillian Deeny, 1961 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Abbey Stained Glass Studios (20) Gillian Deeny (1) Knockerra (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:45.958239+00:00"
+}

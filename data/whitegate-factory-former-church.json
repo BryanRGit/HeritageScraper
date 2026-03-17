@@ -1,0 +1,75 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/whitegate-factory-former-church",
+  "slug": "whitegate-factory-former-church",
+  "title": "Whitegate, Factory, former church",
+  "metadata": {
+    "Address": "Main St., Whitegate",
+    "Eircode": "V94 EH2K",
+    "GPS Coordinates": "52.95087734787904, -8.373226717530743",
+    "Date Church Built": "1874",
+    "Parish": "Mountshannon (Clonrush) & Whitegate",
+    "Diocese": "Killaloe",
+    "Religion": "Former Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.95087734787904,
+    "longitude": -8.373226717530743
+  },
+  "stainedGlassWindowTitles": [
+    "Decorative"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Decorative",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Nave Windows covered over",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-Windows-covered-over-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-Windows-covered-over-561x561.jpg"
+    },
+    {
+      "title": "Storage Unit",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Storage-Unit-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Storage-Unit-561x561.jpg"
+    },
+    {
+      "title": "Window over main entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Window-over-main-entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Window-over-main-entrance-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Nave Windows covered over",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-Windows-covered-over-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2026/02/Nave-Windows-covered-over-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Fr. Patrick Horan constructed the church at Whitegate in 1870 on land donated by landlord William Sampson. The church remained in service to the community until 1970, when a new, modern church was completed across the road. [1]",
+      "The buildings served commercial functions and were closed at the time of my visit."
+    ],
+    "Protected Structure": [
+      "Reg Number 20402151",
+      "Freestanding gable-fronted double-height former Roman Catholic church, built 1874, with four-bay side elevations and single-storey lean-to sacristy to rear. Deconsecrated and extended to left, c.1970, with gable-fronted double-height replica, to accommodate use as factory. Pitched slate roof with cut-stone bellcote. Rendered walls with quoins. Lancet openings with timber Y-tracery and leaded stained glass. Entrance altered to accommodate use as factory. [2]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Decorative Artist Unknown Date Window Installed Unknown Inscriptions None Location Above main entrance, a three-light window featured stained glass in the upper section and decorative traceries.",
+      "The nave windows of the former church building have been boarded up with timber.",
+      "Stained glass window over main entrance of factory , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 179",
+      "[2] https://www.buildingsofireland.ie/buildings-search/building/20402151/whitegate-whitegate-co-clare"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Nave windows covered over with timber Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Factory unit Whitegate, former Catholic church Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Stained glass window over main entrance of factory Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Stained glass (128) Whitegate (2)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:50.860029+00:00"
+}

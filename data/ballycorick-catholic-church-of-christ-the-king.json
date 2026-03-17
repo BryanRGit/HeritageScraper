@@ -1,0 +1,45 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ballycorick-catholic-church-of-christ-the-king",
+  "slug": "ballycorick-catholic-church-of-christ-the-king",
+  "title": "Ballycorick, Catholic Church of Christ the King",
+  "metadata": {
+    "Church Name": "Catholic Church of Christ the King",
+    "Address": "Knappoge, Ballynacally, Ennis, Co. Clare.",
+    "Eircode": "V95 VN27",
+    "GPS Coordinates": "52.73381178202431, -9.062203354997827",
+    "Date Church Built": "1860",
+    "Parish": "Ballynacally Lissycasey",
+    "Diocese": "Killaloe",
+    "Religion": "Catholic Church"
+  },
+  "gps": {
+    "latitude": 52.73381178202431,
+    "longitude": -9.062203354997827
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Ballycorick sanctuary window Crucifixion Nativity Ascension",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-Pano-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-Pano-2-561x561.jpg"
+    },
+    {
+      "title": "Ballycorick Church Nativity detail Mayer",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-2-2.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-2-2-561x561.jpg"
+    },
+    {
+      "title": "Ballycorick Sanctuary window Mayer",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6686-2.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6686-2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Ballycorick sanctuary window Crucifixion Nativity Ascension",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-Pano-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF6687-Pano-2-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:31.133424+00:00"
+}

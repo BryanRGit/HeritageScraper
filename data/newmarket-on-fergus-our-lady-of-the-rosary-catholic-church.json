@@ -1,0 +1,98 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/newmarket-on-fergus-our-lady-of-the-rosary-catholic-church",
+  "slug": "newmarket-on-fergus-our-lady-of-the-rosary-catholic-church",
+  "title": "Newmarket-on-Fergus, Our Lady of the Rosary Catholic Church",
+  "metadata": {
+    "Church Name": "Our Lady of the Rosary Catholic Church",
+    "Address": "Ballycar Road",
+    "Eircode": "V95 TY24",
+    "GPS Coordinates": "52.76125747683118, -8.893094148224307",
+    "Date Church Built": "1971",
+    "Parish": "Newmarket-On-Fergus",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "John Thompson & Partners Limerick"
+  },
+  "gps": {
+    "latitude": 52.76125747683118,
+    "longitude": -8.893094148224307
+  },
+  "stainedGlassWindowTitles": [
+    "Scheme of Abstract Lights"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Scheme of Abstract Lights",
+      "images": [
+        {
+          "title": "Abstract Light",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Abstract Light",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9680-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9680-2-561x561.jpg"
+    },
+    {
+      "title": "Abstract Light, Murphy Devitt Studios, 1971",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9688-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9688-2-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary and nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9696-Pano-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9696-Pano-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9701-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF9701-2-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Abstract Light",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6721-2-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The church was opened and blessed by Bishop Harty on 2 May 1971, with Fr Parick Barry as Parish Priest. John Thompson & Partners designed the building, constructed by Tom Hayes Ltd of Killaloe. [1]",
+      "The newly constructed church succeeded the original church building from 1802.",
+      "The church’s seven gables symbolise Newmarket’s original medieval parishes: Bunratty, Clonloghan, Drumline, Kilconry, Kilmaleery, Kilnasoolagh, and Tomfinlough. The gable walls feature designs inspired by monastic ruins and medieval fairies from County Clare. [2]",
+      "Sanctuary and nave , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "One gable was restyled to become a day chapel in 2014/2015. The name of the church was shortened to ‘Our Lady of the Rosary’ in 2018. [3]",
+      "The parish has three active churches in Newmarket-on-Fergus, the Wells and Carrigerry."
+    ],
+    "Stained Glass Windows": [
+      "Window Title Scheme of Abstract Lights Artist Murphy Devitt Studios Date Window Installed 1971 Inscriptions None Location Nave, sanctuary",
+      "The stained glass windows are by Murphy-Devitt Studios.",
+      "Paul Britton assisted Johnny Murphy as the artists for these windows. [4]",
+      "Murphy-Devitt Studios was established in 1955 by Johnny Murphy, his wife Roísín Dowd, and John A (Dessie) Devitt and operated for almost sixty years. John and Dessie had worked at Harry Clarke’s Stained Glass Studios in Dublin. John, Róisín and Dessie all died in 2006.",
+      "Abstract Light at the Sanctuary, Murphy Devitt Studios, 1971 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract Light, Murphy Devitt Studios, 1971 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Stone plaque on external wall of church.",
+      "[2] The Diocese of Killaloe, An Illustrated History, Ciaran O’Murchadha, page 185-186",
+      "[3] https://www.newmarketonfergusparish.ie/church/our-lady-of-the-rosary/",
+      "[4] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 78"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract Light, Murphy Devitt Studios, 1971 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Abstract Light, Murphy Devitt Studios, 1971 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary and nave Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Murphy-Devitt Studios (10) Newmarket on Fergus (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:38.084008+00:00"
+}

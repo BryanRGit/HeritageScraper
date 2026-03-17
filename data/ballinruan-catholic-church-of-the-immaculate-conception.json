@@ -1,0 +1,40 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/ballinruan-catholic-church-of-the-immaculate-conception",
+  "slug": "ballinruan-catholic-church-of-the-immaculate-conception",
+  "title": "Ballinruan, Catholic Church of the Immaculate Conception",
+  "metadata": {
+    "Church Name": "Catholic Church of the Immaculate Conception",
+    "Address": "Ballinruan, Crusheen, County Clare",
+    "Eircode": "V95 H663",
+    "GPS Coordinates": "52.95426003478704, -8.828135364369603",
+    "Date Church Built": "1824",
+    "Parish": "Crusheen (Inchicronan), part of Imeall Boirne Pastoral Area",
+    "Diocese": "Killaloe",
+    "Religion": "Catholic Church"
+  },
+  "gps": {
+    "latitude": 52.95426003478704,
+    "longitude": -8.828135364369603
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "Ballinruan window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8637.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8637-561x561.jpg"
+    },
+    {
+      "title": "Ballinruan Church window exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8635-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8635-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Ballinruan window",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8637.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/10/DSCF8637-561x561.jpg"
+  },
+  "sections": {},
+  "updatedAt": "2026-03-16T14:52:28.534210+00:00"
+}

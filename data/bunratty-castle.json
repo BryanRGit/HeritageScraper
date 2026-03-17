@@ -1,0 +1,225 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/bunratty-castle",
+  "slug": "bunratty-castle",
+  "title": "Bunratty Castle",
+  "metadata": {
+    "Address": "Bunratty Castle and Folk Park, Bunratty, Co Clare",
+    "Eircode": "V95 TY02",
+    "GPS Coordinates": "52.701260464291906, -8.812341874796147"
+  },
+  "gps": {
+    "latitude": 52.701260464291906,
+    "longitude": -8.812341874796147
+  },
+  "stainedGlassWindowTitles": [],
+  "stainedGlassWindows": [],
+  "galleryImages": [
+    {
+      "title": "St John the Baptist 14th or 15th century",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5937.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5937-561x561.jpg"
+    },
+    {
+      "title": "South Solar main window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5760-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5760-561x561.jpg"
+    },
+    {
+      "title": "Earls Private Chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5795-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5795-561x561.jpg"
+    },
+    {
+      "title": "South window Public Chapel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5780-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5780-561x561.jpg"
+    },
+    {
+      "title": "Ellesmere shield by Betton and Evans 19th century at Bunratty",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5779.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5779-561x561.jpg"
+    },
+    {
+      "title": "Betton and Evans Shields 19th century",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5776.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5776-561x561.jpg"
+    },
+    {
+      "title": "East window Public Chapel Bunratty",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5784-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5784-561x561.jpg"
+    },
+    {
+      "title": "Cherubim Angel 14th century",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5782.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5782-561x561.jpg"
+    },
+    {
+      "title": "Detail of Richard III central quarry inverted to show letters H and E",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5904-2.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5904-2.jpg"
+    },
+    {
+      "title": "Shield Royal Coat of Arms of England",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Shield-Royal-Coat-of-Arms-of-England.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Shield-Royal-Coat-of-Arms-of-England-561x561.jpg"
+    },
+    {
+      "title": "Heraldic Roundel German",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-German-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-German-561x561.jpg"
+    },
+    {
+      "title": "Heraldic Roundel German",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-German-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-German-2-561x561.jpg"
+    },
+    {
+      "title": "Heraldic Roundel",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Heraldic-Roundel-561x561.jpg"
+    },
+    {
+      "title": "Coat of Arms of Archbishop Thomas Cranmer of Canterbury",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5821-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5821-561x561.jpg"
+    },
+    {
+      "title": "King among the foliage South Kensington School of Art",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/King-among-the-foliage-South-Kensington-School-of-Art-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/King-among-the-foliage-South-Kensington-School-of-Art-2-561x561.jpg"
+    },
+    {
+      "title": "Main Guard Bunratty Castle",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Main-Guard-Bunratty-Castle-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Main-Guard-Bunratty-Castle-561x561.jpg"
+    },
+    {
+      "title": "Priest's Room Bunratty Castle",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Priests-Room-Bunratty-Castle.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Priests-Room-Bunratty-Castle-448x561.jpg"
+    },
+    {
+      "title": "South Solar",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/South-Solar_-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/South-Solar_-561x561.jpg"
+    },
+    {
+      "title": "Stourton Heraldic Roundel English",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stourton-Heraldic-Roundel-English-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Stourton-Heraldic-Roundel-English-561x561.jpg"
+    },
+    {
+      "title": "Edward III Shield",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5808-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5808-561x561.jpg"
+    },
+    {
+      "title": "Henry VII and Elizabeth Roundel English",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Henry-VII-and-Elizabeth-Roundel-English.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Henry-VII-and-Elizabeth-Roundel-English-561x561.jpg"
+    },
+    {
+      "title": "Great Hall Bunratty Castle-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Great-Hall-Bunratty-Castle-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Great-Hall-Bunratty-Castle-2-561x561.jpg"
+    },
+    {
+      "title": "Great Hall Bunratty Castle",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Great-Hall-Bunratty-Castle-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Great-Hall-Bunratty-Castle-561x561.jpg"
+    },
+    {
+      "title": "German or Swiss panel dated 1597",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/German-or-Swiss-panel-dated-1597-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/German-or-Swiss-panel-dated-1597-561x561.jpg"
+    },
+    {
+      "title": "English lion roundel Great Hall",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/English-lion-roundel-Great-Hall-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/English-lion-roundel-Great-Hall-561x561.jpg"
+    },
+    {
+      "title": "Dragon Supporter in South Solar",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Dragon-Supporter-in-South-Solar-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Dragon-Supporter-in-South-Solar-561x561.jpg"
+    },
+    {
+      "title": "Bunratty Castle exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Bunratty-Castle-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Bunratty-Castle-exterior-561x561.jpg"
+    },
+    {
+      "title": "Badge of King Richard II 1367 to 1400",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Badge-of-King-Richard-III-1367-to-1400-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Badge-of-King-Richard-III-1367-to-1400-561x561.jpg"
+    },
+    {
+      "title": "Ardcroney Church at Bunratty Folk Park",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ardcroney-Church-at-Bunratty-Folk-Park-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Ardcroney-Church-at-Bunratty-Folk-Park-561x561.jpg"
+    },
+    {
+      "title": "Adam and Eve Dutch",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Adam-and-Eve-Dutch_.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/Adam-and-Eve-Dutch_-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St John the Baptist 14th or 15th century",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5937.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/11/DSC_5937-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Bunratty Castle, built in 1425 by the MacNamara family [1] , passed to the O’Brien family in 1475 and was later leased to the Studdert family in the early 18th century [2] . By the mid-20th century, the castle was derelict until Lord Gort (the 7th Viscount Gort) purchased it in 1953 for $1,000. [3] With advice from John Hunt (art and antique dealer) and collaboration with Percy Le Clerc (Inspector of National Monuments), Bunratty was restored at a total cost of £25,000, funded by various public bodies and Lord Gort himself. [4]",
+      "Today Bunratty Castle and Folk Park is a major tourist attraction and is part of the Clare Collection operated by Clare County Council and managed by Clare Tourism Development East. [5] Visitor numbers at Bunratty Castle and Folk Park exceeded 344,000 in 2023. [6]",
+      "Protected Structure Record",
+      "Reg No 20406204",
+      "Freestanding square-plan three-bay three-stage tower house, built c. 1425, with single-bay six-stage corner towers. Towers linked by connecting arches to side elevation. Restored, c. 1955 – Architect, Percy le Clerc- to accommodate use as museum and restaurant. Pitched slate roof with octagonal ridge vent. Turrets and battlements to roof parapet. Rubble stone walls with cut-stone quoins. Carved limestone mullions, transoms and surrounds to leaded glass windows. Retaining plasterwork dating to 1619 in chapel. [7]",
+      "Landed Estates Record",
+      "Property record: 1960",
+      "In the 1680s Bunratty was the principal seat of the Earl of Thomond. In the early 18th century the castle and demesne were leased to Thomas Studdert by the Earl of Thomond and the castle became a Studdert residence. In 1786 Wilson refer to a seat of Mr. Studdert at Bunratty. For some time in the mid 19th century it served as a Royal Irish Constabulary barracks. In 1894 it was the seat of Capt. Richard Studdert. [8]"
+    ],
+    "Stained Glass at Bunratty": [
+      "Bunratty’s stained glass collection includes nearly 100 panels, mostly heraldic in nature and originating from England, Germany, the Low Countries, and Switzerland. Dating from the 14th to early 20th centuries, with a strong focus on the 16th century, it is the largest collection of medieval and pre-19th-century stained glass in Ireland.",
+      "Collage of 49 stained glass panels from Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Heather Gilderdale Scott has written about the stained glass installed in Bunratty. [9] She has raised an interesting question about approaches to the ‘restoration’ of historic sites. I quote: “Is it better, to take a purist approach, restoring only what remains of a particular location or object’s original material? Or is it more valuable, as happened at Bunratty, to create something that never actually existed in its ‘restored’ form, but which really brings the past alive, and makes a period widely accessible and continually engaging? “",
+      "Bunratty Castle may not have Irish medieval stained glass but it has the largest collection of medieval stained glass in Ireland and some of it may be of international significance.",
+      "The Hunt Museum in Limerick has an archive that includes letters from Lord Gort to John Hunt. [10]",
+      "Stained Glass Description",
+      "The main reference for the information on these windows is provided by Heather Gilderdale Scott [11] .",
+      "Location Detail Image Great Hall Great Hall was stocked with what Lord Gort termed ‘the best glass’ i.e. most splendid and spectacular heraldry Beautiful executed heraldic stained glass was used to suggest the power, wealth, lineage and political connections of its patron. [12] Great Hall Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall 16th century coat of arms of Archbishop Thomas Cranmer of Canterbury Thomas Cranmer (1489–1556) was the first Protestant Archbishop of Canterbury. He served during the reigns of English kings Henry VIII (1491-1547) and Edward VI (1537-1553). Cranmer was a leading reformer in the Church of England and played a key role in the English Reformation. He presided over the nation’s break with the Roman Catholic Church and the formation of the new Anglican Church. He was burned at the stake in 1556 during the reign of Mary Tudor [13] This window was restored by Aria Stained Glass [14] Coat of Arms of Archbishop Thomas Cranmer of Canterbury, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Shield of the Royal Arms of England Probably lent by Lord Gort to Lord de L’Isle (1909-1991) for installation at Penshurst Kent, but he did nor use it and was sent back to him Gort called this window ‘Edward III shield’. Edward III (1312-1377) added fleurs-delis to the three lions of England Dates from before the early 15th century [15] Edward III Shield, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall Shield of the Royal Arms of England Shield Royal Coat of Arms of England, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall Badge of King Richard II (1367-1400) [16] Badge of King Richard III 1367 to 1400, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall “Honi soit qui mal y pense” , “shamed be whoever thinks ill of it”, English lion A maxim in the Anglo- Norman language, a dialect of Old Norman French spoken by the medieval ruling class in England English lion roundel Great Hall, Honi soit qui mal y pense, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall Two late 15th or early 16th century German heraldic roundels. Decorated with shields of arms and crested helms. Resembles panels in St Sebald’s church in Nuremberg Germany. Could be of international significance if related to Nuremberg [17] Heraldic Roundel German, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Heraldic Roundel German, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall ‘Loyal Je Serai Durant Ma Vie’ ‘I will be loyal during my life’ English heraldic roundel, possibly Stourton of England and Scotland Stourton Heraldic Roundel English, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Main Guard Main Guard is directly below the Great Hall More fragmentary English heraldry, as well as smaller scale quarries Main Guard Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Main Guard Damaged 16th century crowed shield of the arms of England The central diamond shaped quarry shows a crown caught in a tree or bush and is the device used by King Henry VII (1485- 1509) to reflect the legend that after Richard III (1452-1485) was killed at the Battle of Bosworth, Henry’s supporters found his crown tangled in the branches of a hawthorn bush and crowned Henry with it on the battle field. Its set back to front, the letters H & E refer to Henry and his queen Elizabeth Woodville. [18] Henry VII and Elizabeth Roundel English, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of Richard III central quarry Reversed to show letters H and E, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Main Guard German or Swiss panel with drummer Dated 1597 [19] German or Swiss panel dated 1597, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Public Chapel East window of the public chapel In May 1958 Lord Gort reported to Hunt that the glass for the main chapel ‘is now being made. Baer may be on to me for cutting up the glass in a barbarous way, but it will look posh’ The angel holds an incense boat in his right hand and a censer burner in his left, identifiable as a cherubim by the wheel he stands on. Probably dates to first half of 14th century East window Public Chapel Bunratty, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cherubim Angel 14th century Public Chapel Bunratty, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Public Chapel South window of the public chapel Two examples of 19th century shields of arms Shields encircled with wreaths match a set of three panels from the chancel windows of Ellesmere church, Shropshire and are possible from the same location. Ellesmere windows were designed by David Evans (1793- 1861) and made by Betton & Evans of Shrewsbury [20] South window Public Chapel Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ellesmere Church shield by Betton and Evans 19th century at Bunratty, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ellesmere Church Betton and Evans Shields 19th century at Bunratty, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Priest’s Bedroom Quarries in memory of the deaths of Johnanne Baltripe (1549) and Alys Pecock (1557) Priest’s Room Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Earls Private Chapel Earl’s Private Chapel Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Bedroom in Northwest tower Early 17th Century Painted glass panel of Adam and Eve from the Low Countries Based on Dutch engraving in 1604 by Abraham Bloemaert (artist) and Jan Pietrez Saenredam (engraver) The use of an engraving of Bloemaert’s work as a model for the panel at Bunratty extends into the 17th century a theme that has characterised some of the most interesting work on stained glass in recent years. In particular, the connections between stained glass, printmaking and panel painting in Germany and Switzerland. [21] Adam and Eve, Dutch, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar Room South solar was a flat or apartment first occupied by Hunt and later by Lord Gort South Solar Bunratty, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar main window Bunratty Castle, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar Dragon supporter Gort noted that the glass ‘looks rather like Hampton Court’ This panel was probably made on the order of King Henry VIII by Galyon Hone, the kings glazier, for the Great Hall of Hampton Court Palace in 1532-33 [22] Dragon Supporter in South Solar, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar King among foliage, possibly a replica by the South Kensington School of Art. [23] Similar design at King from a Tree of Jesse, circa 1210-45, from Champagne France at Victoria and Albert Museum King among the foliage South Kensington School of Art, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ardcroney Church, Bunratty Folk Park Exterior of Ardcroney Church. The Ardcroney Church of Ireland church was moved from near Borrisokane county Tipperary to Bunratty Folk Park where it was unveiled in 1998. Ardcroney Church at Bunratty Folk Park, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ardcroney Church, Bunratty Folk Park Upper half of figure of St John the Baptist, dating from the late 14th or early 15th centuries [24] St John the Baptist from late 4th or early 15th century, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.bunrattycastle.ie/bunratty-castle/",
+      "[2] https://www.bunrattycastle.ie/bunratty-castle/macnamaras-and-obriens/",
+      "[3] Bunratty Rebirth of a castle by Bernard Share, 1995",
+      "[4] Mr Childers outlines the history of Bunratty, The Clare Champion, June 4 1960 page 9",
+      "[5] https://clarecoco.ie/your-council/[news]/the-clare-collection-marks-a-new-era-in-clare-tourism.html",
+      "[6] https://www.clarecoco.ie/your-council/[news]/visitor-numbers-increase-at-bunratty-castle-and-folk-park.html",
+      "[7] https://www.buildingsofireland.ie/buildings-search/building/20406204/bunratty-castle-bunratty-east-bunratty-co-clare",
+      "[8] https://landedestates.ie/property/1960",
+      "[9] ‘It would be world famous if it was on an island in the Rhine’: The Stained Glass of Bunratty Castle, Co Clare by Heather Gilderdale Scott, from Limerick and South West Ireland, Medieval Art and Architecture, Edited by Roger Stalley, pages 219-234",
+      "[10] Hunt Museum Archive, Reference HM/ARCH/Bla/ Bunratty",
+      "[11] ‘It would be world famous if it was on an island in the Rhine’: The Stained Glass of Bunratty Castle, Co Clare by Heather Gilderdale Scott, from Limerick and South West Ireland, Medieval Art and Architecture, Edited by Roger Stalley, pages 219-234",
+      "[12] ibid",
+      "[13] ibid",
+      "[14] http://www.ariastainedglass.ie/gallery.html",
+      "[15] ‘It would be world famous if it was on an island in the Rhine’: The Stained Glass of Bunratty Castle, Co Clare by Heather Gilderdale Scott, from Limerick and South West Ireland, Medieval Art and Architecture, Edited by Roger Stalley, pages 219-234",
+      "[16] ibid",
+      "[17] ibid",
+      "[18] ibid",
+      "[19] ibid",
+      "[20] ibid",
+      "[21] ibid",
+      "[22] ibid",
+      "[23] ibid",
+      "[24] ibid",
+      "St John the Baptist from late 4th or early 15th century Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar main window Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Earl's Private Chapel Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South window Public Chapel Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ellesmere Church shield by Betton and Evans 19th century at Bunratty Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ellesmere Church Betton and Evans Shields 19th century at Bunratty Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 East window Public Chapel Bunratty Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Cherubim Angel 14th century Public Chapel Bunratty Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Detail of Richard III central quarry inverted to show letters H and E Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Shield Royal Coat of Arms of England Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Heraldic Roundel German Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Heraldic Roundel German Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Heraldic Roundel Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Coat of Arms of Archbishop Thomas Cranmer of Canterbury Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 King among the foliage South Kensington School of Art Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Main Guard Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Priest's Room Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 South Solar Bunratty Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Stourton Heraldic Roundel English Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Edward III Shield Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Henry VII and Elizabeth Roundel English Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Great Hall Bunratty Castle Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 German or Swiss panel dated 1597 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 English lion roundel Great Hall, Honi soit qui mal y pense Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Dragon Supporter in South Solar Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Bunratty Castle exterior, John Glynn Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Badge of King Richard III 1367 to 1400. He was King of England from 1377 until he was deposed in 1399. The date 1377 is on the badge Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ardcroney Church at Bunratty Folk Park Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Adam and Eve Dutch Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Ardcroney Church (1) Aria Stained Glass (2) Betton & Evans of Shewsbury (1) Bunratty (4) Bunratty Castle (1) Bunratty Folk Park (1) John Hunt (1) Lord Gort (1) Medieval (2) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:52:57.746073+00:00"
+}

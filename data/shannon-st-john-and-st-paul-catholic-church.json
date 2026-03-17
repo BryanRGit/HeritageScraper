@@ -1,0 +1,87 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/shannon-st-john-and-st-paul-catholic-church",
+  "slug": "shannon-st-john-and-st-paul-catholic-church",
+  "title": "Shannon, St John and St Paul Catholic Church",
+  "metadata": {
+    "Church Name": "St John and St Paul Catholic Church",
+    "Address": "Tullyvarraga, Bothar na Luachra, Shannon",
+    "Eircode": "V14 YF77",
+    "GPS Coordinates": "52.70931230168503, -8.865579489009722",
+    "Date Church Built": "1980",
+    "Parish": "St Senan’s Shannon",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "W.G. Prendergast of Shannon"
+  },
+  "gps": {
+    "latitude": 52.70931230168503,
+    "longitude": -8.865579489009722
+  },
+  "stainedGlassWindowTitles": [
+    "Saint John Paul II",
+    "Abstract, frosted coloured glass to form a crucifix in clear frosted side."
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Saint John Paul II",
+      "images": [
+        {
+          "title": "St John Paul II, Derry Art Glass, 2018",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract, frosted coloured glass to form a crucifix in clear frosted side.",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-9-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-9-561x561.jpg"
+    },
+    {
+      "title": "Nave window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-window-3-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-window-3-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-5-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-5-561x561.jpg"
+    },
+    {
+      "title": "St John Paul II, Derry Art Glass, 2018",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St John Paul II, Derry Art Glass, 2018",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-Paul-II-Derry-Art-Glass-2018-561x561.jpg"
+  },
+  "sections": {
+    "Stained Glass Windows": [
+      "Window Title Saint John Paul II Artist Art Glass Studio, Derry Date Window Installed 2018 Inscriptions Window: ‘ Saint John Paul II At Shannon Airport 1 St October 1979, Parish of Shannon, Killaloe Diocese, Photograph by Padraig O’Reilly’ Wall plaque: ‘This window was blessed and dedicated by Most Rev. Fintan Monahan, Bishop of Killaloe on Tuesday 17 th April 2018, celebrating the Golden Jubilee of the parish, 1967-2017’ Location Nave, rear wall, north wall, facing entrance door Donor Golden Jubilee Parish Committee",
+      "Art Glass Studio Derry have another stained glass window in County Clare at St Senan’s Catholic Church, Kilrush.",
+      "St John Paul II , Art Glass Studio, Derry, 2018 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract, frosted coloured glass to form a crucifix in clear frosted side. Artist Unknown Date Window Installed 1980 Inscriptions None Location Nave, west and east walls"
+    ],
+    "References": [
+      "[1] https://www.shannonparish.ie/our-parish/",
+      "[2] The Diocese of Killaloe, an Illustrated History, Ciaran O Murchada, page 206",
+      "[3] https://www.shannonparish.ie/?gallery=installation-of-stained-glass-window-12-04-18"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave, west and north walls Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St John Paul II, Derry Art Glass, 2018 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Art Glass Studio Derry (2) Shannon (3) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:58:13.746914+00:00"
+}

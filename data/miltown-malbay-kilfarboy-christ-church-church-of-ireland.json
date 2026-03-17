@@ -1,0 +1,152 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/miltown-malbay-kilfarboy-christ-church-church-of-ireland",
+  "slug": "miltown-malbay-kilfarboy-christ-church-church-of-ireland",
+  "title": "Miltown Malbay, Kilfarboy, Christ Church (Church of Ireland)",
+  "metadata": {
+    "Church Name": "Kilfarboy Christ Church (Church of Ireland)",
+    "Address": "Kilfarboy, Spanish Point, Miltown Malbay",
+    "Eircode": "V95 P206",
+    "GPS Coordinates": "52.84719169340645, -9.421206751097909",
+    "Date Church Built": "1927",
+    "Parish": "Kilfarboy",
+    "Diocese": "Killaloe",
+    "Religion": "Church of Ireland",
+    "Architect": "William Henry Allen (1926-27)"
+  },
+  "gps": {
+    "latitude": 52.84719169340645,
+    "longitude": -9.421206751097909
+  },
+  "stainedGlassWindowTitles": [
+    "Resurrection",
+    "Ascension",
+    "Angel with Cymbals (left), Christ Walking on the Sea (centre) and Angel with Harp (right)",
+    "Calling of St Andrew",
+    "Christ Blessing Children (left) , Christ as Light of the World (centre) and Parable of the Good Samaritan (right)"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Resurrection",
+      "images": []
+    },
+    {
+      "title": "Ascension",
+      "images": [
+        {
+          "title": "Ascension, Watsons 1927",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Angel with Cymbals (left), Christ Walking on the Sea (centre) and Angel with Harp (right)",
+      "images": [
+        {
+          "title": "Christ Walking on the Sea, Angels with Cymbals and Harp, Watsons of Youghal 1927",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-Walking-on-the-Sea-Angels-with-Cymbals-and-Harp-Watsons-of-Youghal-1927-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-Walking-on-the-Sea-Angels-with-Cymbals-and-Harp-Watsons-of-Youghal-1927-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Calling of St Andrew",
+      "images": [
+        {
+          "title": "Calling of St Andrew Harry Clarke Studios 1965",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7616-2-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7616-2-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Christ Blessing Children (left) , Christ as Light of the World (centre) and Parable of the Good Samaritan (right)",
+      "images": [
+        {
+          "title": "Christ as Light of the World, Christ Blessing Children and the Good Samaritan, Watsons of Youghal 1927",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-as-Light-of-the-World-Christ-Blessing-Children-and-the-Good-Samaritan-Watsons-of-Youghal-1927-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-as-Light-of-the-World-Christ-Blessing-Children-and-the-Good-Samaritan-Watsons-of-Youghal-1927-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Ascension, Watsons 1927",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-561x561.jpg"
+    },
+    {
+      "title": "Christ as Light of the World, Christ Blessing Children and the Good Samaritan, Watsons of Youghal 1927",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-as-Light-of-the-World-Christ-Blessing-Children-and-the-Good-Samaritan-Watsons-of-Youghal-1927-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-as-Light-of-the-World-Christ-Blessing-Children-and-the-Good-Samaritan-Watsons-of-Youghal-1927-561x561.jpg"
+    },
+    {
+      "title": "Christ Walking on the Sea, Angels with Cymbals and Harp, Watsons of Youghal 1927",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-Walking-on-the-Sea-Angels-with-Cymbals-and-Harp-Watsons-of-Youghal-1927-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Christ-Walking-on-the-Sea-Angels-with-Cymbals-and-Harp-Watsons-of-Youghal-1927-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-1-561x561.jpg"
+    },
+    {
+      "title": "Calling of St Andrew Harry Clarke Studios 1965",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7616-2-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF7616-2-2-561x561.jpg"
+    },
+    {
+      "title": "Nave",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-1-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-1-561x561.jpg"
+    },
+    {
+      "title": "Ressurrection Watson 1927",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ressurrection-Watson-1927-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ressurrection-Watson-1927-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Ascension, Watsons 1927",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Ascension-Watsons-1927-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "The original parish church near Miltown Malbay, built in 1804, was destroyed in 1922. The current Mediterranean Gothic church by William Henry Allen was built near Spanish Point between 1926 and 1927. [1]",
+      "The church is located in the Townland of Leagard South, in the Electoral Division of Miltown Malbay, in Civil Parish of Kilfarboy, in the Barony of Ibrickan, in the County of Clare. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20403034",
+      "Freestanding Church of Ireland church, dated 1927, with two-stage tower and spire having attached gabled porch to left hand side, two-bay side elevations having projecting sacristy and polygonal apse to right hand side. Pitched and hipped clay red tile roof with cut-stone copings and finial. Concrete broach spire. Roughcast rendered walls with stepped buttresses. Plat band and inscribed plaque to tower. Pointed arch openings with render architraves, and leaded and stained glass. Timber matchboard door. [3]"
+    ],
+    "Stained Glass Windows": [
+      "This church has a fine collection of stained glass windows by Watsons of Youghal and one from Harry Clarke Studios.",
+      "Window Title Resurrection Artist Watsons of Youghal Date Window Installed 1927 Inscriptions ‘I am the Resurrection and the life’ Location Single light, chancel, apse Donor Browning Order details Order number 3370 of 17 June 1927, Order Book 35, by Mrs Harding of 2 Upper Ely Place Dublin: ‘Erect in Miltown Malbay Church two windows in sides of Chancel subject The Resurrection in one and the Ascension in the other, two brass plates with memorial inscriptions, Windows £45 each, brass plates £ 2 each, Cost Book 251, total £94-0-0",
+      "Resurrection, Watsons of Youghal, 1927 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Ascension Artist Watsons of Youghal Date Window Installed 1927 Inscriptions ‘I ascend to my father and your Father’ ‘In loving memory of our mother Emily Browning, erected by her daughter Maria’ Location Single light, chancel, apse Donor Browning family Order details Order number 3370 of 17 June 1927, Order Book 35, by Mrs Harding of 2 Upper Ely Place Dublin: ‘Erect in Miltown Malbay Church two windows in sides of Chancel subject The Resurrection in one and the Ascension in the other, two brass plates with memorial inscriptions, Windows £45 each, brass plates £ 2 each, Cost Book 251, total £94-0-0",
+      "Ascension , Watsons of Youghal, 1927 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Angel with Cymbals (left), Christ Walking on the Sea (centre) and Angel with Harp (right) Artist Watsons of Youghal Date Window Installed 1927 Inscriptions ‘He shall give his angels charge over thee to keep thee’ ‘It is I be afraid’ ‘To the Glory of God and in ever loving memory of Thomas Wise Browning born Feb 12 th 1848, died March 6 th 1927. Erected by his widow, son and daughter’ Location 3-lights, chancel, apse Donor Wise Browning family",
+      "Christ Walking on the Sea, Angels with Cymbals and Harp , Watsons of Youghal, 1927 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Calling of St Andrew Artist Harry Clarke Studios Date Window Installed 1965 Inscriptions ‘Follow me and I will make you fishers of men’ ‘This window was erected in love and gratitude to the Rev. W.M.A. Elliott M.A. Rector 1916-1965 and in memory of his wife Nellie who died 23 April 1959, by some of their many friends’ Location Single light, nave Donor Friends of Rev Elliott and his wife Design Colour design for the calling of Saint Andrew [4] Letter from R.H. Rusell to Clarke Studios about a brass plate and plinth for the Elliott Memorial Window. [5] Order Details Cost of window £165. [6]",
+      "Calling of St Andrew , Harry Clarke Studios, 1965 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Christ Blessing Children (left) , Christ as Light of the World (centre) and Parable of the Good Samaritan (right) Artist Watsons of Youghal Date Window Installed 1900 Inscriptions ‘Suffer little children to come unto me’ ‘I am the light of the world’ scend to my father and your Father’ ‘Go and do thou likewise’ Location 3 lights, nave Donor (from brass plaques) Left: ‘In affectionate memory of Leonie Jacqueline, younger daughter of William and May Barrington, born at “Billowville”, Spanish Point 5 August 1903, died at “Rosmadda” near Limerick, 5 April 1915’ Centre: ‘In loving memory of Rose Anna White who died 21 September 1896 and of her husband Hugh Brice White of “Tivoli” Miltown Malbay who died 5 September 1899’ Right: ‘In affectionate memory of Eleanor Lucinda Morony of “Miltown House”, Miltown Malbay, died 3 August 1911’ ‘These 3 window in Christ Church Miltown Malbay have been substituted for tablets destroyed with the former parish church in 1922’ Note This 3 light window was salvaged from original parish church in Miltown Malbay",
+      "Christ as Light of the World, Christ Blessing Children and the Good Samaritan , Watsons of Youghal, 1927 , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.gloine.ie/search/building/3101/kilfarboy",
+      "[2] https://www.townlands.ie/clare/ibrickan/kilfarboy/milltown-malbay/leagard-south/",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20403024/christ-church-kilfarboy-leagard-south-spanish-point-co-clare",
+      "[4] https://digitalcollections.tcd.ie/concern/works/k930bx38r?locale=en",
+      "[5] https://digitalcollections.tcd.ie/concern/works/7p88cg81j?locale=en",
+      "[6] Paul Donnelly email"
+    ],
+    "Photo Gallery": [
+      "Ascension, Watsons of Youghal, 1927, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ as Light of the World, Christ Blessing Children and the Good Samaritan, Watsons of Youghal, 1927, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Christ Walking on the Sea, Angels with Cymbals and Harp, Watsons of Youghal, 1927, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior, built in 1927, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Calling of St Andrew, Harry Clarke Studios, 1965, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave and Sanctuary, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Resurrection, Watsons of Youghal, 1927, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Harry Clarke Studios (5) Kilfarboy (5) Miltown Malbay (3) Spanish Point (2) Stained glass (128) Watsons of Youghal (10)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:14.336382+00:00"
+}

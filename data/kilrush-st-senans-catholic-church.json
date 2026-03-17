@@ -1,0 +1,305 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/kilrush-st-senans-catholic-church",
+  "slug": "kilrush-st-senans-catholic-church",
+  "title": "Kilrush, St Senan’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Senan’s Catholic Church",
+    "Address": "Toler Street, Kilrush",
+    "Eircode": "V15 NW42",
+    "GPS Coordinates": "52.63814539310216, -9.487799385488596",
+    "Date Church Built": "1839-1840",
+    "Parish": "Kilrush",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic",
+    "Architect": "William Henshaw Owen"
+  },
+  "gps": {
+    "latitude": 52.63814539310216,
+    "longitude": -9.487799385488596
+  },
+  "stainedGlassWindowTitles": [
+    "St. Edmund, King and Martyr & St. Stephen",
+    "Crucifixion",
+    "St. John the Baptist and St. Jane Frances de Chantal",
+    "St Philomena",
+    "St. Senan and St. Timothy",
+    "Rose Window of the Joyful Mysteries [10]",
+    "Burrane Window",
+    "Abstract, Pair of Windows",
+    "Child of Prague, Scattery Island, Shamrock and Rose",
+    "St. Brigid [14]",
+    "Ascension of Christ"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "St. Edmund, King and Martyr & St. Stephen",
+      "images": [
+        {
+          "title": "St Edmund and St Stephen, 1926, Joshua Clarke and sons",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Crucifixion",
+      "images": [
+        {
+          "title": "Crucifixion 1932 Harry Clarke Studios-2",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-1932-Harry-Clarke-Studios-2-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-1932-Harry-Clarke-Studios-2-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St. John the Baptist and St. Jane Frances de Chantal",
+      "images": [
+        {
+          "title": "St John the Baptist and St Jane Frances de Chantal, 1924, Joshua Clarke and sons",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-the-Baptist-and-St-Jane-Frances-de-Chantal-1924-Joshua-Clarke-and-sons-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-the-Baptist-and-St-Jane-Frances-de-Chantal-1924-Joshua-Clarke-and-sons-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St Philomena",
+      "images": [
+        {
+          "title": "St Philomena, Earley and Co, 1937",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Philomena-Earley-and-Co-1937-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Philomena-Earley-and-Co-1937-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St. Senan and St. Timothy",
+      "images": [
+        {
+          "title": "St Senan, 1869, Barff",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-1869-Barff-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-1869-Barff-561x561.jpg"
+        },
+        {
+          "title": "St Timothy, 1869, Barff",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Timothy-1869-Barff-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Timothy-1869-Barff-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Rose Window of the Joyful Mysteries [10]",
+      "images": [
+        {
+          "title": "Joyful Mysteries, Rose, 1996, Willie Earley",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Joyful-Mysteries-Rose-1996-Willie-Earley-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Joyful-Mysteries-Rose-1996-Willie-Earley-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Burrane Window",
+      "images": [
+        {
+          "title": "Stained glass in Burrane window",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stained-glass-in-Burrane-window-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stained-glass-in-Burrane-window-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Abstract, Pair of Windows",
+      "images": [
+        {
+          "title": "Abstract #1 1868, Rome",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-1-1868-Rome-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-1-1868-Rome-561x561.jpg"
+        },
+        {
+          "title": "Abstract #2, 1868, Rome",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-2-1868-Rome-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-2-1868-Rome-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Child of Prague, Scattery Island, Shamrock and Rose",
+      "images": [
+        {
+          "title": "Child of Prague Scattery, 2018, Art Glass Derry",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Child-of-Prague-Scattery-2018-Art-Glass-Derry-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Child-of-Prague-Scattery-2018-Art-Glass-Derry-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "St. Brigid [14]",
+      "images": [
+        {
+          "title": "St Brigid, 1924, Joshua Clarke and sons",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-1924-Joshua-Clarke-and-sons-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-1924-Joshua-Clarke-and-sons-561x561.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Ascension of Christ",
+      "images": [
+        {
+          "title": "Ascension of Christ (1864-1869), Earley & Powell.",
+          "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6994-scaled.jpg",
+          "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6994-561x561.jpg"
+        }
+      ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Abstract #1 1868, Rome",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-1-1868-Rome-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-1-1868-Rome-561x561.jpg"
+    },
+    {
+      "title": "Abstract #2, 1868, Rome",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-2-1868-Rome-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Abstract-2-1868-Rome-561x561.jpg"
+    },
+    {
+      "title": "Burrane stone window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Burrane-stone-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Burrane-stone-window-561x561.jpg"
+    },
+    {
+      "title": "Child of Prague Scattery, 2018, Art Glass Derry",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Child-of-Prague-Scattery-2018-Art-Glass-Derry-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Child-of-Prague-Scattery-2018-Art-Glass-Derry-561x561.jpg"
+    },
+    {
+      "title": "Church exterior",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-561x561.jpg"
+    },
+    {
+      "title": "Ascension of Christ (1864-1869), Earley & Powell.",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6994-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/DSCF6994-561x561.jpg"
+    },
+    {
+      "title": "St Brigid, 1924, Joshua Clarke and sons",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-1924-Joshua-Clarke-and-sons-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Brigid-1924-Joshua-Clarke-and-sons-561x561.jpg"
+    },
+    {
+      "title": "St Edmund and St Stephen, 1926, Joshua Clarke and sons",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-561x561.jpg"
+    },
+    {
+      "title": "St John the Baptist and St Jane Frances de Chantal, 1924, Joshua Clarke and sons",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-the-Baptist-and-St-Jane-Frances-de-Chantal-1924-Joshua-Clarke-and-sons-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-John-the-Baptist-and-St-Jane-Frances-de-Chantal-1924-Joshua-Clarke-and-sons-561x561.jpg"
+    },
+    {
+      "title": "St Philomena, Earley and Co, 1937",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Philomena-Earley-and-Co-1937-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Philomena-Earley-and-Co-1937-561x561.jpg"
+    },
+    {
+      "title": "St Senan, 1869, Barff",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-1869-Barff-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Senan-1869-Barff-561x561.jpg"
+    },
+    {
+      "title": "St Timothy, 1869, Barff",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Timothy-1869-Barff-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Timothy-1869-Barff-561x561.jpg"
+    },
+    {
+      "title": "Stained glass in Burrane window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stained-glass-in-Burrane-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Stained-glass-in-Burrane-window-561x561.jpg"
+    },
+    {
+      "title": "Sanctuary Windows",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-Windows-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Sanctuary-Windows-561x561.jpg"
+    },
+    {
+      "title": "Crucifixion 1932 Harry Clarke Studios-2",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-1932-Harry-Clarke-Studios-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Crucifixion-1932-Harry-Clarke-Studios-2-561x561.jpg"
+    },
+    {
+      "title": "Joyful Mysteries, Rose, 1996, Willie Earley",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Joyful-Mysteries-Rose-1996-Willie-Earley-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Joyful-Mysteries-Rose-1996-Willie-Earley-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "St Edmund and St Stephen, 1926, Joshua Clarke and sons",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/St-Edmund-and-St-Stephen-1926-Joshua-Clarke-and-sons-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "St Senan’s Catholic Church on Toler Street was consecrated in 1839, replacing an older and smaller church on Chapel Street. The spire was added in 1861. [1]",
+      "The church opened on Sunday, 29 November 1840, a year after the foundation stone was laid, with Fr Theobald Matthew preaching at the ceremony. [2]"
+    ],
+    "Protected Structure": [
+      "Reg Number 20301207",
+      "Freestanding cruciform-plan double-height Roman Catholic church, built 1839-40, to design by William Henshaw Owen (1813-53), comprising three-bay side elevation, single-bay transepts, single-bay single-storey flat-roofed crenellated side chapel to left hand side and pair of gable-fronted two-bay single-storey sacristies to rear. Octagonal spire-topped single-bay four-stage tower, 1858-61, designed by James Joseph McCarthy (1817-82). Gabled porch addition to entrance gable. Pitched slate roof with cut-limestone copings. Cut-limestone chimneystacks to sacristies. Castellated parapet to tower and lucarnes to spire. Snecked limestone walls with stepped buttresses and crenellated and corbelled parapets. Rendered walls to rear. Rusticated limestone walls and cut-stone quoins to transept porches. Rose window with carved colonnette spokes and stained glass. Round-headed openings with cut-stone surrounds and stained glass windows. Tripartite window behind altar. Romanesque-style entrance, comprising cut-limestone walls with engaged colonnettes and archivolts, surrounding recessed timber matchboards double leaf doors. Retaining interior features including queen post truss timber roof structure with painted ceiling panels, cut-stone arcades to transepts and mosaic tiles to passageways between pews. Stained glass by Frederick Settle Barff (1823-86) of Dublin and Harry Clarke Stained Glass Studios (closed 1973) of Dublin. Cut-stone gate piers and plinth with cast-iron railings, wrought-iron lantern-holder and cut stone steps to site. Celtic cross grave markers to priests’ graves. [3]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title St. Edmund, King and Martyr & St. Stephen Artist William J (Willie Dowling) and other artists under supervision of Harry Clarke (1889-1931) of Joshua Clarke & Sons. Date Window Installed 1925-26 Window Number W1 Inscriptions Inscription: In memory of Edmund and Stephen Clancy R.I.P. Location Sanctuary, Gospel side, 2-lights Iconography Left: St. Edmund (red) the martyr (855-869) was a king of East Anglia. The lower panel depicts Edmund’s martyrdom by the Vikings on 20 November 869, where he was bound to a tree, shot through by arrows and beheaded. Right: St. Stephen (blue) was the first Christian martyr and was stoned to death. His feast day is 26 December. Ordered By Ordered by the Very Rev. Dean McInerney (1846-1931) P.P., V.G. on 12th December 1925 at a cost of £154 for the pair. Installed 25 September 1925. £154 is equivalent to €10,611 in 2023 Donor Donor: Mrs Michael Clancy of Burton Street, Kilrush. Dedicated to Edmund Clancy (1814-1874) and Stephen Clancy (died 1923) Archive Colour scheme St Edmund (red) and St Stephen (blue). (Digital Collections, Library of Trinity College Dublin) TCD MS 11182/273 [4] Front: Initialled WD. Creator/ William J (Willie) Dowling (1907-1980) Artist 1928 assistant to Harry, Studio Manager 1940-1973",
+      "St Edmund and St Stephen, 1926, Joshua Clarke and sons, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Crucifixion Artist By artists at Harry Clarke Studios. Harry Clarke died on 6 January 1931 aged 42 years. On his death Richard King (1907-1974) became the principal designer and later manager of the Harry Clarke Stained Glass Studios from 1935 to 1940. Date Window Installed 1932 [5] Window Number W2 Inscriptions Inscription: Erected by the people of Kilrush. In memory of Very Rev. Dean McInerney PPVG 1932. Location Sanctuary, centre, behind altar, 3-lights Iconography Kilrush figure of Christ is very closely based on the same figure in a large 3-light (1920) in the Catholic Church, Terenure, Dublin, and the figure in that window is actually based on a black & white photo of Clarke himself which he arranged to have taken c.1919 Lower panels: Presentation of Jesus (left), Inscription (centre) and Sermon on the Mount (right) Crucifixion flanked by the Blessed Virgin Mary on the left, St John the Evangelist on the right and Mary Magdalene kneeling at the foot of the cross. Ordered By This window was ordered by Canon Patrick Hogan (1866-1937) on 30 April 1932 costing £300. Erected on 14 October 1932. Fr. Hogan was Parish Priest of Kilrush from 1931 to 1937. £300 in 1931 is equivalent to €23,773 in 2023 Donor People of Kilrush Archive Sketch Design TCD MS11182/586 pencil drawing [6]",
+      "Crucifixion, 1932, Harry Clarke Studios, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St. John the Baptist and St. Jane Frances de Chantal Artist By artists supervised by Harry Clarke (1846-1931) of Joshua Clarke & Sons. Date Window Installed 1923-1924 Window Number W3 Inscriptions Inscription: ‘ In loving memory of Dr. John Counihan who died February 22nd, 1922′ Location Sanctuary, Epistle side, 2-lights Iconography These were the first Harry Clarke windows ordered for Kilrush. Erected 9 December 1924. Left: John the Baptist, Feast Day 24 June Top panel “Baptism in the Jordan” from the window of St John the Baptist showing the baptism of Jesus (in red) by John the Baptist in a purple robe. Middle: John the Baptist is carrying an escallop seashell in his right hand and a crozier. Lamb of God is an ancient symbol of Christ and His sacrifice. Lamb of God, sheep with a halo at the feet of John the Baptist. Baptism of Jesus and Anointing with the Holy Spirit (Luke 3:18-23a) Lower panel depicts Herod (in red), his second wife Herodias (in green) and his daughter Salome (in yellow) with the head of John the Baptist on a salver. Right : Jane Frances de Chantal (1572-1641). She was left a widow with six children at the age of 29. She founded sixty four convents of the Visitation nuns in her lifetime. Feast day 12 August. Roundels depict the crucifixion, her family and a lamp Lower panel depicts six nuns. One of the nuns has her eyes closed in prayer or sleep! Ordered By They were ordered by the Very Rev. Dean McInerney (1846-1931) P.P., V.G. on 25 May 1923 at a cost of £154 for the pair. (€11K today) Donor Mrs Selles in memory of Dr. John Counihan (1846-1922) and his wife Jane Borough (1860-1913). [7] Archive Colour Scheme for St John the Baptist and St Jane Fraces de Chantal, 1924 TCD MS 11182/34 [8] Reverse: Kilrush. Stamped Harry Clarke Stained Glass Limited. Irish Catholic Directory, 1924",
+      "St John the Baptist and St Jane Frances de Chantal , 1924, Joshua Clarke and sons, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St Philomena Artist William E. (Bill) Earley (1872-1956) of Earley & Company, Dublin. Uncle of Willie Earley (1930-2019), Rose Window (1994-1996), and son of John Farrington Earley (1831-1873) of the Ascension of Christ (1864-1869) Date Window Installed 1937 [9] Window Number W4 Inscriptions St Philomena, pray for us Location Stained glass window is over the gallery in the north transept. Iconography St. Philomena (291-304) was a Greek princess who became a virgin martyr and died at 13-years-old. Patron of infants, babies, and youth. The anchor, arrow and palm are symbols of her martyrdom. Her remains were discovered in May 1802 at the Catacombs of Priscilla on the Via Salaria Nova with three tiles reading “Peace be to you, Philomena.” Inscription: St. Philomena pray for us. Feast day: August 11 (but not on religious calendar since 1960) Ordered By Unknown Donor Unknown Archive NIVAL have some designs of St Philomena",
+      "St Philomena , Earley and Co, 1937, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St. Senan and St. Timothy Artist By F.S. Barff & Co of Dublin & Liverpool. Stained glass windows by Professor Frederick Settle Barff (1823-1886), best known as a chemist, he was an Anglican curate in Hull and Leicester before converting to Catholicism in 1852. He established Messer’s F.S. Barff & Co, an ecclesiastical decorating company in Liverpool in the mid 1850s. In 1858 the company moved from Liverpool to Dublin until it went bankrupt in 1864. Date Window Installed Circa 1869 Window Number W5 and W6 Inscriptions Inscription: St Senan and St Timothy. Location Nave, north wall Iconography St. Senan (c. 488-544) has his feast day on 8 March. The feast day for St. Timothy (17-97) is 26 January. Ordered By Kelly family Donor These two windows were dedicated to the memory of Fr. Timothy Kelly (1799-1868). The St. Senan window (left) was donated by his brother Mathew Kelly, and his sister Mrs. O’Gorman donated the St. Timothy window (right). History Fr. Timothy Kelly was Parish Priest of Kilrush from 1848 to 1869. He installed a three light Crucifixion window by F.S. Barff in the 1850s. This original window was replaced by the new Crucifixion (1932) window from Harry Clarke Studios.",
+      "St Timothy , 1869, Barff, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "St Senan , 1869, Barff, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Rose Window of the Joyful Mysteries [10] Artist By Willie Earley (1930-2019), nephew of William Earley (1872-1956) St Philomema (1937), and grandson of John Farrington Earley (1831-1873) of the Ascension of Christ (1864-1869) Date Window Installed 1996 Window Number W7 Inscriptions Inscription: Donated by the late Noel Keating (1941-1993) in memory of his parents Sonny and Mary Keating. Location Gallery over main entrance, large Rose window Iconography Featuring ‘The Annunciation, The Visitation, The Birth of Our Lord, The Presentation in the Temple, The Finding of Jesus in the Temple’. More details in table below. Ordered By Keating family Donor Keating family Archive ‘Light and Earley’, Charlie Doherty Productions for RTE, 1996, Willie Earley and Rose Window at Kilrush. Thanks to Sacristan Brendan Egan who told me about the TV programme",
+      "Joyful Mysteries , Rose, 1996, Willie Earley, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Clock Time Iconography of Rose Window 10,11,12 First Joyful Mystery Annunciation and the Holy Spirit Mary (in blue) Holy Spirit 9, 8 Second Joyful Mystery. The Visitation. Elizabeth in Green, Mary in Blue ‘Blessed are you among women and blessed is the fruit of your womb! “‘ 6,7 Third Joyful Mystery Nativity 5,4 Fourth Joyful Mystery Presentation in the Temple 1,2,3 Fifth Joyful Mystery Finding in the Temple Centre Lamb of God",
+      "Window Title Burrane Window Artist Unknown Date Window Installed 1839 Window Number W8 Inscriptions None Location Base of tower on south facing wall Iconography Decorative The stone window from Burrane (Killimer) church was removed by Fr. John Kenny (1792-1879) and installed into south facing wall of the ground floor of the tower of the church. [11] Fr. John Kenny was the Parish Priest of Kilrush from 1827 to 1848. Killimer and Kilrush parishes were united together up until 1846 or 1847. “ With very questionable taste, it was removed from its proper position in the end of the old church and built into the tower of the modern catholic church in Kilrush” (Ordnance Survey Letters, 1839, O’Donovan, Volume II, page 37-38. [12] The stained glass window is probably relatively modern glass (late 19th or 20th century). Ordered By Fr John Kenny Archive O’Donovan papers.",
+      "Burrane stone window, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Stained glass in Burrane stone window, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Abstract, Pair of Windows Artist Artist unknown Date Window Installed Circa 1868 Window Number W12 Inscriptions None Location Single lights, now located in toilets Iconography Abstract, decorative, not identical. Donor Fr. Timothy Kelly (1803-1869) History This may be the pair of windows that Fr. Timothy Kelly (1803-1869) brought from Rome in 1868. [13] Fr. Timothy Kelly was Parish Priest of Kilrush from 1848 to 1869. He had them installed facing south on the second floor of the tower of the church circa 1869. These two windows were removed from the tower and relocated to the newly built porches circa 1989 by Canon Peter Ryan (1920-2000) and local architect John Saunders. Father Ryan was Parish Priest in Kilrush from 1981 until his retirement in 1994.",
+      "Abstract #2, 1868, Rome, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract #1, 1868, Rome, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Child of Prague, Scattery Island, Shamrock and Rose Artist Philip Coyle and wife Sinead Mallon, Art Glass, Derry established 1983 but now closed Date Window Installed 2018 Window Number W9 Inscriptions Inscription: Donated by Tony and Mary Shannon in Memory of the Shannon, Alder, Downes and Whitelaw families. Location Nave, single light, south wall. Has information panels beneath window Iconography From top to bottom: Scattery Island with its turf boat, St Senan’s 6th-century monastery, Child of Prague, and a rose intertwined with a shamrock symbolizing Irish-English family unity in the window. Donor Tony and Mary Shannon History This window was blessed by Parish Priest Fr. Michael Sheedy (1939-2021) on Easter Sunday April 2018. Fr. Sheedy was Parish Priest in Kilrush from 1995 to 2021.",
+      "Child of Prague, Scattery , 2018, Art Glass Derry, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title St. Brigid [14] Artist By artists supervised by Harry Clarke (1846-1931) of Joshua Clarke & Sons. Date Window Installed 1924 Window Number W10 Inscriptions Top: St. Brigid healing the sick and feeding the poor. Middle, left: Pray for the Donors. Bottom: St. Brigid and Mel at St. Patrick’s Synod. Location Nave, south wall Iconography This is a large window in three sections: Top: St Brigid surrounded by knotwork patterns, spirals and intricate interlacing designs. Kildare cathedral is depicted in blue Middle: Healing the sick and feeding the poor. On her left hand she holds a vessel containing healing oil and on her right hand she has a loaf of bread. Surrounded by sick and lame and some macabre characters behind her. Flanked by two nuns, one holding a crucifix and the other a candle. Face of Lady in red on lower left may be painted by Kathleen Quigley, according to David Caron. Bottom: St Brigid and St Mel at St Patricks Synod. It was Mel and not Patrick who “gave Brigid the veil” and ordained her a bishop. Here you can see Mel in green gives Brigid a crozier or bishop’s hooked staff Bottom: St. Brigid and Mel at St. Patrick’s Synod. Ordered By This window was ordered by Very Rev. Dean McInerney (1846-1931) P.P., V.G. on 25th September 1923 for the sum of £300 ($21k). Installed 9 December 1924. Donor Eliza Brew (d. 23 March 1938) donated £100 (€7k) towards this window. History Saint Brigid of Kildare or Brigid of Ireland (also: Brigit, Bridget, Bridgit, Bríd or Bride – c. 451–525) was an Irish nun, abbess, and founder of several convents and a school. She is venerated as a saint in Catholic, Anglican, and Orthodox tradition. She is patroness of many things, including poetry, learning, healing, protection, blacksmithing, livestock and dairy production. Considered one of Ireland’s three patron saints along with saints Patrick and Columba. St. Brigid’s feast day is 1 February. Archive Partial rough drawing 11182/1391 in two parts Top: St Brigid set in background of Celtic ornament. Main: St Brigid giving alms and feeding the hungry and maimed. Her abbey depicted over her nimbus. Base (separate roll): SS Brigid and Mel at St Patrick’s Synod, flanked by monks and others. Celtic ornament in background. Rev Dean Mc Inerney, Kilrush, co Clare 25 Sept 1923 Partial rough drawing in two parts. See MS 6059, order number 6059 [15]",
+      "St Brigid , 1924, Joshua Clarke and sons, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Window Title Ascension of Christ Artist John Farrington Earley (1831-1873) of Earley & Powell. Date Window Installed Circa 1869 Window Number W11 Inscriptions None Location South transept, 3-light window over gallery Iconography Ascension of Christ, surrounded by disciples Ordered By Unknown Donor Unknown Archive Extract from NIVAL: “Sketchbook entitled, ‘Tracings for Windows E & P (Earley & Powell). July 1st, 1864. June 30th 1869’. Verso of EC/137.25. includes lightly coloured design for 2 rounded arch panels of a tripartite window (3rd panel is on EC/137.27), depicting the Ascension of Christ, surrounded by disciples, for Kilrush. Annotated in pen, ‘Kilrush’” [16]",
+      "Ascension of Christ, (1864-1869), Earley & Powell, Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] Kilrush, Memories of an Irish Market Town, 1879-1978, Kilrush and District Historical Society, 2021, page 49.",
+      "[2] St Senan’s Roman Catholic Church, school project, 1989, 14 year old student, Paul Gleeson",
+      "[3] https://www.buildingsofireland.ie/buildings-search/building/20301207/saint-senans-catholic-church-toler-street-kilrush-kilrush-co-clare",
+      "[4] https://digitalcollections.tcd.ie/concern/works/0c483j933?locale=en",
+      "[5] Parishioners of Kilrush have erected a stained glass window representing the Crucifixion, over the high altar in St Senan’s church as a memorial to the late Very Rev Dean McInrerney, P.P. for 25 years of Kilrush. Irish Independent 12 October 1932.",
+      "[6] https://digitalcollections.tcd.ie/concern/works/sn009z39n?locale=en",
+      "[7] A Short history of the Catholic Church in Kilrush and of its pastors by James T McGuane, page 19",
+      "[8] https://digitalcollections.tcd.ie/concern/works/w0892b55z?locale=en",
+      "[9] Kilrush parish church, St Philomena stained glass window by Earley and Company to be installed in Kilrush Parish Church, Catholic Standard, 14 May 1937",
+      "[10] Gazetteer of Irish Stained Glass, Nicola Gordon Bowe, David Caron & Michael Wynne, Revised Edition, page 77",
+      "[11] The Diocese of Killaloe, 1800-1850, Ignatius Murphy, Chapter 9, Chapels and Churches, page 319",
+      "[12] Ordnance Survey of Ireland, Ref 14 B 24, Letters, Clare, John O’Donovan (1806-1861), Volume 2, pages 37-38 https://askaboutireland.ie/aai-files/assets/ebooks/OSI-Letters/CLARE%20VOL%202_14%20B%2024.pdf",
+      "[13] Clare Journal, 12 November 1868",
+      "[14] Dark Beauty, Lucy Costigan and Michael Cullen, St Brigid (B), St Senan’s Catholic Church, Kilrush, (c1923) page 210",
+      "[15] https://digitalcollections.tcd.ie/concern/works/kw52jg455?locale=en",
+      "[16] Colour designs of the Ascension of Christ tripartite window by Earley & Powell (1864-1869) Reference: IE NIVAL EC/137.26 and EX/137.27, NIVAL, Special Collections, Earley & Co."
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Abstract #1, 1868, Rome Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Abstract #2, 1868, Rome Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Burrane stone window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Child of Prague Scattery, 2018, Art Glass Derry Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Church exterior Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Ascension of Christ (1864-1869), Earley & Powell. Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Brigid, 1924, Joshua Clarke and sons Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Edmund and St Stephen, 1926, Joshua Clarke and sons Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St John the Baptist and St Jane Frances de Chantal, 1924, Joshua Clarke and sons Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Philomena, Earley and Co, 1937 Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Senan, 1869, Barff Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 St Timothy, 1869, Barff Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Stained glass in Burrane window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Sanctuary Windows Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Crucifixion 1932 Harry Clarke Studios Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Joyful Mysteries, Rose, 1996, Willie Earley Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Art Glass Studio Derry (2) Barff and Company (1) Earley and Company (15) Earley and Powells (5) Earley Studios (18) Harry Clarke Studios (5) Joshua Clarke and Sons (4) Kilrush (12) Stained glass (128) Willie Earley (4)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:56:32.790588+00:00"
+}

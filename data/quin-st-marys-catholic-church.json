@@ -1,0 +1,82 @@
+{
+  "sourceUrl": "https://heritage.clareheritage.org/places/clares-stained-glass/quin-st-marys-catholic-church",
+  "slug": "quin-st-marys-catholic-church",
+  "title": "Quin, St Mary’s Catholic Church",
+  "metadata": {
+    "Church Name": "St Mary’s Catholic Church",
+    "Address": "Quin",
+    "Eircode": "V95 PX82",
+    "GPS Coordinates": "52.818074127990144, -8.863074915475293",
+    "Date Church Built": "1837",
+    "Parish": "Quin, Clooney & Maghera",
+    "Diocese": "Killaloe",
+    "Religion": "Roman Catholic"
+  },
+  "gps": {
+    "latitude": 52.818074127990144,
+    "longitude": -8.863074915475293
+  },
+  "stainedGlassWindowTitles": [
+    "Abstract"
+  ],
+  "stainedGlassWindows": [
+    {
+      "title": "Abstract",
+      "images": []
+    }
+  ],
+  "galleryImages": [
+    {
+      "title": "Church exterior with Quin Abbey in background",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-with-Quin-Abbey-in-background-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-with-Quin-Abbey-in-background-561x561.jpg"
+    },
+    {
+      "title": "Light over main entrance",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Light-over-main-entrance-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Light-over-main-entrance-561x561.jpg"
+    },
+    {
+      "title": "Nave and gallery",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-gallery-2-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Nave-and-gallery-2-561x561.jpg"
+    },
+    {
+      "title": "North transpept window",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-transpept-window-scaled.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/North-transpept-window-561x561.jpg"
+    },
+    {
+      "title": "Transept light",
+      "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Transept-light.jpg",
+      "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Transept-light-561x561.jpg"
+    }
+  ],
+  "coverImage": {
+    "title": "Church exterior with Quin Abbey in background",
+    "url": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-with-Quin-Abbey-in-background-scaled.jpg",
+    "thumbnailUrl": "https://heritage.clareheritage.org/wp-content/uploads/sites/6/2025/12/Church-exterior-with-Quin-Abbey-in-background-561x561.jpg"
+  },
+  "sections": {
+    "Building Description": [
+      "Construction of the church commenced in 1836 under the direction of Parish Priest Fr Patrick Corbett. Following his passing, the project was overseen and completed by his successor and brother, Fr Daniel Corbett, in 1837. In 1856, J.J. McCarthy undertook the interior decoration. Renovations carried out in 1971 led to the removal of the altar and notable modifications to the exterior of the building.",
+      "The Parish of Quin, Clooney, and Maghera is in the Diocese of Killaloe and forms part of the Abbey Cluster with the parishes of Ennis, Clarecastle and Doora/Barefield. [2]"
+    ],
+    "Stained Glass Windows": [
+      "Window Title Abstract Artist Unknown Date Window Installed 1971 Inscriptions None Location Over main entrance, transepts and nave",
+      "The church features windows constructed from coloured frosted glass, designed in irregular interlocking shapes incorporating green, yellow, blue, and avocado hues. Notably, the church does not contain any painted stained glass windows.",
+      "Transept 3 light window , Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0"
+    ],
+    "References": [
+      "[1] https://www.killaloediocese.ie/parish/quin/",
+      "[2] https://www.quinclooneymagheraparish.ie/"
+    ],
+    "Photo Gallery": [
+      "Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Church exterior with Quin Abbey in background Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Light over main entrance Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Nave, main entrance and gallery Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 North transept 3 light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0 Transept 3 light window Clare’s Stained Glass © 2026 by John Glynn is licensed under CC BY-NC 4.0",
+      "Keywords Quin (16) Stained glass (128)",
+      "No Comments Start the ball rolling by posting a comment on this page! Add a comment about this page Your email address will not be published. Required fields are marked * Your comment: Name * Email * I consent to my name and e-mail address being stored along with this comment, and to the website editors communicating with me by e-mail about the comment if necessary. My name may be published alongside the comment on the website, but my e-mail address will not be published. My information will not be shared with any third party (see our Privacy Statement - opens in a new window ). * Δ"
+    ]
+  },
+  "updatedAt": "2026-03-16T14:57:59.781851+00:00"
+}
